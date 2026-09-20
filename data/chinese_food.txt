@@ -1,0 +1,84 @@
+Level 1
+Rice | Mifan
+Water | Shui
+Milk | Niunai
+Bread | Mianbao
+Apple | Pingguo
+Egg | Jidan
+Tea | Cha
+Soup | Tang
+Fish | Yu
+Meat | Rou
+Chicken | Jirou
+Noodles | Miantiao
+Sugar | Tang
+Salt | Yan
+Cake | Dangao
+
+Level 2
+Beef | Niurou
+Pork | Zhurou
+Duck | Yarou
+Shrimp | Xia
+Tofu | Doufu
+Cheese | Nailao
+Butter | Huangyou
+Honey | Fengmi
+Juice | Guozhi
+Coffee | Kafei
+Beer | Pijiu
+Wine | Putaojiu
+Mushroom | Mogu
+Carrot | Huluobo
+Potato | Tudou
+
+Level 3
+Tomato | Xihongshi
+Cucumber | Huanggua
+Lettuce | Shengcai
+Cabbage | Baicai
+Spinach | Bocai
+Pepper | Hujiao
+Onion | Yangcong
+Garlic | Suan
+Ginger | Jiang
+Chili | Lajiao
+Lemon | Ningmeng
+Orange | Chengzi
+Banana | Xiangjiao
+Grape | Putao
+Strawberry | Caomei
+
+Level 4
+Pineapple | Boluo
+Watermelon | Xigua
+Mango | Mangguo
+Peach | Taozi
+Pear | Li
+Plum | Lizi
+Cherry | Yingtao
+Coconut | Yezi
+Peanut | Huasheng
+Almond | Xingren
+Walnut | Hetao
+Raisin | Putaogan
+Jam | Guojiang
+Yogurt | Suannai
+Ice cream | Bingqilin
+
+Level 5
+Dumpling | Jiaozi
+Bun | Baozi
+Pancake | Jianbing
+Porridge | Zhou
+Hotpot | Huoguo
+Fried Rice | Chaofan
+Fried Noodles | Chaomian
+Spring Roll | Chunjuan
+Sausage | Xiangchang
+Bacon | Peigen
+Steak | Niupai
+Roast Duck | Kaoya
+Spicy Tofu | Mapo Doufu
+Sweet and Sour Pork | Tangcu Liji
+Barbecue | Kaorou

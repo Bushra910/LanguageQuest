@@ -1,0 +1,87 @@
+Level 1
+Hello | Konnichiwa
+Thank you | Arigatou
+Yes | Hai
+No | Iie
+Please | Onegaishimasu
+Excuse me | Sumimasen
+Sorry | Gomen nasai
+Where is...? | ... wa doko desu ka?
+How much? | Ikura desu ka?
+Help! | Tasukete!
+I don’t understand | Wakarimasen
+Do you speak English? | Eigo o hanasemasu ka?
+Bathroom | Toire wa doko desu ka?
+I’m lost | Michi ni mayoimashita
+Goodbye | Sayounara
+
+
+Level 2
+I need a doctor | Isha ga hitsuyou desu
+Is there Wi-Fi? | Wi-Fi wa arimasu ka?
+Can you help me? | Tetsudatte kuremasu ka?
+I’m allergic to... | ... ni arerugii ga arimasu
+Where can I buy a ticket? | Kippu wa doko de kaemasu ka?
+What time does it open? | Nanji ni aimasu ka?
+Where is the bus stop? | Basu no tei wa doko desu ka?
+How do I get to...? | ... e wa dou ikeba ii desu ka?
+Is this seat taken? | Kono seki wa aite imasu ka?
+Can I have the menu? | Menyuu o kudasai
+I’m vegetarian | Watashi wa bejitarian desu
+Where is the nearest hospital? | Ichiban chikai byouin wa doko desu ka?
+Do you accept credit cards? | Kurejitto kaado wa tsukaemasu ka?
+Can you speak slowly? | Yukkuri hanashite kudasai
+Where can I exchange money? | Ryogae wa doko de dekimasu ka?
+
+
+Level 3
+Is there a discount? | Waribiki wa arimasu ka?
+How long does it take? | Donokurai kakarimasu ka?
+Where can I rent a car? | Kuruma wo kariru basho wa doko desu ka?
+Can you call a taxi? | Takushi o yonde moraemasu ka?
+What’s the best way to...? | ... no ichiban ii houhou wa nan desu ka?
+Where can I find souvenirs? | Omiyage wa doko de kaemasu ka?
+Can you recommend a restaurant? | Osusume no resutoran wa arimasu ka?
+Is it safe here? | Koko wa anzen desu ka?
+Where is the police station? | Keisatsusho wa doko desu ka?
+Can you show me on the map? | Chizu de misete moraemasu ka?
+Is there a pharmacy nearby? | Chikai kusuriya wa arimasu ka?
+Do you have a room available? | Heya wa aite imasu ka?
+I have a reservation | Yoyaku shite imasu
+Can I pay by card? | Kādo de haratte mo ii desu ka?
+Is breakfast included? | Choushoku wa fukumaれte imasu ka?
+
+
+Level 4
+Where is the train station? | Eki wa doko desu ka?
+Can I get a refund? | Henkin wa dekimasu ka?
+What time does the train leave? | Densha wa nanji ni shuppatsu shimasu ka?
+Is there a direct bus? | Chokusetsu basu wa arimasu ka?
+Do you have a map? | Chizu wa arimasu ka?
+Can I have a receipt? | Ryoushuusho o kudasai
+I lost my passport | Pasupooto o nakushimashita
+Can you help me find my hotel? | Hoteru o sagasu no o tetsudatte kudasai
+Where can I buy souvenirs? | Omiyage wa doko de kaemasu ka?
+Is this the right platform? | Kono home wa tadashii desu ka?
+How do I get to the airport? | Kūkō e wa dou ikeba ii desu ka?
+Where is the nearest ATM? | Ichiban chikai ATM wa doko desu ka?
+Can you write it down? | Kaite kudasai
+Is tipping common here? | Kochira de wa chippu wa fūzoku desu ka?
+Is smoking allowed? | Kitsuen wa arimasu ka?
+
+Level 5
+Can you recommend local attractions? | Koko no omoshiroi basho o osusume shite kudasai
+Is there a medical clinic nearby? | Chikai iryou shisetsu wa arimasu ka?
+I need emergency assistance | Kinkyu tasuke ga hitsuyou desu
+Can I extend my stay? | Taizai o enchou dekimasu ka?
+Is there a laundry service? | Sentakuki sābisu wa arimasu ka?
+Where can I buy tickets for the museum? | Bijutsukan no kippu wa doko de kaemasu ka?
+What time does the museum close? | Bijutsukan wa nanji ni shimarimasu ka?
+Can I have a wake-up call? | Okoshi no denwa o onegaishimasu
+Where can I park my car? | Kuruma o tomeru basho wa doko desu ka?
+Do you offer guided tours? | Gaidotsua wa arimasu ka?
+Is there a bus to the city center? | Shichūshin e no basu wa arimasu ka?
+Can I exchange money here? | Koko de ryogae wa dekimasu ka?
+Is there a pharmacy open 24 hours? | 24-jikan open no kusuriya wa arimasu ka?
+Can you recommend a local dish? | Koko no meibutsu ryouri o osusume shimasu
+Can you help me book a taxi? | Takushi no yoyaku o tetsudatte kudasai

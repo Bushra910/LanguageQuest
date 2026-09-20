@@ -1,0 +1,7 @@
+Level 1
+Apple,Pomme,apple.jpg
+Bread,Pain,bread.jpg
+Water,Eau,water.jpg
+Milk,Lait,milk.jpg
+Rice,Riz,rice.jpg
+Cheese,Queso,cheese.jpg

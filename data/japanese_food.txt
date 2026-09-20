@@ -1,0 +1,84 @@
+Level 1
+Rice | Gohan
+Water | Mizu
+Milk | Gyunyu
+Bread | Pan
+Apple | Ringo
+Egg | Tamago
+Tea | Ocha
+Soup | Supu
+Fish | Sakana
+Meat | Niku
+Chicken | Toriniku
+Noodles | Men
+Sugar | Satou
+Salt | Shio
+Cake | Keki
+
+Level 2
+Beef | Gyuniku
+Pork | Butaniku
+Duck | Ahiru
+Shrimp | Ebi
+Tofu | Tofu
+Cheese | Chiizu
+Butter | Bata
+Honey | Hachimitsu
+Juice | Juusu
+Coffee | Koohii
+Beer | Biiru
+Wine | Wain
+Mushroom | Kinoko
+Carrot | Ninjin
+Potato | Jagaimo
+
+Level 3
+Tomato | Tomato
+Cucumber | Kyuri
+Lettuce | Retasu
+Cabbage | Kyabetsu
+Spinach | Horenso
+Pepper | Kosho
+Onion | Tamanegi
+Garlic | Ninniku
+Ginger | Shoga
+Chili | Togarashi
+Lemon | Remon
+Orange | Orenji
+Banana | Banana
+Grape | Budou
+Strawberry | Ichigo
+
+Level 4
+Pineapple | Painappuru
+Watermelon | Suika
+Mango | Mango
+Peach | Momo
+Pear | Nashi
+Plum | Ume
+Cherry | Sakuranbo
+Coconut | Kokonattsu
+Peanut | Rakkasei
+Almond | Aamondo
+Walnut | Kurumi
+Raisin | Budougashi
+Jam | Jam
+Yogurt | Yoguruto
+Ice cream | Aisukurimu
+
+Level 5
+Dumpling | Gyoza
+Bun | Manju
+Pancake | Hotcake
+Porridge | Okayu
+Hotpot | Nabe
+Fried Rice | Chahan
+Fried Noodles | Yakisoba
+Spring Roll | Harumaki
+Sausage | Sooseeji
+Bacon | Bēkon
+Steak | Suteeki
+Roast Duck | Kamo Roosuto
+Spicy Tofu | Mabo Dofu
+Sweet and Sour Pork | Subuta
+Barbecue | Baabekyuu

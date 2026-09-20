@@ -1,0 +1,101 @@
+Level 1
+
+Ticket | piào | pasaje | biglietto | Fahrkarte
+Passport | hùzhào | pasaporte | passaporto | Reisepass
+Bag | bāo | bolso | borsa | Tasche
+Map | dìtú | mapa | mappa | Karte
+Hotel | jiǔdiàn | hotel | albergo | Hotel
+Train | huǒchē | tren | treno | Zug
+Bus | gōngchē | autobús | autobus | Bus
+Taxi | chūzūchē | taxi | taxi | Taxi
+Airport | jīchǎng | aeropuerto | aeroporto | Flughafen
+Plane | fēijī | avión | aereo | Flugzeug
+Car | chē | coche | macchina | Auto
+Station | zhàn | estación | stazione | Bahnhof
+Travel | lǚxíng | viaje | viaggio | Reise
+Tourist | lǚkè | turista | turista | Tourist
+Guide | dǎoyóu | guía | guida | Reiseführer
+
+
+---
+
+Level 2
+
+Reservation | yùdìng | reserva | prenotazione | Reservierung
+Suitcase | xiāngzi | maleta | valigia | Koffer
+Luggage | xínglǐ | equipaje | bagaglio | Gepäck
+Visa | qiānzhèng | visa | visto | Visum
+Customs | hǎiguān | aduana | dogana | Zoll
+Gate | ménkǒu | puerta | cancello | Tor
+Boarding pass | dēngjīpái | tarjeta | carta d’imbarco | Bordkarte
+Check-in | dēngjī | facturación | registrazione | Check-in
+Departure | líkāi | salida | partenza | Abfahrt
+Arrival | dàodá | llegada | arrivo | Ankunft
+Platform | pítái | andén | binario | Bahnsteig
+Schedule | ànpái | horario | orario | Fahrplan
+Currency | huòbì | moneda | valuta | Währung
+Foreign exchange | wàihuì | cambio | cambio valuta | Devisenwechsel
+Embassy | dàshǐguǎn | embajada | ambasciata | Botschaft
+
+
+---
+
+Level 3
+
+Ferry | duòchuán | ferry | traghetto | Fähre
+Ship | chuán | barco | nave | Schiff
+Cruise | yóulún | crucero | crociera | Kreuzfahrt
+Bus stop | gōngchē zhàn | parada | fermata | Bushaltestelle
+Subway | dìtiě | metro | metropolitana | U-Bahn
+Exit | chūkǒu | salida | uscita | Ausgang
+Entrance | rùkǒu | entrada | ingresso | Eingang
+Road | lù | carretera | strada | Straße
+Bridge | qiáo | puente | ponte | Brücke
+Tunnel | suìdào | túnel | tunnel | Tunnel
+Border | biānjiè | frontera | confine | Grenze
+Island | dǎo | isla | isola | Insel
+Mountain | shān | montaña | montagna | Berg
+Beach | hǎitān | playa | spiaggia | Strand
+Lake | hú | lago | lago | See
+
+
+---
+
+Level 4
+
+Travel insurance | lǚxíng bǎoxiǎn | seguro | assicurazione | Versicherung
+Backpack | bēibāo | mochila | zaino | Rucksack
+Ticket office | mài piào chù | taquilla | biglietteria | Fahrkartenschalter
+Travel agency | lǚxíng shè | agencia | agenzia | Reisebüro
+Souvenir | jìniànpǐn | recuerdo | souvenir | Andenken
+Camera | zhàoxiàngjī | cámara | macchina fotografica | Kamera
+Photo | zhàopiàn | foto | foto | Foto
+Hotel room | fángjiān | habitación | camera | Hotelzimmer
+Reception | jiēdài | recepción | reception | Rezeption
+Key | yàoshi | llave | chiave | Schlüssel
+Elevator | diàntī | ascensor | ascensore | Aufzug
+Stairs | lóutī | escaleras | scale | Treppe
+Floor | lóucéng | piso | piano | Etage
+Tour | yóulǎn | tour | tour | Führung
+Excursion | yóuchuán | excursión | escursione | Ausflug
+
+
+---
+
+Level 5
+
+Guidebook | dǎoyóucè | guía | guida | Reiseführer
+Hostel | qǐngzhùsù | hostal | ostello | Hostel
+Guesthouse | kèfáng | casa | pensione | Gasthaus
+Bunk bed | lièchuáng | litera | letto a castello | Etagenbett
+Camping | yínglǚ | camping | campeggio | Camping
+Tent | pīngpāo | tienda | tenda | Zelt
+Hiking | páshān | senderismo | escursionismo | Wandern
+Path | lùjìng | camino | sentiero | Weg
+Travel budget | lǚxíng yùsuàn | presupuesto | budget | Reisebudget
+Itinerary | xíngchéng | itinerario | itinerario | Reiseplan
+Reservation number | yùdìng hào | número | numero | Reservierungsnummer
+Booking | yùdìng | reserva | prenotazione | Buchung
+Travel companion | lǚyóu huǒbàn | compañero | compagno | Reisebegleiter
+Flight | fēijī | vuelo | volo | Flug
+Transit | zhuǎnyùn | tránsito | transito | Transit

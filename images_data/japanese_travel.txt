@@ -1,0 +1,6 @@
+Level 1
+Ticket,Kippu,ticket.jpg
+Passport,Pasupooto,passport.jpg
+Bag,Kaban,bag.jpg
+Map,Chizu,map.jpg
+Plane,Hikouki,plane.jpg

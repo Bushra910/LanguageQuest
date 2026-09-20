@@ -1,0 +1,89 @@
+Ticket | Billet
+Passport | Passeport
+Bag | Sac
+Map | Carte
+Hotel | Hôtel
+Train | Train
+Bus | Bus
+Taxi | Taxi
+Airport | Aéroport
+Plane | Avion
+Car | Voiture
+Station | Gare
+Travel | Voyage
+Tourist | Touriste
+Guide | Guide
+
+
+Level 2
+Reservation | Réservation
+Suitcase | Valise
+Luggage | Bagage
+Visa | Visa
+Customs | Douane
+Gate | Porte
+Boarding pass | Carte d’embarquement
+Check-in | Enregistrement
+Departure | Départ
+Arrival | Arrivée
+Platform | Quai
+Schedule | Horaire
+Currency | Devise
+Foreign exchange | Change
+Embassy | Ambassade
+
+
+Level 3
+Ferry | Ferry
+Ship | Bateau
+Cruise | Croisière
+Bus stop | Arrêt de bus
+Subway | Métro
+Exit | Sortie
+Entrance | Entrée
+Road | Route
+Bridge | Pont
+Tunnel | Tunnel
+Border | Frontière
+Island | Île
+Mountain | Montagne
+Beach | Plage
+Lake | Lac
+
+
+
+Level 4
+Travel insurance | Assurance voyage
+Backpack | Sac à dos
+Ticket office | Guichet
+Travel agency | Agence de voyage
+Souvenir | Souvenir
+Camera | Caméra
+Photo | Photo
+Hotel room | Chambre
+Reception | Réception
+Key | Clé
+Elevator | Ascenseur
+Stairs | Escalier
+Floor | Étage
+Tour | Tour
+Excursion | Excursion
+
+
+
+Level 5
+Guidebook | Guide de voyage
+Hostel | Auberge de jeunesse
+Guesthouse | Maison d’hôtes
+Bunk bed | Lit superposé
+Camping | Camping
+Tent | Tente
+Hiking | Randonnée
+Path | Sentier
+Travel budget | Budget voyage
+Itinerary | Itinéraire
+Reservation number | Numéro de réservation
+Booking | Réservation
+Travel companion | Compagnon de voyage
+Flight | Vol
+Transit | Transit

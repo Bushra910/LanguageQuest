@@ -1,0 +1,7 @@
+Level 1
+Apple,Pingguo,apple.jpg
+Bread,Mianbao,bread.jpg
+Water,Shui,water.jpg
+Milk,Niunai,milk.jpg
+Rice,Mifan,rice.jpg
+Cheese,Queso,cheese.jpg

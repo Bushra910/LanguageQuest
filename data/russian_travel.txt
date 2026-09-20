@@ -1,0 +1,86 @@
+Level 1
+Ticket | Bilet
+Passport | Pasport
+Bag | Sumka
+Map | Karta
+Hotel | Otel
+Train | Poyezd
+Bus | Avtobus
+Taxi | Taksi
+Airport | Aeroport
+Plane | Samolet
+Car | Mashina
+Station | Stantsiya
+Travel | Puteshestvie
+Tourist | Turist
+Guide | Gid
+
+
+Level 2
+Reservation | Bron
+Suitcase | Chemodan
+Luggage | Bagazh
+Visa | Viza
+Customs | Tamozhnya
+Gate | Vykhod
+Boarding pass | Posadochny talon
+Check-in | Registratsiya
+Departure | Otpravlenie
+Arrival | Pribytie
+Platform | Platforma
+Schedule | Raspisanie
+Currency | Valyuta
+Foreign exchange | Obmen valyuty
+Embassy | Posolstvo
+
+Level 3
+Ferry | Parom
+Ship | Korabl
+Cruise | Kruiz
+Bus stop | Avtobusnaya ostanovka
+Subway | Metro
+Exit | Vykhod
+Entrance | Vkhod
+Road | Doroga
+Bridge | Most
+Tunnel | Tonnel
+Border | Granitsa
+Island | Ostrov
+Mountain | Gora
+Beach | Plyazh
+Lake | Ozero
+
+
+Level 4
+Travel insurance | Strakhovka puteshestviya
+Backpack | Ryukzak
+Ticket office | Kassa
+Travel agency | Turisticheskoe agentstvo
+Souvenir | Suvenir
+Camera | Kamera
+Photo | Foto
+Hotel room | Nomer
+Reception | Resepshn
+Key | Klyuch
+Elevator | Lift
+Stairs | Lestnitsa
+Floor | Etazh
+Tour | Tur
+Excursion | Ekskursiya
+
+Level 5
+Guidebook | Putevoditel
+Hostel | Khostel
+Guesthouse | Gostevoy dom
+Bunk bed | Dvukhjarusnaya krovat
+Camping | Kemping
+Tent | Palatka
+Hiking | Peshiy pokhod
+Path | Tropa
+Travel budget | Byudzhet puteshestviya
+Itinerary | Marshrut
+Reservation number | Nomer broni
+Booking | Bronirovanie
+Travel companion | Sputnik
+Flight | Reys
+Transit | Tranzit

@@ -1,0 +1,101 @@
+Level 1
+
+Rice | Reis | Pan | Supu | Manju
+Water | Wasser | Gyoza | Pain | Men
+Milk | Milch | Supu | Painappuru | Gohan
+Bread | Brot | Ramen | Gyoza | Panqueque
+Apple | Apfel | Supu | Pain | Chahan
+Egg | Ei | Supu | Pain | Ramen
+Tea | Tee | Pain | Gyoza | Tofu
+Soup | Suppe | Panqueque | Pain | Pan
+Fish | Fisch | Supu | Gyoza | Pain
+Meat | Fleisch | Supu | Gyoza | Panqueque
+Chicken | Huhn | Pain | Supu | Gohan
+Noodles | Nudeln | Supu | Gyoza | Painappuru
+Sugar | Zucker | Pain | Supu | Ramen
+Salt | Salz | Gyoza | Supu | Pain
+Cake | Kuchen | Supu | Pain | Gyoza
+
+
+---
+
+Level 2
+
+Beef | Rindfleisch | Supu | Gyoza | Manju
+Pork | Schwein | Supu | Pain | Panqueque
+Duck | Ente | Supu | Gyoza | Pain
+Shrimp | Garnele | Supu | Pain | Ramen
+Tofu | Tofu | Supu | Gyoza | Pain
+Cheese | Käse | Pain | Supu | Panqueque
+Butter | Butter | Supu | Pain | Pain
+Honey | Honig | Supu | Gyoza | Painappuru
+Juice | Saft | Supu | Pain | Gyoza
+Coffee | Kaffee | Supu | Pan | Gohan
+Beer | Bier | Supu | Gyoza | Panqueque
+Wine | Wein | Supu | Pain | Manju
+Mushroom | Pilz | Supu | Pain | Gohan
+Carrot | Karotte | Supu | Gyoza | Manju
+Potato | Kartoffel | Supu | Pain | Ramen
+
+
+---
+
+Level 3
+
+Tomato | Tomate | Supu | Pain | Panqueque
+Cucumber | Gurke | Supu | Gyoza | Pain
+Lettuce | Kopfsalat | Supu | Pan | Painappuru
+Cabbage | Kohl | Supu | Gyoza | Pain
+Spinach | Spinat | Supu | Manju | Pain
+Pepper | Paprika | Supu | Pain | Gohan
+Onion | Zwiebel | Supu | Gyoza | Painappuru
+Garlic | Knoblauch | Supu | Pain | Panqueque
+Ginger | Ingwer | Supu | Gyoza | Pain
+Chili | Chili | Supu | Pain | Manju
+Lemon | Zitrone | Supu | Pain | Gyoza
+Orange | Orange | Supu | Panqueque | Gohan
+Banana | Banane | Supu | Pain | Gyoza
+Grape | Traube | Supu | Pain | Ramen
+Strawberry | Erdbeere | Supu | Gyoza | Manju
+
+
+---
+
+Level 4
+
+Pineapple | Ananas | Supu | Pan | Pain
+Watermelon | Wassermelone | Supu | Pain | Gyoza
+Mango | Mango | Supu | Pain | Ramen
+Peach | Pfirsich | Supu | Panqueque | Pain
+Pear | Birne | Supu | Pain | Gyoza
+Plum | Pflaume | Supu | Panqueque | Pain
+Cherry | Kirsche | Supu | Gyoza | Pan
+Coconut | Kokosnuss | Supu | Pain | Gohan
+Peanut | Erdnuss | Supu | Pain | Panqueque
+Almond | Mandel | Supu | Pain | Gyoza
+Walnut | Walnuss | Supu | Pain | Manju
+Raisin | Rosine | Supu | Panqueque | Pain
+Jam | Marmelade | Supu | Gyoza | Pain
+Yogurt | Joghurt | Supu | Pan | Painappuru
+Ice cream | Eis | Supu | Gyoza | Panqueque
+
+
+---
+
+Level 5
+
+Dumpling | Knödel | Supu | Pain | Gohan
+Bun | Brötchen | Supu | Panqueque | Pain
+Pancake | Pfannkuchen | Supu | Gyoza | Pan
+Porridge | Brei | Supu | Pain | Gyoza
+Hotpot | Eintopf | Supu | Pain | Panqueque
+Fried Rice | Gebratener Reis | Supu | Pan | Gyoza
+Fried Noodles | Gebratene Nudeln | Supu | Pain | Gohan
+Spring Roll | Frühlingsrolle | Supu | Panqueque | Pain
+Sausage | Wurst | Supu | Pain | Gyoza
+Bacon | Speck | Supu | Panqueque | Pain
+Steak | Steak | Supu | Gyoza | Pan
+Roast Duck | Gebratene Ente | Supu | Pain | Panqueque
+Spicy Tofu | Würziger Tofu | Supu | Gyoza | Pain
+Sweet and Sour Pork | Schweinefleisch süß-sauer | Supu | Pan | Gohan
+Barbecue | Grillen | Supu | Gyoza | Pain

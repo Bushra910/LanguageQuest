@@ -1,0 +1,98 @@
+Spanish
+
+Level 1
+Rice | Arroz
+Water | Agua
+Milk | Leche
+Bread | Pan
+Apple | Manzana
+Egg | Huevo
+Tea | Té
+Soup | Sopa
+Fish | Pescado
+Meat | Carne
+Chicken | Pollo
+Noodles | Fideos
+Sugar | Azúcar
+Salt | Sal
+Cake | Pastel
+
+
+---
+
+Level 2
+Beef | Carne de res
+Pork | Cerdo
+Duck | Pato
+Shrimp | Camarón
+Tofu | Tofu
+Cheese | Queso
+Butter | Mantequilla
+Honey | Miel
+Juice | Jugo
+Coffee | Café
+Beer | Cerveza
+Wine | Vino
+Mushroom | Hongo
+Carrot | Zanahoria
+Potato | Papa
+
+
+---
+
+Level 3
+Tomato | Tomate
+Cucumber | Pepino
+Lettuce | Lechuga
+Cabbage | Col
+Spinach | Espinaca
+Pepper | Pimienta
+Onion | Cebolla
+Garlic | Ajo
+Ginger | Jengibre
+Chili | Chile
+Lemon | Limón
+Orange | Naranja
+Banana | Plátano
+Grape | Uva
+Strawberry | Fresa
+
+
+---
+
+Level 4
+Pineapple | Piña
+Watermelon | Sandía
+Mango | Mango
+Peach | Durazno
+Pear | Pera
+Plum | Ciruela
+Cherry | Cereza
+Coconut | Coco
+Peanut | Maní
+Almond | Almendra
+Walnut | Nuez
+Raisin | Pasa
+Jam | Mermelada
+Yogurt | Yogur
+Ice cream | Helado
+
+
+---
+
+Level 5
+Dumpling | Empanadilla
+Bun | Bollo
+Pancake | Panqueque
+Porridge | Gachas
+Hotpot | Olla caliente
+Fried Rice | Arroz frito
+Fried Noodles | Fideos fritos
+Spring Roll | Rollo de primavera
+Sausage | Salchicha
+Bacon | Tocino
+Steak | Bistec
+Roast Duck | Pato asado
+Spicy Tofu | Tofu picante
+Sweet and Sour Pork | Cerdo agridulce
+Barbecue | Barbacoa

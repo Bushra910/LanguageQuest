@@ -1,0 +1,86 @@
+Level 1
+Hello | Ni hao
+Thank you | Xie xie
+Yes | Shi
+No | Bu
+Please | Qing
+Excuse me | Dui bu qi
+Sorry | Bao qian
+Where is...? | ... zai nali?
+How much? | Duo shao qian?
+Help! | Bang mang!
+I don’t understand | Wo bu dong
+Do you speak English? | Ni hui shuo Yingyu ma?
+Bathroom | Cesuo zai nali?
+I’m lost | Wo mi lu le
+Goodbye | Zai jian
+
+Level 2
+I need a doctor | Wo xu yao yi sheng
+Is there Wi-Fi? | You Wi-Fi ma?
+Can you help me? | Ni neng bang wo ma?
+I’m allergic to... | Wo dui ... guo min
+Where can I buy a ticket? | Wo zai nali mai piao?
+What time does it open? | Ji dian kai men?
+Where is the bus stop? | Gongjiaoche zhan zai nali?
+How do I get to...? | Qu ... zenme zou?
+Is this seat taken? | Zhege zuo wei you ren ma?
+Can I have the menu? | Qing gei wo caidan
+I’m vegetarian | Wo chi su
+Where is the nearest hospital? | Zui jin de yiyuan zai nali?
+Do you accept credit cards? | Shua ka ma?
+Can you speak slowly? | Qing man man shuo
+Where can I exchange money? | Nali keyi huan qian?
+
+Level 3
+Is there a discount? | You zhe kou ma?
+How long does it take? | Yao duo chang shijian?
+Where can I rent a car? | Zai nali zu che?
+Can you call a taxi? | Ni keyi bang wo jiao chuzuche ma?
+What’s the best way to...? | Qu ... zui hao de fangfa shi shenme?
+Where can I find souvenirs? | Zai nali mai jinianpin?
+Can you recommend a restaurant? | Ni neng tuijian yi jia canting ma?
+Is it safe here? | Zheli anquan ma?
+Where is the police station? | Jingcha ju zai nali?
+Can you show me on the map? | Qing zai ditu shang zhi gei wo
+Is there a pharmacy nearby? | Fujin you yaodian ma?
+Do you have a room available? | You kong fang ma?
+I have a reservation | Wo you yuding
+Can I pay by card? | Wo keyi shua ka ma?
+Is breakfast included? | Bao zao can ma?
+
+
+Level 4
+Where is the train station? | Huochezhan zai nali?
+Can I get a refund? | Keyi tui kuan ma?
+What time does the train leave? | Huoche ji dian zou?
+Is there a direct bus? | You zhixian gongjiaoche ma?
+Do you have a map? | You ditu ma?
+Can I have a receipt? | Qing gei wo fapiao
+I lost my passport | Wo diule huzhao
+Can you help me find my hotel? | Ni keyi bang wo zhao wo de jiudian ma?
+Where can I buy souvenirs? | Wo zai nali mai jinianpin?
+Is this the right platform? | Zhege shitai dui ma?
+How do I get to the airport? | Qu jichang zenme zou?
+Where is the nearest ATM? | Zui jin de ATM zai nali?
+Can you write it down? | Qing xie xia lai
+Is tipping common here? | Zheli xuyao gei xiaofei ma?
+Is smoking allowed? | Keyi chouyan ma?
+
+
+Level 5
+Can you recommend local attractions? | Ni keyi tuijian difang jingdian ma?
+Is there a medical clinic nearby? | Fujin you yiliaosuo ma?
+I need emergency assistance | Wo xu yao jinji bangzhu
+Can I extend my stay? | Wo keyi yanqi liuzhu ma?
+Is there a laundry service? | You xiyifu fuwu ma?
+Where can I buy tickets for the museum? | Zai nali mai bowuguan piao?
+What time does the museum close? | Bowuguan ji dian guanmen?
+Can I have a wake-up call? | Keyi bang wo jiao xing ma?
+Where can I park my car? | Wo keyi zai nali ting che?
+Do you offer guided tours? | You daoyou tuan ma?
+Is there a bus to the city center? | You qu shizhongxin de gongjiaoche ma?
+Can I exchange money here? | Zheli keyi huan qian ma?
+Is there a pharmacy open 24 hours? | You 24 xiaoshi de yaodian ma?
+Can you recommend a local dish? | Ni keyi tuijian difang cai ma?
+Can you help me book a taxi? | Keyi bang wo ding chuzuche ma?

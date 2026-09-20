@@ -1,0 +1,85 @@
+Level 1
+Ticket | Boleto
+Passport | Pasaporte
+Bag | Bolsa
+Map | Mapa
+Hotel | Hotel
+Train | Tren
+Bus | Autobús
+Taxi | Taxi
+Airport | Aeropuerto
+Plane | Avión
+Car | Coche
+Station | Estación
+Travel | Viaje
+Tourist | Turista
+Guide | Guía
+
+Level 2
+Reservation | Reserva
+Suitcase | Maleta
+Luggage | Equipaje
+Visa | Visa
+Customs | Aduana
+Gate | Puerta
+Boarding pass | Tarjeta de embarque
+Check-in | Registro
+Departure | Salida
+Arrival | Llegada
+Platform | Andén
+Schedule | Horario
+Currency | Moneda
+Foreign exchange | Cambio de divisas
+Embassy | Embajada
+
+Level 3
+Ferry | Ferry
+Ship | Barco
+Cruise | Crucero
+Bus stop | Parada de autobús
+Subway | Metro
+Exit | Salida
+Entrance | Entrada
+Road | Camino
+Bridge | Puente
+Tunnel | Túnel
+Border | Frontera
+Island | Isla
+Mountain | Montaña
+Beach | Playa
+Lake | Lago
+
+Level 4
+Travel insurance | Seguro de viaje
+Backpack | Mochila
+Ticket office | Taquilla
+Travel agency | Agencia de viajes
+Souvenir | Recuerdo
+Camera | Cámara
+Photo | Foto
+Hotel room | Habitación
+Reception | Recepción
+Key | Llave
+Elevator | Ascensor
+Stairs | Escaleras
+Floor | Piso
+Tour | Tour
+Excursion | Excursión
+
+
+Level 5
+Guidebook | Guía de viaje
+Hostel | Hostal
+Guesthouse | Casa de huéspedes
+Bunk bed | Litera
+Camping | Camping
+Tent | Tienda de campaña
+Hiking | Senderismo
+Path | Sendero
+Travel budget | Presupuesto de viaje
+Itinerary | Itinerario
+Reservation number | Número de reserva
+Booking | Reserva
+Travel companion | Compañero de viaje
+Flight | Vuelo
+Transit | Tránsito

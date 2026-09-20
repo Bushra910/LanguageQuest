@@ -1,0 +1,88 @@
+Level 1
+Rice | Riso
+Water | Acqua
+Milk | Latte
+Bread | Pane
+Apple | Mela
+Egg | Uovo
+Tea | Tè
+Soup | Zuppa
+Fish | Pesce
+Meat | Carne
+Chicken | Pollo
+Noodles | Noodle (or Pasta)
+Sugar | Zucchero
+Salt | Sale
+Cake | Torta
+
+
+Level 2
+Beef | Manzo
+Pork | Maiale
+Duck | Anatra
+Shrimp | Gamberetto
+Tofu | Tofu
+Cheese | Formaggio
+Butter | Burro
+Honey | Miele
+Juice | Succo
+Coffee | Caffè
+Beer | Birra
+Wine | Vino
+Mushroom | Fungo
+Carrot | Carota
+Potato | Patata
+
+
+Level 3
+Tomato | Pomodoro
+Cucumber | Cetriolo
+Lettuce | Lattuga
+Cabbage | Cavolo
+Spinach | Spinaci
+Pepper | Pepe
+Onion | Cipolla
+Garlic | Aglio
+Ginger | Zenzero
+Chili | Peperoncino
+Lemon | Limone
+Orange | Arancia
+Banana | Banana
+Grape | Uva
+Strawberry | Fragola
+
+
+Level 4
+Pineapple | Ananas
+Watermelon | Anguria
+Mango | Mango
+Peach | Pesca
+Pear | Pera
+Plum | Prugna
+Cherry | Ciliegia
+Coconut | Cocco
+Peanut | Arachide
+Almond | Mandorla
+Walnut | Noce
+Raisin | Uvetta
+Jam | Marmellata
+Yogurt | Yogurt
+Ice cream | Gelato
+
+
+Level 5
+Dumpling | Raviolo
+Bun | Panino
+Pancake | Frittella
+Porridge | Porridge (or Pappa d’avena)
+Hotpot | Fonduta
+Fried Rice | Riso fritto
+Fried Noodles | Noodle fritti
+Spring Roll | Involtino primavera
+Sausage | Salsiccia
+Bacon | Pancetta
+Steak | Bistecca
+Roast Duck | Anatra arrosto
+Spicy Tofu | Tofu piccante
+Sweet and Sour Pork | Maiale in agrodolce
+Barbecue | Barbecue

@@ -1,0 +1,92 @@
+
+Level 1
+Ticket | Kippu
+Passport | Pasupooto
+Bag | Kaban
+Map | Chizu
+Hotel | Hoteru
+Train | Densha
+Bus | Basu
+Taxi | Takushi
+Airport | Kuukou
+Plane | Hikouki
+Car | Kuruma
+Station | Eki
+Travel | Ryokou
+Tourist | Kankoukyaku
+Guide | Gaido
+
+
+
+Level 2
+Reservation | Yoyaku
+Suitcase | Sutsukeesu
+Luggage | Nimotsu
+Visa | Biza
+Customs | Zeikan
+Gate | Geeto
+Boarding pass | Tojouken
+Check-in | Chekkuin
+Departure | Shuppatsu
+Arrival | Touchaku
+Platform | Ho-mu
+Schedule | Sukejuru
+Currency | Tsuka
+Foreign exchange | Ryougae
+Embassy | Taishikan
+
+
+
+Level 3
+Ferry | Ferii
+Ship | Fune
+Cruise | Kuruzu
+Bus stop | Basutei
+Subway | Chikatetsu
+Exit | Deguchi
+Entrance | Iriguchi
+Road | Michi
+Bridge | Hashi
+Tunnel | Tonneru
+Border | Kokkyou
+Island | Shima
+Mountain | Yama
+Beach | Hama
+Lake | Mizuumi
+
+
+
+Level 4
+Travel insurance | Ryokou hoken
+Backpack | Ryukku
+Ticket office | Kippu uriba
+Travel agency | Ryokou gaisha
+Souvenir | Omiyage
+Camera | Kamera
+Photo | Shashin
+Hotel room | Heya
+Reception | Uketsuke
+Key | Kagi
+Elevator | Erebeta
+Stairs | Kaidan
+Floor | Kai
+Tour | Tsuaa
+Excursion | Ensoku
+
+
+Level 5
+Guidebook | Gaidobukku
+Hostel | Hosuteru
+Guesthouse | Gesutohausu
+Bunk bed | Danka beddo
+Camping | Kyanpu
+Tent | Tento
+Hiking | Haikingu
+Path | Komichi
+Travel budget | Ryokou yosan
+Itinerary | Keikaku
+Reservation number | Yoyaku bango
+Booking | Bukkingu
+Travel companion | Douryokousha
+Flight | Furaito
+Transit | Toranzitto

@@ -1,0 +1,84 @@
+Level 1
+Ticket | Billet | Kippu | Pasaje | Fahrkarte
+Passport | Passeport | Pasupooto | Pasaporte | Reisepass
+Bag | Sac | Kaban | Bolso | Sumka
+Map | Carte | Mappa | Karte | Chizu
+Hotel | Hôtel | Hoteru | Albergo | Hotel
+Train | Train | Densha | Tren | Zug
+Bus | Bus | Basu | Autobús | Autobus
+Taxi | Taxi | Takushi | Taxi | Taksi
+Airport | Aéroport | Kuukou | Aeropuerto | Flughafen
+Plane | Avion | Hikouki | Avion | Flugzeug
+Car | Voiture | Kuruma | Coche | Mashina
+Station | Gare | Eki | Estación | Bahnhof
+Travel | Voyage | Ryokou | Viaje | Reise
+Tourist | Touriste | Kankoukyaku | Turista | Turist
+Guide | Guide | Gaido | Guía | Gid
+
+Level 2
+Reservation | Réservation | Yoyaku | Reserva | Reservierung
+Suitcase | Valise | Sutsukeesu | Maleta | Koffer
+Luggage | Bagage | Nimotsu | Equipaje | Gepäck
+Visa | Visa | Biza | Visum | Viza
+Customs | Douane | Zeikan | Aduana | Tamozhnya
+Gate | Porte | Geeto | Puerta | Tor
+Boarding pass | Carte d’embarquement | Tojouken | Tarjeta | Bordkarte
+Check-in | Enregistrement | Chekkuin | Facturación | Registratsiya
+Departure | Départ | Shuppatsu | Salida | Abfahrt
+Arrival | Arrivée | Touchaku | Llegada | Pribytie
+Platform | Quai | Ho-mu | Andén | Bahnsteig
+Schedule | Horaire | Sukejuru | Horario | Raspisanie
+Currency | Devise | Tsuka | Moneda | Valyuta
+Foreign exchange | Change | Ryougae | Cambio | Obmen valyuty
+Embassy | Ambassade | Taishikan | Embajada | Posol'stvo
+
+Level 3
+Ferry | Ferry | Ferii | Ferry | Fähre
+Ship | Bateau | Fune | Barco | Korabl'
+Cruise | Croisière | Kuruzu | Crucero | Kreuzfahrt
+Bus stop | Arrêt de bus | Basutei | Parada | Bushaltestelle
+Subway | Métro | Chikatetsu | Metro | U-Bahn
+Exit | Sortie | Deguchi | Salida | Vykhod
+Entrance | Entrée | Iriguchi | Entrada | Vkhod
+Road | Route | Michi | Carretera | Doroga
+Bridge | Pont | Hashi | Puente | Most
+Tunnel | Tunnel | Tonneru | Túnel | Tunel'
+Border | Frontière | Kokkyou | Frontera | Granitsa
+Island | Île | Shima | Isla | Ostrov
+Mountain | Montagne | Yama | Montaña | Gora
+Beach | Plage | Hama | Playa | Plyazh
+Lake | Lac | Mizuumi | Lago | Ozero
+
+Level 4
+Travel insurance | Assurance voyage | Ryokou hoken | Seguro | Versicherung
+Backpack | Sac à dos | Ryukku | Mochila | Rucksack
+Ticket office | Guichet | Kippu uriba | Taquilla | Fahrkartenschalter
+Travel agency | Agence de voyage | Ryokou gaisha | Agencia | Reisebüro
+Souvenir | Souvenir | Omiyage | Recuerdo | Suvenir
+Camera | Caméra | Kamera | Cámara | Kamera
+Photo | Photo | Shashin | Foto | Foto
+Hotel room | Chambre | Heya | Habitación | Zimmer
+Reception | Réception | Uketsuke | Recepción | Rezeption
+Key | Clé | Kagi | Llave | Schlüssel
+Elevator | Ascenseur | Erebeta | Ascensor | Aufzug
+Stairs | Escalier | Kaidan | Escalera | Treppe
+Floor | Étage | Kai | Piso | Etage
+Tour | Tour | Tsuaa | Tour | Besichtigung
+Excursion | Excursion | Ensoku | Excursión | Ausflug
+
+Level 5
+Guidebook | Guide de voyage | Gaidobukku | Guía | Reiseführer
+Hostel | Auberge de jeunesse | Hosuteru | Hostal | Jugendherberge
+Guesthouse | Maison d’hôtes | Gesutohausu | Casa | Pension
+Bunk bed | Lit superposé | Danka beddo | Litera | Etagenbett
+Camping | Camping | Kyanpu | Camping | Camping
+Tent | Tente | Tento | Tienda | Zelt
+Hiking | Randonnée | Haikingu | Senderismo | Wandern
+Path | Sentier | Komichi | Camino | Pfad
+Travel budget | Budget voyage | Ryokou yosan | Presupuesto | Reisebudget
+Itinerary | Itinéraire | Keikaku | Itinerario | Reiseplan
+Reservation number | Numéro de réservation | Yoyaku bango | Número | Buchungsnummer
+Booking | Réservation | Bukkingu | Reserva | Buchung
+Travel companion | Compagnon de voyage | Douryokousha | Compañero | Reisebegleiter
+Flight | Vol | Furaito | Vuelo | Flug
+Transit | Transit | Toranzitto | Tránsito | Transit

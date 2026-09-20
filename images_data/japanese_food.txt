@@ -1,0 +1,7 @@
+Level 1
+Apple,Ringo,apple.jpg
+Bread,Pan,bread.jpg
+Water,Mizu,water.jpg
+Milk,Gyunyu,milk.jpg
+Rice,Gohan,rice.jpg
+Cheese,Queso,cheese.jpg

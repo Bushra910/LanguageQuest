@@ -1,0 +1,6 @@
+Level 1
+Ticket,Billet,ticket.jpg
+Passport,Passeport,passport.jpg
+Bag,Sac,bag.jpg
+Map,Carte,map.jpg
+Plane,Avion,plane.jpg

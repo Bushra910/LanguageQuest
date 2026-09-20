@@ -1,0 +1,86 @@
+Level 1
+Hello | Privet
+Thank you | Spasibo
+Yes | Da
+No | Net
+Please | Pozhaluysta
+Excuse me | Izvinite
+Sorry | Prostite
+Where is...? | Gde ...?
+How much? | Skolko stoit?
+Help! | Pomogite!
+I don’t understand | Ya ne ponimayu
+Do you speak English? | Vy govorite po-angliyski?
+Bathroom | Gde tualet?
+I’m lost | Ya poteryalsya / poteryalas
+Goodbye | Do svidaniya
+
+Level 2
+I need a doctor | Mne nuzhen vrach
+Is there Wi-Fi? | Yest Wi-Fi?
+Can you help me? | Vy mozhete mne pomoch?
+I’m allergic to... | U menya allergiya na ...
+Where can I buy a ticket? | Gde kupit bilet?
+What time does it open? | Vo skolko otkryvaetsya?
+Where is the bus stop? | Gde avtobusnaya ostanovka?
+How do I get to...? | Kak popast v ...?
+Is this seat taken? | Eto mesto zanyato?
+Can I have the menu? | Mozhno menyu?
+I’m vegetarian | Ya vegetarianets / vegetarianets
+Where is the nearest hospital? | Gde blizhayshaya bolnitsa?
+Do you accept credit cards? | Vy prinimaete karty?
+Can you speak slowly? | Govorite pomedlennee, pozhaluysta
+Where can I exchange money? | Gde obmenyat dengi?
+
+
+Level 3
+Is there a discount? | Yest skidka?
+How long does it take? | Skolko vremeni eto zaymet?
+Where can I rent a car? | Gde arendovat mashinu?
+Can you call a taxi? | Mozhete vyzvat taksi?
+What’s the best way to...? | Kak luchshe vsego popast v ...?
+Where can I find souvenirs? | Gde kupit suveniry?
+Can you recommend a restaurant? | Posovetuyte restoran
+Is it safe here? | Zdes bezopasno?
+Where is the police station? | Gde politseyskiy uchastok?
+Can you show me on the map? | Pokazhite na karte, pozhaluysta
+Is there a pharmacy nearby? | Yest apteka ryadom?
+Do you have a room available? | U vas yest svobodnyy nomer?
+I have a reservation | U menya bron
+Can I pay by card? | Mozhno oplatit kartoy?
+Is breakfast included? | Zavtrak vklyuchen?
+
+Level 4
+Where is the train station? | Gde vokzal?
+Can I get a refund? | Mozhno vernut dengi?
+What time does the train leave? | Vo skolko otpravlyaetsya poezd?
+Is there a direct bus? | Yest pryamoy avtobus?
+Do you have a map? | Yest karta?
+Can I have a receipt? | Mozhno chek?
+I lost my passport | Ya poteryal pasport
+Can you help me find my hotel? | Pomogite nayti moy otel
+Where can I buy souvenirs? | Gde kupit suveniry?
+Is this the right platform? | Eto pravilnaya platforma?
+How do I get to the airport? | Kak doehat do aeroporta?
+Where is the nearest ATM? | Gde blizhayshiy bankomat?
+Can you write it down? | Mozhete zapisat?
+Is tipping common here? | Zdes dayut chayevye?
+Is smoking allowed? | Mozhno kurit?
+
+
+Level 5
+Can you recommend local attractions? | Posovetuyte mestnye dostoprimechatelnosti
+Is there a medical clinic nearby? | Yest medpunkt ryadom?
+I need emergency assistance | Mne nuzhna ekstrennaya pomoshch
+Can I extend my stay? | Mozhno prodlit prozhivanie?
+Is there a laundry service? | Yest prachechnaya?
+Where can I buy tickets for the museum? | Gde kupit bilety v muzey?
+What time does the museum close? | Vo skolko zakryvayetsya muzey?
+Can I have a wake-up call? | Mozhno zayavit zvonok-budilnik?
+Where can I park my car? | Gde postavit mashinu?
+Do you offer guided tours? | Yest ekskursii s gidom?
+Is there a bus to the city center? | Yest avtobus v tsentr?
+Can I exchange money here? | Zdes mozhno obmenyat dengi?
+Is there a pharmacy open 24 hours? | Apteka rabotaet kruglosutochno?
+Can you recommend a local dish? | Posovetuyte mestnoe blyudo
+Can you help me book a taxi? | Pomogite zakazat taksi

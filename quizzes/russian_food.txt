@@ -1,0 +1,101 @@
+Level 1
+
+Rice | Ris | Pain | Panqueque | Gyoza
+Water | Voda | Supu | Pain | Panqueque
+Milk | Moloko | Supu | Gyoza | Pan
+Bread | Khleb | Pain | Gyoza | Manju
+Apple | Yabloko | Supu | Pan | Painappuru
+Egg | Yaitso | Pain | Supu | Gyoza
+Tea | Chay | Pain | Gyoza | Panqueque
+Soup | Sup | Supu | Pain | Panqueque
+Fish | Ryba | Supu | Pain | Panqueque
+Meat | Myaso | Pain | Supu | Gyoza
+Chicken | Kuritsa | Supu | Pain | Panqueque
+Noodles | Lapsha | Pain | Gyoza | Supu
+Sugar | Sakhar | Pain | Supu | Panqueque
+Salt | Sol | Supu | Pain | Gyoza
+Cake | Tort | Pain | Supu | Panqueque
+
+
+---
+
+Level 2
+
+Beef | Govyadina | Pain | Supu | Gyoza
+Pork | Svinina | Pain | Supu | Panqueque
+Duck | Utka | Supu | Pain | Panqueque
+Shrimp | Krevetka | Supu | Pain | Gyoza
+Tofu | Tofu | Pain | Supu | Manju
+Cheese | Syr | Supu | Pain | Panqueque
+Butter | Maslo | Supu | Pain | Gyoza
+Honey | Myod | Pain | Supu | Manju
+Juice | Sok | Pain | Supu | Panqueque
+Coffee | Kofe | Supu | Pain | Gyoza
+Beer | Pivo | Pain | Supu | Panqueque
+Wine | Vino | Supu | Pain | Manju
+Mushroom | Grib | Pain | Supu | Gyoza
+Carrot | Morkov | Pain | Supu | Panqueque
+Potato | Kartofel | Pain | Supu | Gyoza
+
+
+---
+
+Level 3
+
+Tomato | Pomidor | Pain | Supu | Gyoza
+Cucumber | Ogurets | Pain | Supu | Manju
+Lettuce | Salat | Pain | Gyoza | Panqueque
+Cabbage | Kapusta | Pain | Supu | Gyoza
+Spinach | Shpinat | Pain | Supu | Manju
+Pepper | Perec | Pain | Supu | Gyoza
+Onion | Luk | Pain | Supu | Panqueque
+Garlic | Chesnok | Pain | Supu | Gyoza
+Ginger | Imbir | Pain | Supu | Panqueque
+Chili | Chili | Pain | Supu | Manju
+Lemon | Limon | Pain | Supu | Gyoza
+Orange | Apelsin | Pain | Supu | Panqueque
+Banana | Banan | Pain | Supu | Manju
+Grape | Vinograd | Pain | Supu | Gyoza
+Strawberry | Klubnika | Pain | Supu | Manju
+
+
+---
+
+Level 4
+
+Pineapple | Ananas | Pain | Supu | Gyoza
+Watermelon | Arbuz | Pain | Supu | Panqueque
+Mango | Mango | Pain | Supu | Manju
+Peach | Persik | Pain | Supu | Gyoza
+Pear | Grusha | Pain | Supu | Panqueque
+Plum | Sliva | Pain | Supu | Manju
+Cherry | Vishnya | Pain | Supu | Gyoza
+Coconut | Kokos | Pain | Supu | Panqueque
+Peanut | Arahis | Pain | Supu | Manju
+Almond | Mindal | Pain | Supu | Gyoza
+Walnut | Gretskiy orekh | Pain | Supu | Panqueque
+Raisin | Izyum | Pain | Supu | Manju
+Jam | Dzhem | Pain | Supu | Gyoza
+Yogurt | Yogurt | Pain | Supu | Panqueque
+Ice cream | Morozhenoe | Pain | Supu | Gyoza
+
+
+---
+
+Level 5
+
+Dumpling | Pelmeni | Pain | Supu | Gyoza
+Bun | Bulochka | Pain | Supu | Panqueque
+Pancake | Blin | Pain | Supu | Manju
+Porridge | Kasha | Pain | Supu | Gyoza
+Hotpot | Ragu | Pain | Supu | Panqueque
+Fried Rice | Zharenny ris | Pain | Supu | Gyoza
+Fried Noodles | Zharennaya lapsha | Pain | Supu | Manju
+Spring Roll | Rulet | Pain | Supu | Gyoza
+Sausage | Kolbasa | Pain | Supu | Panqueque
+Bacon | Bekon | Pain | Supu | Gyoza
+Steak | Steyk | Pain | Supu | Manju
+Roast Duck | Zharennaya utka | Pain | Supu | Gyoza
+Spicy Tofu | Ostriy tofu | Pain | Supu | Panqueque
+Sweet and Sour Pork | Svinina kislo-sladkaya | Pain | Supu | Gyoza
+Barbecue | Barbekyu | Pain | Supu | Manju

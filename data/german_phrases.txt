@@ -1,0 +1,89 @@
+Level 1
+Hello | Hallo
+Thank you | Danke
+Yes | Ja
+No | Nein
+Please | Bitte
+Excuse me | Entschuldigung
+Sorry | Es tut mir leid
+Where is...? | Wo ist ... ?
+How much? | Wie viel kostet das?
+Help! | Hilfe!
+I don’t understand | Ich verstehe nicht
+Do you speak English? | Sprechen Sie Englisch?
+Bathroom | Wo ist die Toilette?
+I’m lost | Ich habe mich verlaufen
+Goodbye | Auf Wiedersehen
+
+
+Level 2
+I need a doctor | Ich brauche einen Arzt
+Is there Wi-Fi? | Gibt es WLAN?
+Can you help me? | Können Sie mir helfen?
+I’m allergic to... | Ich bin allergisch gegen ...
+Where can I buy a ticket? | Wo kann ich ein Ticket kaufen?
+What time does it open? | Wann öffnet es?
+Where is the bus stop? | Wo ist die Bushaltestelle?
+How do I get to...? | Wie komme ich zu ... ?
+Is this seat taken? | Ist dieser Platz frei?
+Can I have the menu? | Kann ich die Speisekarte haben?
+I’m vegetarian | Ich bin Vegetarier/Vegetarierin
+Where is the nearest hospital? | Wo ist das nächste Krankenhaus?
+Do you accept credit cards? | Akzeptieren Sie Kreditkarten?
+Can you speak slowly? | Können Sie langsam sprechen?
+Where can I exchange money? | Wo kann ich Geld wechseln?
+
+
+Level 3
+Is there a discount? | Gibt es einen Rabatt?
+How long does it take? | Wie lange dauert es?
+Where can I rent a car? | Wo kann ich ein Auto mieten?
+Can you call a taxi? | Können Sie ein Taxi rufen?
+What’s the best way to...? | Wie komme ich am besten zu ... ?
+Where can I find souvenirs? | Wo finde ich Souvenirs?
+Can you recommend a restaurant? | Können Sie ein Restaurant empfehlen?
+Is it safe here? | Ist es hier sicher?
+Where is the police station? | Wo ist die Polizeistation?
+Can you show me on the map? | Können Sie es mir auf der Karte zeigen?
+Is there a pharmacy nearby? | Gibt es eine Apotheke in der Nähe?
+Do you have a room available? | Haben Sie ein Zimmer frei?
+I have a reservation | Ich habe eine Reservierung
+Can I pay by card? | Kann ich mit Karte bezahlen?
+Is breakfast included? | Ist das Frühstück inbegriffen?
+
+
+Level 4
+Where is the train station? | Wo ist der Bahnhof?
+Can I get a refund? | Kann ich eine Rückerstattung bekommen?
+What time does the train leave? | Wann fährt der Zug ab?
+Is there a direct bus? | Gibt es einen Direktbus?
+Do you have a map? | Haben Sie eine Karte?
+Can I have a receipt? | Kann ich eine Quittung bekommen?
+I lost my passport | Ich habe meinen Pass verloren
+Can you help me find my hotel? | Können Sie mir helfen, mein Hotel zu finden?
+Where can I buy souvenirs? | Wo kann ich Souvenirs kaufen?
+Is this the right platform? | Ist das der richtige Bahnsteig?
+How do I get to the airport? | Wie komme ich zum Flughafen?
+Where is the nearest ATM? | Wo ist der nächste Geldautomat?
+Can you write it down? | Können Sie das aufschreiben?
+Is tipping common here? | Gibt man hier Trinkgeld?
+Is smoking allowed? | Darf man hier rauchen?
+
+
+
+Level 5
+Can you recommend local attractions? | Können Sie lokale Sehenswürdigkeiten empfehlen?
+Is there a medical clinic nearby? | Gibt es eine Klinik in der Nähe?
+I need emergency assistance | Ich brauche dringend Hilfe
+Can I extend my stay? | Kann ich meinen Aufenthalt verlängern?
+Is there a laundry service? | Gibt es einen Wäscheservice?
+Where can I buy tickets for the museum? | Wo kann ich Tickets für das Museum kaufen?
+What time does the museum close? | Wann schließt das Museum?
+Can I have a wake-up call? | Kann ich einen Weckruf bekommen?
+Where can I park my car? | Wo kann ich mein Auto parken?
+Do you offer guided tours? | Bieten Sie Führungen an?
+Is there a bus to the city center? | Gibt es einen Bus ins Stadtzentrum?
+Can I exchange money here? | Kann ich hier Geld wechseln?
+Is there a pharmacy open 24 hours? | Gibt es eine Apotheke, die 24 Stunden geöffnet ist?
+Can you recommend a local dish? | Können Sie ein regionales Gericht empfehlen?
+Can you help me book a taxi? | Können Sie mir helfen, ein Taxi zu bestellen?

@@ -1,0 +1,101 @@
+Level 1
+
+Rice | Arroz | Pain | Brot | Pan
+Water | Agua | Milch | Tofu | Jam
+Milk | Leche | Supu | Ramen | Painappuru
+Bread | Pan | Supu | Tamanegi | Chahan
+Apple | Manzana | Kamo Roosuto | Gyoza | Subuta
+Egg | Huevo | Tofu | Rakkasei | Remon
+Tea | Té | Painappuru | Biiru | Mabo Dofu
+Soup | Sopa | Supu | Mango | Yoguruto
+Fish | Pescado | Pain | Pan | Okayu
+Meat | Carne | Pan | Remon | Yoguruto
+Chicken | Pollo | Gyoza | Ramen | Men
+Noodles | Fideos | Satou | Gohan | Painappuru
+Sugar | Azúcar | Mizu | Gohan | Manju
+Salt | Sal | Pain | Supu | Supuun
+Cake | Pastel | Gyoza | Gohan | Chahan
+
+
+---
+
+Level 2
+
+Beef | Carne de res | Chahan | Painappuru | Riso
+Pork | Cerdo | Supu | Gyoza | Yoguruto
+Duck | Pato | Hotcake | Ramen | Pan
+Shrimp | Camarón | Supuun | Supu | Gohan
+Tofu | Tofu | Supu | Ramen | Gohan
+Cheese | Queso | Remon | Ramen | Manju
+Butter | Mantequilla | Supu | Sopa | Pain
+Honey | Miel | Pain | Gohan | Pan
+Juice | Jugo | Rakkasei | Gyoza | Kamo Roosuto
+Coffee | Café | Ramen | Supu | Okayu
+Beer | Cerveza | Pain | Pan | Manju
+Wine | Vino | Tofu | Gyoza | Hotcake
+Mushroom | Hongo | Subuta | Supu | Pan
+Carrot | Zanahoria | Ramen | Pan | Gohan
+Potato | Patata | Supu | Pan | Painappuru
+
+
+---
+
+Level 3
+
+Tomato | Tomate | Hotcake | Pan | Gyoza
+Cucumber | Pepino | Riso | Pain | Supu
+Lettuce | Lechuga | Ramen | Gohan | Painappuru
+Cabbage | Repollo | Mizu | Supu | Subuta
+Spinach | Espinaca | Riso | Gyoza | Tofu
+Pepper | Pimiento | Gohan | Tofu | Supu
+Onion | Cebolla | Pain | Gyoza | Men
+Garlic | Ajo | Supu | Pain | Chahan
+Ginger | Jengibre | Remon | Manju | Supu
+Chili | Chile | Pan | Pan | Supu
+Lemon | Limón | Men | Pain | Supu
+Orange | Naranja | Gyoza | Supu | Pain
+Banana | Plátano | Tofu | Supu | Pan
+Grape | Uva | Ramen | Supu | Chahan
+Strawberry | Fresa | Gohan | Pan | Gyoza
+
+
+---
+
+Level 4
+
+Pineapple | Piña | Men | Supu | Gyoza
+Watermelon | Sandía | Pan | Pain | Painappuru
+Mango | Mango | Supu | Pan | Pain
+Peach | Melocotón | Manju | Supu | Gyoza
+Pear | Pera | Supu | Pan | Pain
+Plum | Ciruela | Gohan | Supu | Tofu
+Cherry | Cereza | Supu | Men | Hotcake
+Coconut | Coco | Gohan | Supu | Gyoza
+Peanut | Cacahuete | Supu | Pan | Supu
+Almond | Almendra | Pain | Supu | Men
+Walnut | Nuez | Ramen | Pan | Supu
+Raisin | Pasa | Riso | Supu | Gyoza
+Jam | Mermelada | Pan | Supu | Pain
+Yogurt | Yogur | Supu | Manju | Hotcake
+Ice cream | Helado | Supu | Pain | Chahan
+
+
+---
+
+Level 5
+
+Dumpling | Empanadilla | Gyoza | Pain | Manju
+Bun | Bollo | Supu | Pain | Pan
+Pancake | Panqueque | Supu | Pain | Men
+Porridge | Gachas | Supu | Gyoza | Pain
+Hotpot | Estofado | Supu | Pan | Gyoza
+Fried Rice | Arroz frito | Gohan | Pan | Gyoza
+Fried Noodles | Fideos fritos | Ramen | Gyoza | Supu
+Spring Roll | Rollito | Harumaki | Supu | Pan
+Sausage | Salchicha | Pan | Gyoza | Supu
+Bacon | Tocino | Supu | Pan | Chahan
+Steak | Bistec | Gyoza | Pain | Supu
+Roast Duck | Pato asado | Supu | Pan | Pain
+Spicy Tofu | Tofu picante | Supu | Manju | Gyoza
+Sweet and Sour Pork | Cerdo agridulce | Supu | Pain | Gohan
+Barbecue | Barbacoa | Supu | Pan | Gyoza

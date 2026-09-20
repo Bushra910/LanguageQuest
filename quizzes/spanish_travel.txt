@@ -1,0 +1,84 @@
+Level 1
+Guidebook | Putevoditel' | Gaidobukku | Reiseführer | Guida turistica
+Hostel | Hostel | Hosuteru | Jugendherberge | Ostello
+Guesthouse | Gostevoy dom | Gesutohausu | Pension | Pensione
+Bunk bed | Dvukhyarusnaya krovat' | Danka beddo | Etagenbett | Letto a castello
+Camping | Kemping | Kyanpu | Camping | Campeggio
+Tent | Palatka | Tento | Zelt | Tenda
+Hiking | Peshiy pokhod | Haikingu | Wandern | Escursionismo
+Path | Tropinka | Komichi | Pfad | Sentiero
+Travel budget | Byudzhet puteshestviya | Ryokou yosan | Reisebudget | Budget di viaggio
+Itinerary | Marshrut | Keikaku | Reiseplan | Itinerario
+Reservation number | Nomer bronirovaniya | Yoyaku bango | Buchungsnummer | Numero di prenotazione
+Booking | Bronirovanie | Bukkingu | Buchung | Prenotazione
+Travel companion | Poputchik | Douryokousha | Reisebegleiter | Compagno di viaggio
+Flight | Reys | Furaito | Flug | Volo
+Transit | Tranzit | Toranzitto | Transit | Transito
+
+Level 2
+Reservation | Reserva | Yoyaku | Reservierung | Bron'
+Suitcase | Maleta | Sutsukeesu | Koffer | Chemodan
+Luggage | Equipaje | Nimotsu | Gepäck | Bagazh
+Visa | Visado | Biza | Visum | Viza
+Customs | Aduana | Zeikan | Zoll | Tamozhnya
+Gate | Puerta | Geeto | Tor | Vyhod
+Boarding pass | Tarjeta de embarque | Tojouken | Bordkarte | Posadochny talon
+Check-in | Facturación | Chekkuin | Check-in | Registratsiya
+Departure | Salida | Shuppatsu | Abfahrt | Otpravlenie
+Arrival | Llegada | Touchaku | Ankunft | Pribytie
+Platform | Andén | Ho-mu | Bahnsteig | Platforma
+Schedule | Horario | Sukejuru | Fahrplan | Raspisanie
+Currency | Moneda | Tsuka | Währung | Valyuta
+Foreign exchange | Cambio | Ryougae | Wechselstube | Obmen valyuty
+Embassy | Embajada | Taishikan | Botschaft | Posol'stvo
+
+Level 3
+Ferry | Ferry | Ferii | Fähre | Parom
+Ship | Barco | Fune | Schiff | Korabl'
+Cruise | Crucero | Kuruzu | Kreuzfahrt | Kruiz
+Bus stop | Parada | Basutei | Bushaltestelle | Ostanovka
+Subway | Metro | Chikatetsu | U-Bahn | Metro
+Exit | Salida | Deguchi | Ausgang | Vykhod
+Entrance | Entrada | Iriguchi | Eingang | Vkhod
+Road | Carretera | Michi | Straße | Doroga
+Bridge | Puente | Hashi | Brücke | Most
+Tunnel | Túnel | Tonneru | Tunnel | Tunel'
+Border | Frontera | Kokkyou | Grenze | Granitsa
+Island | Isla | Shima | Insel | Ostrov
+Mountain | Montaña | Yama | Berg | Gora
+Beach | Playa | Hama | Strand | Plyazh
+Lake | Lago | Mizuumi | See | Ozero
+
+Level 4
+Travel insurance | Seguro de viaje | Ryokou hoken | Reiseversicherung | Strakhovka dlya puteshestviy
+Backpack | Mochila | Ryukku | Rucksack | Ryukzak
+Ticket office | Taquilla | Kippu uriba | Fahrkartenschalter | Kassa
+Travel agency | Agencia de viaje | Ryokou gaisha | Reisebüro | Turagentstvo
+Souvenir | Recuerdo | Omiyage | Souvenir | Suvenir
+Camera | Cámara | Kamera | Kamera | Kamera
+Photo | Foto | Shashin | Foto | Foto
+Hotel room | Habitación | Heya | Zimmer | Nomer
+Reception | Recepción | Uketsuke | Rezeption | Rezeption
+Key | Llave | Kagi | Schlüssel | Klyuch
+Elevator | Ascensor | Erebeta | Aufzug | Lift
+Stairs | Escalera | Kaidan | Treppe | Lestnitsa
+Floor | Piso | Kai | Etage | Etazh
+Tour | Tour | Tsuaa | Besichtigung | Ekskursiya
+Excursion | Excursión | Ensoku | Ausflug | Poyezdka
+
+Level 5
+Guidebook | Guía de viaje | Gaidobukku | Reiseführer | Putevoditel'
+Hostel | Hostal | Hosuteru | Jugendherberge | Hostel
+Guesthouse | Casa de huéspedes | Gesutohausu | Pension | Gostevoy dom
+Bunk bed | Litera | Danka beddo | Etagenbett | Dvukhyarusnaya krovat'
+Camping | Camping | Kyanpu | Camping | Kemping
+Tent | Tienda | Tento | Zelt | Palatka
+Hiking | Senderismo | Haikingu | Wandern | Peshiy pokhod
+Path | Camino | Komichi | Pfad | Tropinka
+Travel budget | Presupuesto de viaje | Ryokou yosan | Reisebudget | Byudzhet puteshestviya
+Itinerary | Itinerario | Keikaku | Reiseplan | Marshrut
+Reservation number | Número de reserva | Yoyaku bango | Buchungsnummer | Nomer bronirovaniya
+Booking | Reserva | Bukkingu | Buchung | Bronirovanie
+Travel companion | Compañero de viaje | Douryokousha | Reisebegleiter | Poputchik
+Flight | Vuelo | Furaito | Flug | Reys
+Transit | Tránsito | Toranzitto | Transit | Tranzit

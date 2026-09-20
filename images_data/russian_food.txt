@@ -1,0 +1,7 @@
+Level 1
+Apple,Yabloko,apple.jpg
+Bread,Khleb,bread.jpg
+Water,Voda,water.jpg
+Milk,Moloko,milk.jpg
+Rice,Ris,rice.jpg
+Cheese,Queso,cheese.jpg

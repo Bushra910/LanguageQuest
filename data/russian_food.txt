@@ -1,0 +1,87 @@
+
+Level 1
+Rice | Ris
+Water | Voda
+Milk | Moloko
+Bread | Khleb
+Apple | Yabloko
+Egg | Yaitso
+Tea | Chay
+Soup | Sup
+Fish | Ryba
+Meat | Myaso
+Chicken | Kuritsa
+Noodles | Lapsha
+Sugar | Sakhar
+Salt | Sol
+Cake | Tort
+
+
+Level 2
+Beef | Govyadina
+Pork | Svinina
+Duck | Utka
+Shrimp | Krevetka
+Tofu | Tofu
+Cheese | Syr
+Butter | Maslo
+Honey | Myod
+Juice | Sok
+Coffee | Kofe
+Beer | Pivo
+Wine | Vino
+Mushroom | Grib
+Carrot | Morkov
+Potato | Kartofel
+
+Level 3
+Tomato | Pomidor
+Cucumber | Ogurets
+Lettuce | Salat
+Cabbage | Kapusta
+Spinach | Shpinat
+Pepper | Perets
+Onion | Luk
+Garlic | Chesnok
+Ginger | Imbir
+Chili | Ostryi Perets
+Lemon | Limón
+Orange | Apelsin
+Banana | Banan
+Grape | Vinograd
+Strawberry | Klubnika
+
+Level 4
+Pineapple | Ananas
+Watermelon | Arbuz
+Mango | Mango
+Peach | Persik
+Pear | Grusha
+Plum | Sliva
+Cherry | Vishnya
+Coconut | Kokos
+Peanut | Arachis
+Almond | Mindal
+Walnut | Gretskiy Orekh
+Raisin | Izyum
+Jam | Dzhem
+Yogurt | Yogurt
+Ice cream | Morozhenoe
+
+
+Level 5
+Dumpling | Pelmeni
+Bun | Pirozhok
+Pancake | Blin
+Porridge | Kasha
+Hotpot | Fondyu (not common — often just “Goryachaya Yeda”)
+Fried Rice | Zhareny Ris
+Fried Noodles | Zharenye Lapsha
+Spring Roll | Rulet
+Sausage | Kolbasa
+Bacon | Bekon
+Steak | Steyk
+Roast Duck | Zharennaya Utka
+Spicy Tofu | Ostryi Tofu
+Sweet and Sour Pork | Svinina v Kislo-sladkom Souse
+Barbecue | Shashlyk

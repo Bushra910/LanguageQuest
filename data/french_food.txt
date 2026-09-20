@@ -1,0 +1,34 @@
+Level 1
+Bread|Pain
+Water|Eau
+Wine|Vin
+Cheese|Fromage
+Meat|Viande
+
+Level 2
+Restaurant|Restaurant
+Menu|Menu
+Delicious|Délicieux
+Fork|Fourchette
+Knife|Couteau
+
+Level 3
+Croissant|Croissant
+Baguette|Baguette
+Escargot|Escargot
+Ratatouille|Ratatouille
+Crème Brûlée|Crème Brûlée
+
+Level 4
+Ingredients|Ingrédients
+Recipe|Recette
+Spicy|Épicé
+Sweet|Sucré
+Bitter|Amer
+
+Level 5
+Cuisine|Cuisine
+Chef|Chef
+Gourmet|Gourmet
+Traditional|Traditionnel
+Authentic|Authentique

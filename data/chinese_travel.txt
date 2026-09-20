@@ -1,0 +1,86 @@
+Level 1
+Ticket | Piao
+Passport | Huzhao
+Bag | Bao
+Map | Ditu
+Hotel | Jiudian
+Train | Huoche
+Bus | Gongjiaoche
+Taxi | Chuzuche
+Airport | Jichang
+Plane | Feiji
+Car | Qiche
+Station | Chezhan
+Travel | Luxing
+Tourist | Luyoukezhe
+Guide | Daoyou
+
+Level 2
+Reservation | Yuding
+Suitcase | Xiangzi
+Luggage | Xingli
+Visa | Qianzheng
+Customs | Haiguan
+Gate | Dengjikou
+Boarding pass | Dengjipai
+Check-in | Dengji
+Departure | Chufa
+Arrival | Daoda
+Platform | Zhantai
+Schedule | Shijianbiao
+Currency | Huobi
+Foreign exchange | Huilv duihuan
+Embassy | Dashiguan
+
+
+Level 3
+Ferry | Lunbo
+Ship | Chuan
+Cruise | Youlun
+Bus stop | Chezhan
+Subway | Ditie
+Exit | Chukou
+Entrance | Rukou
+Road | Malu
+Bridge | Qiao
+Tunnel | Suidao
+Border | Bianjie
+Island | Dao
+Mountain | Shanj
+Beach | Shatan
+Lake | Hu
+
+Level 4
+Travel insurance | Luxing baoxian
+Backpack | Beibao
+Ticket office | Shoupiaochu
+Travel agency | Lvxingshe
+Souvenir | Jinianpin
+Camera | Xiangji
+Photo | Zhaopian
+Hotel room | Fangjian
+Reception | Qiantai
+Key | Yaoshi
+Elevator | Dianti
+Stairs | Louti
+Floor | Louceng
+Tour | Luyou
+Excursion | Youting
+
+
+Level 5
+Guidebook | Daoyoushu
+Hostel | Lüguan
+Guesthouse | Binguan
+Bunk bed | Shangxiapu
+Camping | Luying
+Tent | Zhangpeng
+Hiking | Pa bu
+Path | Xiaolu
+Travel budget | Luxing yusuan
+Itinerary | Xingcheng anpai
+Reservation number | Yuding haoma
+Booking | Dingpiao
+Travel companion | Tongxing ren
+Flight | Hangban
+Transit | Zhuanji

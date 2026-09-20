@@ -1,0 +1,85 @@
+Level 1
+Ticket | Ticket
+Passport | Reisepass
+Bag | Tasche
+Map | Karte
+Hotel | Hotel
+Train | Zug
+Bus | Bus
+Taxi | Taxi
+Airport | Flughafen
+Plane | Flugzeug
+Car | Auto
+Station | Bahnhof
+Travel | Reise
+Tourist | Tourist
+Guide | Reiseführer
+
+Level 2
+Reservation | Reservierung
+Suitcase | Koffer
+Luggage | Gepäck
+Visa | Visum
+Customs | Zoll
+Gate | Gate
+Boarding pass | Bordkarte
+Check-in | Check-in
+Departure | Abfahrt
+Arrival | Ankunft
+Platform | Bahnsteig
+Schedule | Fahrplan
+Currency | Währung
+Foreign exchange | Geldwechsel
+Embassy | Botschaft
+
+Level 3
+Ferry | Fähre
+Ship | Schiff
+Cruise | Kreuzfahrt
+Bus stop | Bushaltestelle
+Subway | U-Bahn
+Exit | Ausgang
+Entrance | Eingang
+Road | Straße
+Bridge | Brücke
+Tunnel | Tunnel
+Border | Grenze
+Island | Insel
+Mountain | Berg
+Beach | Strand
+Lake | See
+
+Level 4
+Travel insurance | Reiseversicherung
+Backpack | Rucksack
+Ticket office | Fahrkartenschalter
+Travel agency | Reisebüro
+Souvenir | Souvenir
+Camera | Kamera
+Photo | Foto
+Hotel room | Zimmer
+Reception | Rezeption
+Key | Schlüssel
+Elevator | Aufzug
+Stairs | Treppe
+Floor | Etage
+Tour | Tour
+Excursion | Ausflug
+
+
+Level 5
+Guidebook | Reiseführerbuch
+Hostel | Hostel
+Guesthouse | Pension
+Bunk bed | Etagenbett
+Camping | Camping
+Tent | Zelt
+Hiking | Wandern
+Path | Weg
+Travel budget | Reisebudget
+Itinerary | Reiseplan
+Reservation number | Reservierungsnummer
+Booking | Buchung
+Travel companion | Reisebegleiter
+Flight | Flug
+Transit | Umsteigen
