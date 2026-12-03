@@ -1,0 +1,84 @@
+Level 1
+Hello | Ciao | Mi sono perso / persa | Posso cambiare i soldi qui? | Può aiutarmi a trovare il mio hotel?
+Thank you | Grazie | Arrivederci | Posso cambiare i soldi qui? | Sono vegetariano / vegetariana
+Yes | Sì | Dove posso cambiare i soldi? | C’è uno sconto? | È la piattaforma giusta?
+No | No | È comune lasciare la mancia qui? | Dove posso comprare un biglietto? | C’è uno sconto?
+Please | Per favore | Può consigliarmi attrazioni locali? | Dov’è l’ospedale più vicino? | No
+Excuse me | Mi scusi | Quanto costa? | Può chiamare un taxi? | È la piattaforma giusta?
+Sorry | Mi dispiace | Dov’è la stazione dei treni? | La colazione è inclusa? | Può consigliarmi un ristorante?
+Where is...? | Dov’è ... ? | Per favore | È sicuro qui? | Aiuto!
+How much? | Quanto costa? | Può consigliarmi un piatto tipico? | Sono vegetariano / vegetariana | C’è un autobus per il centro?
+Help! | Aiuto! | C’è il Wi-Fi? | Può consigliarmi un piatto tipico? | A che ora chiude il museo?
+I don’t understand | Non capisco | Come arrivo a ... ? | Dove posso trovare dei souvenir? | Può consigliarmi un piatto tipico?
+Do you speak English? | Parla inglese? | Può consigliarmi un ristorante? | Può mostrarmelo sulla mappa? | Dove posso cambiare i soldi?
+Bathroom | Dov’è il bagno? | Arrivederci | Può aiutarmi? | Si può fumare qui?
+I’m lost | Mi sono perso / persa | Dov’è ... ? | Quanto tempo ci vuole? | Si può fumare qui?
+Goodbye | Arrivederci | A che ora chiude il museo? | C’è un servizio lavanderia? | Accettate carte di credito?
+
+Level 2
+I need a doctor | Ho bisogno di un dottore | Può aiutarmi a trovare il mio hotel? | Questo posto è occupato? | Quanto tempo ci vuole?
+Is there Wi-Fi? | C’è il Wi-Fi? | A che ora apre? | Fate visite guidate? | È comune lasciare la mancia qui?
+Can you help me? | Può aiutarmi? | Ciao | Ho perso il passaporto | C’è una farmacia aperta 24 ore?
+I’m allergic to... | Sono allergico / allergica a ... | Ho bisogno di aiuto urgente | Dove posso comprare souvenir? | Può aiutarmi?
+Where can I buy a ticket? | Dove posso comprare un biglietto? | Sono vegetariano / vegetariana | Dov’è la stazione dei treni? | Come arrivo all’aeroporto?
+What time does it open? | A che ora apre? | Sono vegetariano / vegetariana | È sicuro qui? | Aiuto!
+Where is the bus stop? | Dov’è la fermata dell’autobus? | Dov’è ... ? | Posso cambiare i soldi qui? | Mi scusi
+How do I get to...? | Come arrivo a ... ? | Come arrivo all’aeroporto? | Può aiutarmi a trovare il mio hotel? | Posso cambiare i soldi qui?
+Is this seat taken? | Questo posto è occupato? | Dov’è il bagno? | Non capisco | Avete una camera libera?
+Can I have the menu? | Posso avere il menù? | Accettate carte di credito? | C’è un ambulatorio qui vicino? | C’è uno sconto?
+I’m vegetarian | Sono vegetariano / vegetariana | Può aiutarmi a prenotare un taxi? | Non capisco | Dove posso comprare un biglietto?
+Where is the nearest hospital? | Dov’è l’ospedale più vicino? | Dove posso cambiare i soldi? | C’è un autobus diretto? | Parla inglese?
+Do you accept credit cards? | Accettate carte di credito? | C’è uno sconto? | Per favore | Sono allergico / allergica a ...
+Can you speak slowly? | Può parlare lentamente? | Dov’è il bancomat più vicino? | Dove posso trovare dei souvenir? | C’è un autobus diretto?
+Where can I exchange money? | Dove posso cambiare i soldi? | No | Mi sono perso / persa | Dove posso comprare souvenir?
+
+Level 3
+Is there a discount? | C’è uno sconto? | Questo posto è occupato? | Posso avere una chiamata di sveglia? | Si può fumare qui?
+How long does it take? | Quanto tempo ci vuole? | Dove posso cambiare i soldi? | A che ora chiude il museo? | Avete una camera libera?
+Where can I rent a car? | Dove posso noleggiare un’auto? | Può mostrarmelo sulla mappa? | Mi sono perso / persa | Come arrivo a ... ?
+Can you call a taxi? | Può chiamare un taxi? | Come arrivo all’aeroporto? | Grazie | Fate visite guidate?
+What’s the best way to...? | Qual è il modo migliore per arrivare a ... ? | C’è una farmacia aperta 24 ore? | Ho bisogno di aiuto urgente | Non capisco
+Where can I find souvenirs? | Dove posso trovare dei souvenir? | Posso prolungare il soggiorno? | Mi sono perso / persa | Può aiutarmi?
+Can you recommend a restaurant? | Può consigliarmi un ristorante? | Per favore | Sono vegetariano / vegetariana | Sono allergico / allergica a ...
+Is it safe here? | È sicuro qui? | Ho bisogno di aiuto urgente | Sì | Dove posso comprare i biglietti per il museo?
+Where is the police station? | Dov’è la stazione di polizia? | Avete una camera libera? | Posso cambiare i soldi qui? | Questo posto è occupato?
+Can you show me on the map? | Può mostrarmelo sulla mappa? | Dov’è il bagno? | Ho perso il passaporto | Quanto costa?
+Is there a pharmacy nearby? | C’è una farmacia qui vicino? | Arrivederci | Posso avere una chiamata di sveglia? | Può consigliarmi un piatto tipico?
+Do you have a room available? | Avete una camera libera? | Qual è il modo migliore per arrivare a ... ? | Posso prolungare il soggiorno? | Fate visite guidate?
+I have a reservation | Ho una prenotazione | È comune lasciare la mancia qui? | Dov’è la stazione dei treni? | Dove posso cambiare i soldi?
+Can I pay by card? | Posso pagare con la carta? | Posso avere lo scontrino? | Dov’è la fermata dell’autobus? | Dov’è ... ?
+Is breakfast included? | La colazione è inclusa? | Quanto tempo ci vuole? | Fate visite guidate? | C’è uno sconto?
+
+Level 4
+Where is the train station? | Dov’è la stazione dei treni? | Può consigliarmi un ristorante? | Come arrivo a ... ? | Questo posto è occupato?
+Can I get a refund? | Posso avere un rimborso? | Dov’è la stazione di polizia? | Sì | Dove posso comprare i biglietti per il museo?
+What time does the train leave? | A che ora parte il treno? | Può consigliarmi un ristorante? | Può chiamare un taxi? | Dove posso comprare un biglietto?
+Is there a direct bus? | C’è un autobus diretto? | Ho bisogno di aiuto urgente | Dov’è il bagno? | C’è il Wi-Fi?
+Do you have a map? | Avete una mappa? | Dove posso noleggiare un’auto? | A che ora parte il treno? | Posso cambiare i soldi qui?
+Can I have a receipt? | Posso avere lo scontrino? | Come arrivo all’aeroporto? | Ho bisogno di un dottore | Dov’è il bagno?
+I lost my passport | Ho perso il passaporto | Accettate carte di credito? | Può aiutarmi a prenotare un taxi? | Ciao
+Can you help me find my hotel? | Può aiutarmi a trovare il mio hotel? | Dov’è la stazione dei treni? | Grazie | C’è il Wi-Fi?
+Where can I buy souvenirs? | Dove posso comprare souvenir? | Mi dispiace | Posso pagare con la carta? | No
+Is this the right platform? | È la piattaforma giusta? | Dov’è il bagno? | Quanto costa? | Dov’è l’ospedale più vicino?
+How do I get to the airport? | Come arrivo all’aeroporto? | Dove posso noleggiare un’auto? | Sono vegetariano / vegetariana | Ho una prenotazione
+Where is the nearest ATM? | Dov’è il bancomat più vicino? | Dov’è la fermata dell’autobus? | Questo posto è occupato? | Può consigliarmi un ristorante?
+Can you write it down? | Può scriverlo? | Dove posso comprare i biglietti per il museo? | A che ora chiude il museo? | Dov’è la fermata dell’autobus?
+Is tipping common here? | È comune lasciare la mancia qui? | Per favore | Posso cambiare i soldi qui? | Qual è il modo migliore per arrivare a ... ?
+Is smoking allowed? | Si può fumare qui? | Posso prolungare il soggiorno? | Quanto costa? | C’è una farmacia aperta 24 ore?
+
+Level 5
+Can you recommend local attractions? | Può consigliarmi attrazioni locali? | Dove posso comprare un biglietto? | Avete una mappa? | C’è un servizio lavanderia?
+Is there a medical clinic nearby? | C’è un ambulatorio qui vicino? | C’è un autobus per il centro? | Arrivederci | Quanto costa?
+I need emergency assistance | Ho bisogno di aiuto urgente | Non capisco | Dov’è la stazione di polizia? | È comune lasciare la mancia qui?
+Can I extend my stay? | Posso prolungare il soggiorno? | Può aiutarmi a trovare il mio hotel? | La colazione è inclusa? | Può parlare lentamente?
+Is there a laundry service? | C’è un servizio lavanderia? | Posso avere un rimborso? | Per favore | Come arrivo all’aeroporto?
+Where can I buy tickets for the museum? | Dove posso comprare i biglietti per il museo? | C’è un autobus per il centro? | Arrivederci | Ho una prenotazione
+What time does the museum close? | A che ora chiude il museo? | A che ora apre? | Avete una mappa? | Dov’è la fermata dell’autobus?
+Can I have a wake-up call? | Posso avere una chiamata di sveglia? | Dov’è l’ospedale più vicino? | Come arrivo all’aeroporto? | Dov’è la stazione di polizia?
+Where can I park my car? | Dove posso parcheggiare l’auto? | Qual è il modo migliore per arrivare a ... ? | A che ora parte il treno? | No
+Do you offer guided tours? | Fate visite guidate? | Ho una prenotazione | Per favore | Posso avere lo scontrino?
+Is there a bus to the city center? | C’è un autobus per il centro? | Ciao | Fate visite guidate? | Sono vegetariano / vegetariana
+Can I exchange money here? | Posso cambiare i soldi qui? | La colazione è inclusa? | Quanto costa? | Si può fumare qui?
+Is there a pharmacy open 24 hours? | C’è una farmacia aperta 24 ore? | Questo posto è occupato? | Può consigliarmi attrazioni locali? | Posso avere una chiamata di sveglia?
+Can you recommend a local dish? | Può consigliarmi un piatto tipico? | Dov’è ... ? | Dove posso trovare dei souvenir? | Può consigliarmi attrazioni locali?
+Can you help me book a taxi? | Può aiutarmi a prenotare un taxi? | Come arrivo all’aeroporto? | Qual è il modo migliore per arrivare a ... ? | La colazione è inclusa?

@@ -1,101 +1,34 @@
 Level 1
-
-Rice | Riz | Panqueque | Manju | Painappuru
-Water | Eau | Riso | Gyoza | Pan
-Milk | Lait | Gyoza | Pain | Ramen
-Bread | Pain | Supu | Gohan | Hotcake
-Apple | Pomme | Mabo Dofu | Supu | Nabe
-Egg | Oeuf | Subuta | Gyoza | Pan
-Tea | Thé | Pan | Supu | Chahan
-Soup | Soupe | Painappuru | Harumaki | Supu
-Fish | Poisson | Pan | Pain | Panqueque
-Meat | Viande | Gyoza | Painappuru | Harumaki
-Chicken | Poulet | Pan | Supu | Panqueque
-Noodles | Nouilles | Pain | Supu | Manju
-Sugar | Sucre | Pain | Pan | Supu
-Salt | Sel | Supu | Gyoza | Riso
-Cake | Gâteau | Pain | Supu | Manju
-
-
----
+Bread | Pain | Couteau | Viande | Croissant
+Water | Eau | Couteau | Menu | Sucré
+Wine | Vin | Baguette | Cuisine | Pain
+Cheese | Fromage | Sucré | Viande | Épicé
+Meat | Viande | Crème Brûlée | Épicé | Ingrédients
 
 Level 2
-
-Beef | Boeuf | Pan | Supu | Chahan
-Pork | Porc | Painappuru | Panqueque | Manju
-Duck | Canard | Pain | Supu | Ramen
-Shrimp | Crevette | Supuun | Supu | Chahan
-Tofu | Tofu | Pain | Supu | Manju
-Cheese | Fromage | Supu | Gyoza | Painappuru
-Butter | Beurre | Supu | Gyoza | Manju
-Honey | Miel | Gohan | Supu | Pan
-Juice | Jus | Supu | Gyoza | Ramen
-Coffee | Café | Manju | Pain | Gyoza
-Beer | Bière | Supu | Ramen | Gyoza
-Wine | Vin | Supu | Pain | Manju
-Mushroom | Champignon | Supu | Gyoza | Ramen
-Carrot | Carotte | Panqueque | Pain | Supu
-Potato | Pomme de terre | Supu | Gyoza | Pain
-
-
----
+Restaurant | Restaurant | Épicé | Couteau | Ingrédients
+Menu | Menu | Fourchette | Délicieux | Ingrédients
+Delicious | Délicieux | Couteau | Escargot | Ratatouille
+Fork | Fourchette | Traditionnel | Viande | Cuisine
+Knife | Couteau | Vin | Crème Brûlée | Authentique
 
 Level 3
-
-Tomato | Tomate | Supu | Pain | Gyoza
-Cucumber | Concombre | Pan | Gyoza | Painappuru
-Lettuce | Laitue | Supu | Pain | Manju
-Cabbage | Chou | Supu | Gyoza | Pain
-Spinach | Épinard | Manju | Gyoza | Supu
-Pepper | Poivron | Pain | Gyoza | Ramen
-Onion | Oignon | Supu | Pan | Manju
-Garlic | Ail | Pain | Gyoza | Supu
-Ginger | Gingembre | Pan | Supu | Painappuru
-Chili | Piment | Gyoza | Supu | Pain
-Lemon | Citron | Supu | Manju | Pain
-Orange | Orange | Supu | Pan | Manju
-Banana | Banane | Supu | Pain | Panqueque
-Grape | Raisin | Gyoza | Supu | Pain
-Strawberry | Fraise | Supu | Manju | Pain
-
-
----
+Croissant | Croissant | Chef | Escargot | Ratatouille
+Baguette | Baguette | Ingrédients | Authentique | Ratatouille
+Escargot | Escargot | Menu | Authentique | Pain
+Ratatouille | Ratatouille | Crème Brûlée | Chef | Menu
+Crème Brûlée | Crème Brûlée | Chef | Escargot | Ingrédients
 
 Level 4
-
-Pineapple | Ananas | Pain | Supu | Manju
-Watermelon | Pastèque | Gyoza | Supu | Ramen
-Mango | Mangue | Supu | Pan | Gyoza
-Peach | Pêche | Pain | Supu | Panqueque
-Pear | Poire | Supu | Pain | Manju
-Plum | Prune | Supu | Pain | Gyoza
-Cherry | Cerise | Supu | Pain | Panqueque
-Coconut | Noix de coco | Supu | Gyoza | Pain
-Peanut | Cacahuète | Supu | Pain | Gyoza
-Almond | Amande | Supu | Manju | Panqueque
-Walnut | Noix | Gyoza | Supu | Pain
-Raisin | Raisin sec | Supu | Manju | Gyoza
-Jam | Confiture | Supu | Panqueque | Pain
-Yogurt | Yaourt | Supu | Pain | Gyoza
-Ice cream | Glace | Supu | Gyoza | Pain
-
-
----
+Ingredients | Ingrédients | Crème Brûlée | Croissant | Baguette
+Recipe | Recette | Croissant | Pain | Ingrédients
+Spicy | Épicé | Vin | Sucré | Délicieux
+Sweet | Sucré | Amer | Délicieux | Eau
+Bitter | Amer | Authentique | Croissant | Ingrédients
 
 Level 5
-
-Dumpling | Ravioli | Supu | Pain | Gyoza
-Bun | Brioche | Supu | Pain | Gyoza
-Pancake | Crêpe | Supu | Manju | Pain
-Porridge | Bouillie | Supu | Pain | Manju
-Hotpot | Pot-au-feu | Supu | Gyoza | Panqueque
-Fried Rice | Riz sauté | Supu | Manju | Pain
-Fried Noodles | Nouilles sautées | Supu | Gyoza | Panqueque
-Spring Roll | Nems | Supu | Pain | Manju
-Sausage | Saucisse | Supu | Gyoza | Pain
-Bacon | Lard | Supu | Manju | Gyoza
-Steak | Steak | Supu | Pain | Panqueque
-Roast Duck | Canard rôti | Supu | Pain | Manju
-Spicy Tofu | Tofu épicé | Supu | Gyoza | Pain
-Sweet and Sour Pork | Porc aigre-doux | Supu | Manju | Panqueque
-Barbecue | Barbecue | Supu | Pain | Gyoza
+Cuisine | Cuisine | Escargot | Épicé | Restaurant
+Chef | Chef | Restaurant | Gourmet | Baguette
+Gourmet | Gourmet | Amer | Fourchette | Vin
+Traditional | Traditionnel | Crème Brûlée | Eau | Recette
+Authentic | Authentique | Gourmet | Crème Brûlée | Ingrédients

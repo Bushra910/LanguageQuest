@@ -1,84 +1,83 @@
 Level 1
-Ticket | Billet | Kippu | Pasaje | Fahrkarte
-Passport | Passeport | Pasupooto | Pasaporte | Reisepass
-Bag | Sac | Kaban | Bolso | Sumka
-Map | Carte | Mappa | Karte | Chizu
-Hotel | Hôtel | Hoteru | Albergo | Hotel
-Train | Train | Densha | Tren | Zug
-Bus | Bus | Basu | Autobús | Autobus
-Taxi | Taxi | Takushi | Taxi | Taksi
-Airport | Aéroport | Kuukou | Aeropuerto | Flughafen
-Plane | Avion | Hikouki | Avion | Flugzeug
-Car | Voiture | Kuruma | Coche | Mashina
-Station | Gare | Eki | Estación | Bahnhof
-Travel | Voyage | Ryokou | Viaje | Reise
-Tourist | Touriste | Kankoukyaku | Turista | Turist
-Guide | Guide | Gaido | Guía | Gid
-
+Ticket | Billet | Horaire | Douane | Lac
+Passport | Passeport | Chambre | Départ | Escalier
+Bag | Sac | Douane | Horaire | Tunnel
+Map | Carte | Quai | Clé | Tente
+Hotel | Hôtel | Montagne | Douane | Départ
+Train | Train | Lac | Chambre | Tente
+Bus | Bus | Escalier | Horaire | Montagne
+Taxi | Taxi | Valise | Douane | Randonnée
+Airport | Aéroport | Tunnel | Chambre | Lac
+Plane | Avion | Quai | Tente | Horaire
+Car | Voiture | Escalier | Départ | Clé
+Station | Gare | Lac | Horaire | Chambre
+Travel | Voyage | Tunnel | Montagne | Escalier
+Tourist | Touriste | Douane | Horaire | Tente
+Guide | Guide | Lac | Quai | Clé
 Level 2
-Reservation | Réservation | Yoyaku | Reserva | Reservierung
-Suitcase | Valise | Sutsukeesu | Maleta | Koffer
-Luggage | Bagage | Nimotsu | Equipaje | Gepäck
-Visa | Visa | Biza | Visum | Viza
-Customs | Douane | Zeikan | Aduana | Tamozhnya
-Gate | Porte | Geeto | Puerta | Tor
-Boarding pass | Carte d’embarquement | Tojouken | Tarjeta | Bordkarte
-Check-in | Enregistrement | Chekkuin | Facturación | Registratsiya
-Departure | Départ | Shuppatsu | Salida | Abfahrt
-Arrival | Arrivée | Touchaku | Llegada | Pribytie
-Platform | Quai | Ho-mu | Andén | Bahnsteig
-Schedule | Horaire | Sukejuru | Horario | Raspisanie
-Currency | Devise | Tsuka | Moneda | Valyuta
-Foreign exchange | Change | Ryougae | Cambio | Obmen valyuty
-Embassy | Ambassade | Taishikan | Embajada | Posol'stvo
+Reservation | Réservation | Auberge de jeunesse | Horaire | Départ
+Suitcase | Valise | Horaire | Photo | Réservation
+Luggage | Bagage | Compagnon de voyage | Croisière | Sac à dos
+Visa | Visa | Chambre | Carte d’embarquement | Itinéraire
+Customs | Douane | Photo | Excursion | Lit superposé
+Gate | Porte | Transit | Assurance voyage | Itinéraire
+Boarding pass | Carte d’embarquement | Devise | Budget voyage | Assurance voyage
+Check-in | Enregistrement | Lac | Escalier | Itinéraire
+Departure | Départ | Maison d’hôtes | Douane | Enregistrement
+Arrival | Arrivée | Douane | Randonnée | Métro
+Platform | Quai | Escalier | Montagne | Assurance voyage
+Schedule | Horaire | Tente | Route | Guide de voyage
+Currency | Devise | Arrêt de bus | Escalier | Excursion
+Foreign exchange | Change | Sortie | Escalier | Clé
+Embassy | Ambassade | Guichet | Tunnel | Devise
 
 Level 3
-Ferry | Ferry | Ferii | Ferry | Fähre
-Ship | Bateau | Fune | Barco | Korabl'
-Cruise | Croisière | Kuruzu | Crucero | Kreuzfahrt
-Bus stop | Arrêt de bus | Basutei | Parada | Bushaltestelle
-Subway | Métro | Chikatetsu | Metro | U-Bahn
-Exit | Sortie | Deguchi | Salida | Vykhod
-Entrance | Entrée | Iriguchi | Entrada | Vkhod
-Road | Route | Michi | Carretera | Doroga
-Bridge | Pont | Hashi | Puente | Most
-Tunnel | Tunnel | Tonneru | Túnel | Tunel'
-Border | Frontière | Kokkyou | Frontera | Granitsa
-Island | Île | Shima | Isla | Ostrov
-Mountain | Montagne | Yama | Montaña | Gora
-Beach | Plage | Hama | Playa | Plyazh
-Lake | Lac | Mizuumi | Lago | Ozero
+Ferry | Ferry | Itinéraire | Budget voyage | Excursion
+Ship | Bateau | Vol | Numéro de réservation | Pont
+Cruise | Croisière | Tour | Réservation | Route
+Bus stop | Arrêt de bus | Visa | Entrée | Montagne
+Subway | Métro | Souvenir | Montagne | Agence de voyage
+Exit | Sortie | Vol | Escalier | Montagne
+Entrance | Entrée | Visa | Frontière | Numéro de réservation
+Road | Route | Ascenseur | Escalier | Caméra
+Bridge | Pont | Devise | Douane | Change
+Tunnel | Tunnel | Guide de voyage | Montagne | Route
+Border | Frontière | Excursion | Ascenseur | Transit
+Island | Île | Transit | Numéro de réservation | Entrée
+Mountain | Montagne | Arrêt de bus | Souvenir | Frontière
+Beach | Plage | Budget voyage | Tente | Départ
+Lake | Lac | Plage | Bateau | Tour
 
 Level 4
-Travel insurance | Assurance voyage | Ryokou hoken | Seguro | Versicherung
-Backpack | Sac à dos | Ryukku | Mochila | Rucksack
-Ticket office | Guichet | Kippu uriba | Taquilla | Fahrkartenschalter
-Travel agency | Agence de voyage | Ryokou gaisha | Agencia | Reisebüro
-Souvenir | Souvenir | Omiyage | Recuerdo | Suvenir
-Camera | Caméra | Kamera | Cámara | Kamera
-Photo | Photo | Shashin | Foto | Foto
-Hotel room | Chambre | Heya | Habitación | Zimmer
-Reception | Réception | Uketsuke | Recepción | Rezeption
-Key | Clé | Kagi | Llave | Schlüssel
-Elevator | Ascenseur | Erebeta | Ascensor | Aufzug
-Stairs | Escalier | Kaidan | Escalera | Treppe
-Floor | Étage | Kai | Piso | Etage
-Tour | Tour | Tsuaa | Tour | Besichtigung
-Excursion | Excursion | Ensoku | Excursión | Ausflug
+Travel insurance | Assurance voyage | Porte | Escalier | Valise
+Backpack | Sac à dos | Escalier | Guide de voyage | Croisière
+Ticket office | Guichet | Change | Excursion | Guide de voyage
+Travel agency | Agence de voyage | Tente | Réservation | Entrée
+Souvenir | Souvenir | Vol | Numéro de réservation | Enregistrement
+Camera | Caméra | Compagnon de voyage | Arrêt de bus | Lit superposé
+Photo | Photo | Entrée | Lac | Tente
+Hotel room | Chambre | Devise | Sac à dos | Bagage
+Reception | Réception | Croisière | Horaire | Quai
+Key | Clé | Arrivée | Tour | Escalier
+Elevator | Ascenseur | Étage | Route | Entrée
+Stairs | Escalier | Numéro de réservation | Auberge de jeunesse | Croisière
+Floor | Étage | Clé | Vol | Bateau
+Tour | Tour | Camping | Croisière | Change
+Excursion | Excursion | Ferry | Métro | Caméra
 
 Level 5
-Guidebook | Guide de voyage | Gaidobukku | Guía | Reiseführer
-Hostel | Auberge de jeunesse | Hosuteru | Hostal | Jugendherberge
-Guesthouse | Maison d’hôtes | Gesutohausu | Casa | Pension
-Bunk bed | Lit superposé | Danka beddo | Litera | Etagenbett
-Camping | Camping | Kyanpu | Camping | Camping
-Tent | Tente | Tento | Tienda | Zelt
-Hiking | Randonnée | Haikingu | Senderismo | Wandern
-Path | Sentier | Komichi | Camino | Pfad
-Travel budget | Budget voyage | Ryokou yosan | Presupuesto | Reisebudget
-Itinerary | Itinéraire | Keikaku | Itinerario | Reiseplan
-Reservation number | Numéro de réservation | Yoyaku bango | Número | Buchungsnummer
-Booking | Réservation | Bukkingu | Reserva | Buchung
-Travel companion | Compagnon de voyage | Douryokousha | Compañero | Reisebegleiter
-Flight | Vol | Furaito | Vuelo | Flug
-Transit | Transit | Toranzitto | Tránsito | Transit
+Guidebook | Guide de voyage | Sortie | Étage | Photo
+Hostel | Auberge de jeunesse | Sentier | Souvenir | Sac à dos
+Guesthouse | Maison d’hôtes | Visa | Sac à dos | Horaire
+Bunk bed | Lit superposé | Croisière | Transit | Sac à dos
+Camping | Camping | Carte d’embarquement | Excursion | Ambassade
+Tent | Tente | Transit | Auberge de jeunesse | Quai
+Hiking | Randonnée | Compagnon de voyage | Assurance voyage | Transit
+Path | Sentier | Visa | Porte | Réservation
+Travel budget | Budget voyage | Lac | Chambre | Métro
+Itinerary | Itinéraire | Entrée | Auberge de jeunesse | Carte d’embarquement
+Reservation number | Numéro de réservation | Arrêt de bus | Réservation | Randonnée
+Booking | Réservation | Auberge de jeunesse | Visa | Enregistrement
+Travel companion | Compagnon de voyage | Frontière | Camping | Vol
+Flight | Vol | Horaire | Agence de voyage | Porte
+Transit | Transit | Douane | Chambre | Réservation

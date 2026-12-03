@@ -1,84 +1,84 @@
 Level 1
-Ticket | Bilet | Kippu | Billet | Fahrkarte
-Passport | Pasport | Pasupooto | Reisepass | Passeport
-Bag | Sumka | Kaban | Tasche | Borsa
-Map | Karta | Chizu | Mappa | Karte
-Hotel | Gostinitsa | Hoteru | Hotel | Hôtel
-Train | Poezd | Densha | Zug | Treno
-Bus | Avtobus | Basu | Bus | Autobus
-Taxi | Taksi | Takushi | Taxi | Taxi
-Airport | Aeroport | Kuukou | Flughafen | Aeroporto
-Plane | Samolet | Hikouki | Flugzeug | Aereo
-Car | Mashina | Kuruma | Auto | Voiture
-Station | Stantsiya | Eki | Bahnhof | Stazione
-Travel | Puteshestvie | Ryokou | Reise | Viaggio
-Tourist | Turist | Kankoukyaku | Tourist | Turista
-Guide | Gid | Gaido | Reiseführer | Guida
+Ticket | Bilet | Samolet | Palatka | Strakhovka puteshestviya
+Passport | Pasport | Valyuta | Tamozhnya | Korabl
+Bag | Sumka | Nomer broni | Samolet | Ryukzak
+Map | Karta | Peshiy pokhod | Registratsiya | Tropa
+Hotel | Otel | Putevoditel | Bron | Bilet
+Train | Poyezd | Lestnitsa | Gid | Gora
+Bus | Avtobus | Doroga | Valyuta | Otpravlenie
+Taxi | Taksi | Lestnitsa | Plyazh | Reys
+Airport | Aeroport | Klyuch | Sumka | Plyazh
+Plane | Samolet | Otel | Parom | Nomer broni
+Car | Mashina | Platforma | Bronirovanie | Samolet
+Station | Stantsiya | Sputnik | Avtobusnaya ostanovka | Chemodan
+Travel | Puteshestvie | Tamozhnya | Taksi | Granitsa
+Tourist | Turist | Resepshn | Bron | Otpravlenie
+Guide | Gid | Sputnik | Tranzit | Taksi
 
 Level 2
-Reservation | Bron' | Yoyaku | Reservierung | Prenotazione
-Suitcase | Chemodan | Sutsukeesu | Koffer | Valigia
-Luggage | Bagazh | Nimotsu | Gepäck | Bagaglio
-Visa | Viza | Biza | Visum | Visto
-Customs | Tamozhnya | Zeikan | Zoll | Dogana
-Gate | Vyhod | Geeto | Tor | Porta
-Boarding pass | Posadochny talon | Tojouken | Bordkarte | Carta d’imbarco
-Check-in | Registratsiya | Chekkuin | Check-in | Check-in
-Departure | Otpravlenie | Shuppatsu | Abfahrt | Partenza
-Arrival | Pribytie | Touchaku | Ankunft | Arrivo
-Platform | Platforma | Ho-mu | Bahnsteig | Binario
-Schedule | Raspisanie | Sukejuru | Fahrplan | Orario
-Currency | Valyuta | Tsuka | Währung | Valuta
-Foreign exchange | Obmen valyuty | Ryougae | Wechselstube | Cambio
-Embassy | Posol'stvo | Taishikan | Botschaft | Ambasciata
+Reservation | Bron | Peshiy pokhod | Otel | Gora
+Suitcase | Chemodan | Kemping | Tur | Tropa
+Luggage | Bagazh | Khostel | Peshiy pokhod | Turisticheskoe agentstvo
+Visa | Viza | Resepshn | Palatka | Samolet
+Customs | Tamozhnya | Valyuta | Ekskursiya | Dvukhjarusnaya krovat
+Gate | Vykhod | Poyezd | Kassa | Dvukhjarusnaya krovat
+Boarding pass | Posadochny talon | Puteshestvie | Tranzit | Korabl
+Check-in | Registratsiya | Parom | Marshrut | Aeroport
+Departure | Otpravlenie | Nomer | Lift | Bagazh
+Arrival | Pribytie | Strakhovka puteshestviya | Palatka | Kemping
+Platform | Platforma | Reys | Sputnik | Most
+Schedule | Raspisanie | Pasport | Registratsiya | Gostevoy dom
+Currency | Valyuta | Posolstvo | Viza | Tamozhnya
+Foreign exchange | Obmen valyuty | Dvukhjarusnaya krovat | Registratsiya | Bronirovanie
+Embassy | Posolstvo | Stantsiya | Pribytie | Foto
 
 Level 3
-Ferry | Parom | Ferii | Fähre | Traghetto
-Ship | Korabl' | Fune | Schiff | Nave
-Cruise | Kruiz | Kuruzu | Kreuzfahrt | Crociera
-Bus stop | Ostanovka | Basutei | Bushaltestelle | Fermata
-Subway | Metro | Chikatetsu | U-Bahn | Metropolitana
-Exit | Vykhod | Deguchi | Ausgang | Uscita
-Entrance | Vkhod | Iriguchi | Eingang | Entrata
-Road | Doroga | Michi | Straße | Strada
-Bridge | Most | Hashi | Brücke | Ponte
-Tunnel | Tunel' | Tonneru | Tunnel | Tunnel
-Border | Granitsa | Kokkyou | Grenze | Confine
-Island | Ostrov | Shima | Insel | Isola
-Mountain | Gora | Yama | Berg | Montagna
-Beach | Plyazh | Hama | Strand | Spiaggia
-Lake | Ozero | Mizuumi | See | Lago
+Ferry | Parom | Nomer | Registratsiya | Mashina
+Ship | Korabl | Taksi | Tamozhnya | Doroga
+Cruise | Kruiz | Sumka | Valyuta | Gostevoy dom
+Bus stop | Avtobusnaya ostanovka | Nomer broni | Kemping | Parom
+Subway | Metro | Tamozhnya | Etazh | Tranzit
+Exit | Vykhod | Tropa | Khostel | Bronirovanie
+Entrance | Vkhod | Peshiy pokhod | Pribytie | Obmen valyuty
+Road | Doroga | Otel | Stantsiya | Turisticheskoe agentstvo
+Bridge | Most | Otel | Pribytie | Registratsiya
+Tunnel | Tonnel | Etazh | Kamera | Palatka
+Border | Granitsa | Nomer broni | Tamozhnya | Doroga
+Island | Ostrov | Doroga | Karta | Ozero
+Mountain | Gora | Ekskursiya | Posadochny talon | Doroga
+Beach | Plyazh | Foto | Poyezd | Vykhod
+Lake | Ozero | Kamera | Valyuta | Aeroport
 
 Level 4
-Travel insurance | Strakhovka dlya puteshestviy | Ryokou hoken | Reiseversicherung | Assicurazione viaggio
-Backpack | Ryukzak | Ryukku | Rucksack | Zaino
-Ticket office | Kassa | Kippu uriba | Fahrkartenschalter | Biglietteria
-Travel agency | Turagentstvo | Ryokou gaisha | Reisebüro | Agenzia di viaggio
-Souvenir | Suvenir | Omiyage | Souvenir | Souvenir
-Camera | Kamera | Kamera | Kamera | Fotocamera
-Photo | Foto | Shashin | Foto | Foto
-Hotel room | Nomer | Heya | Zimmer | Camera
-Reception | Rezeption | Uketsuke | Rezeption | Reception
-Key | Klyuch | Kagi | Schlüssel | Chiave
-Elevator | Lift | Erebeta | Aufzug | Ascensore
-Stairs | Lestnitsa | Kaidan | Treppe | Scala
-Floor | Etazh | Kai | Etage | Piano
-Tour | Ekskursiya | Tsuaa | Besichtigung | Giro
-Excursion | Poyezdka | Ensoku | Ausflug | Escursione
+Travel insurance | Strakhovka puteshestviya | Most | Registratsiya | Otpravlenie
+Backpack | Ryukzak | Aeroport | Bilet | Sputnik
+Ticket office | Kassa | Korabl | Pribytie | Peshiy pokhod
+Travel agency | Turisticheskoe agentstvo | Platforma | Gid | Mashina
+Souvenir | Suvenir | Palatka | Lestnitsa | Strakhovka puteshestviya
+Camera | Kamera | Kemping | Bronirovanie | Posolstvo
+Photo | Foto | Kassa | Sumka | Puteshestvie
+Hotel room | Nomer | Gid | Suvenir | Posadochny talon
+Reception | Resepshn | Tropa | Kamera | Posolstvo
+Key | Klyuch | Turist | Tamozhnya | Kemping
+Elevator | Lift | Posolstvo | Poyezd | Kruiz
+Stairs | Lestnitsa | Otpravlenie | Most | Bilet
+Floor | Etazh | Puteshestvie | Gora | Korabl
+Tour | Tur | Parom | Ryukzak | Puteshestvie
+Excursion | Ekskursiya | Posadochny talon | Metro | Strakhovka puteshestviya
 
 Level 5
-Guidebook | Putevoditel' | Gaidobukku | Reiseführer | Guida turistica
-Hostel | Hostel | Hosuteru | Jugendherberge | Ostello
-Guesthouse | Gostevoy dom | Gesutohausu | Pension | Pensione
-Bunk bed | Dvukhyarusnaya krovat' | Danka beddo | Etagenbett | Letto a castello
-Camping | Kemping | Kyanpu | Camping | Campeggio
-Tent | Palatka | Tento | Zelt | Tenda
-Hiking | Peshiy pokhod | Haikingu | Wandern | Escursionismo
-Path | Tropinka | Komichi | Pfad | Sentiero
-Travel budget | Byudzhet puteshestviya | Ryokou yosan | Reisebudget | Budget di viaggio
-Itinerary | Marshrut | Keikaku | Reiseplan | Itinerario
-Reservation number | Nomer bronirovaniya | Yoyaku bango | Buchungsnummer | Numero di prenotazione
-Booking | Bronirovanie | Bukkingu | Buchung | Prenotazione
-Travel companion | Poputchik | Douryokousha | Reisebegleiter | Compagno di viaggio
-Flight | Reys | Furaito | Flug | Volo
-Transit | Tranzit | Toranzitto | Transit | Transito
+Guidebook | Putevoditel | Byudzhet puteshestviya | Taksi | Bron
+Hostel | Khostel | Palatka | Viza | Tranzit
+Guesthouse | Gostevoy dom | Tur | Nomer broni | Platforma
+Bunk bed | Dvukhjarusnaya krovat | Registratsiya | Avtobus | Tur
+Camping | Kemping | Bronirovanie | Obmen valyuty | Tonnel
+Tent | Palatka | Tranzit | Vykhod | Stantsiya
+Hiking | Peshiy pokhod | Bronirovanie | Turisticheskoe agentstvo | Taksi
+Path | Tropa | Lestnitsa | Taksi | Gostevoy dom
+Travel budget | Byudzhet puteshestviya | Metro | Tonnel | Puteshestvie
+Itinerary | Marshrut | Putevoditel | Valyuta | Kassa
+Reservation number | Nomer broni | Otpravlenie | Nomer | Kassa
+Booking | Bronirovanie | Sputnik | Parom | Pasport
+Travel companion | Sputnik | Pribytie | Gora | Sumka
+Flight | Reys | Putevoditel | Pasport | Avtobus
+Transit | Tranzit | Platforma | Stantsiya | Ostrov

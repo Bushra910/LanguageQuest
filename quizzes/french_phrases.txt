@@ -1,0 +1,84 @@
+Level 1
+Hello | Bonjour | Combien ça coûte ? | Désolé | Proposez-vous des visites guidées ?
+Thank you | Merci | Y a-t-il du Wi-Fi ? | Y a-t-il un cabinet médical près d’ici ? | Y a-t-il un bus direct ?
+Yes | Oui | Est-ce qu’on laisse un pourboire ici ? | J’ai besoin d’un médecin | Acceptez-vous les cartes de crédit ?
+No | Non | J’ai une réservation | Y a-t-il une pharmacie ouverte 24h/24 ? | Cette place est-elle prise ?
+Please | S’il vous plaît | Quelle est la meilleure façon d’aller à ... ? | Combien ça coûte ? | Y a-t-il un service de blanchisserie ?
+Excuse me | Excusez-moi | Quelle est la meilleure façon d’aller à ... ? | Puis-je avoir le menu ? | Y a-t-il une pharmacie près d’ici ?
+Sorry | Désolé | Où puis-je acheter des billets pour le musée ? | Y a-t-il un bus direct ? | Puis-je prolonger mon séjour ?
+Where is...? | Où est ... ? | Je suis végétarien/végétarienne | Pouvez-vous recommander un restaurant ? | Où est l’hôpital le plus proche ?
+How much? | Combien ça coûte ? | Y a-t-il une pharmacie près d’ici ? | Pouvez-vous appeler un taxi ? | J’ai perdu mon passeport
+Help! | À l’aide ! | Pouvez-vous me montrer sur la carte ? | Y a-t-il un service de blanchisserie ? | S’il vous plaît
+I don’t understand | Je ne comprends pas | À quelle heure part le train ? | À quelle heure ferme le musée ? | Le petit-déjeuner est-il inclus ?
+Do you speak English? | Parlez-vous anglais ? | Pouvez-vous parler lentement ? | Est-ce qu’on peut fumer ici ? | Où puis-je garer ma voiture ?
+Bathroom | Où sont les toilettes ? | Au revoir | Est-ce qu’on peut fumer ici ? | Je ne comprends pas
+I’m lost | Je suis perdu/perdue | Est-ce sûr ici ? | Merci | J’ai besoin d’un médecin
+Goodbye | Au revoir | Comment aller à ... ? | Où puis-je trouver des souvenirs ? | Je suis végétarien/végétarienne
+
+Level 2
+I need a doctor | J’ai besoin d’un médecin | Comment aller à ... ? | Pouvez-vous recommander des attractions locales ? | Y a-t-il une pharmacie ouverte 24h/24 ?
+Is there Wi-Fi? | Y a-t-il du Wi-Fi ? | Est-ce sûr ici ? | À quelle heure ça ouvre ? | Pouvez-vous m’aider à réserver un taxi ?
+Can you help me? | Pouvez-vous m’aider ? | Pouvez-vous me montrer sur la carte ? | Je suis perdu/perdue | Désolé
+I’m allergic to... | Je suis allergique à ... | Pouvez-vous m’aider ? | Combien ça coûte ? | Avez-vous une carte ?
+Where can I buy a ticket? | Où puis-je acheter un billet ? | Je ne comprends pas | S’il vous plaît | À l’aide !
+What time does it open? | À quelle heure ça ouvre ? | Je suis perdu/perdue | Y a-t-il un bus pour le centre-ville ? | Y a-t-il une pharmacie ouverte 24h/24 ?
+Where is the bus stop? | Où est l’arrêt de bus ? | Où est le commissariat ? | Pouvez-vous m’aider ? | Proposez-vous des visites guidées ?
+How do I get to...? | Comment aller à ... ? | Pouvez-vous m’aider à réserver un taxi ? | J’ai perdu mon passeport | Je suis végétarien/végétarienne
+Is this seat taken? | Cette place est-elle prise ? | Puis-je prolonger mon séjour ? | Y a-t-il un bus direct ? | Puis-je avoir un reçu ?
+Can I have the menu? | Puis-je avoir le menu ? | À quelle heure ça ouvre ? | J’ai perdu mon passeport | Pouvez-vous m’aider à trouver mon hôtel ?
+I’m vegetarian | Je suis végétarien/végétarienne | Avez-vous une carte ? | Où est le commissariat ? | Je suis perdu/perdue
+Where is the nearest hospital? | Où est l’hôpital le plus proche ? | Pouvez-vous recommander des attractions locales ? | Je suis allergique à ... | Au revoir
+Do you accept credit cards? | Acceptez-vous les cartes de crédit ? | Pouvez-vous me montrer sur la carte ? | Où puis-je acheter des billets pour le musée ? | Je suis allergique à ...
+Can you speak slowly? | Pouvez-vous parler lentement ? | Où puis-je trouver des souvenirs ? | Y a-t-il du Wi-Fi ? | Pouvez-vous me montrer sur la carte ?
+Where can I exchange money? | Où puis-je changer de l’argent ? | Cette place est-elle prise ? | Pouvez-vous me montrer sur la carte ? | Est-ce qu’on peut fumer ici ?
+
+Level 3
+Is there a discount? | Y a-t-il une réduction ? | Où puis-je garer ma voiture ? | S’il vous plaît | Comment aller à l’aéroport ?
+How long does it take? | Ça prend combien de temps ? | Y a-t-il un service de blanchisserie ? | Pouvez-vous l’écrire ? | Où est l’arrêt de bus ?
+Where can I rent a car? | Où puis-je louer une voiture ? | Où est la gare ? | Où est l’hôpital le plus proche ? | Où puis-je changer de l’argent ?
+Can you call a taxi? | Pouvez-vous appeler un taxi ? | Avez-vous une carte ? | Cette place est-elle prise ? | Y a-t-il un bus pour le centre-ville ?
+What’s the best way to...? | Quelle est la meilleure façon d’aller à ... ? | Puis-je prolonger mon séjour ? | Où est le distributeur le plus proche ? | Je suis allergique à ...
+Where can I find souvenirs? | Où puis-je trouver des souvenirs ? | Où est ... ? | Pouvez-vous me montrer sur la carte ? | Acceptez-vous les cartes de crédit ?
+Can you recommend a restaurant? | Pouvez-vous recommander un restaurant ? | Est-ce qu’on laisse un pourboire ici ? | Y a-t-il une pharmacie près d’ici ? | Le petit-déjeuner est-il inclus ?
+Is it safe here? | Est-ce sûr ici ? | J’ai une réservation | Pouvez-vous l’écrire ? | Y a-t-il un bus direct ?
+Where is the police station? | Où est le commissariat ? | Pouvez-vous recommander des attractions locales ? | Puis-je avoir un reçu ? | À l’aide !
+Can you show me on the map? | Pouvez-vous me montrer sur la carte ? | Où puis-je acheter des billets pour le musée ? | J’ai besoin d’aide en urgence | Où sont les toilettes ?
+Is there a pharmacy nearby? | Y a-t-il une pharmacie près d’ici ? | Puis-je avoir un appel de réveil ? | Pouvez-vous me montrer sur la carte ? | Je suis perdu/perdue
+Do you have a room available? | Avez-vous une chambre de libre ? | Je ne comprends pas | Où puis-je trouver des souvenirs ? | Pouvez-vous me montrer sur la carte ?
+I have a reservation | J’ai une réservation | Puis-je avoir un appel de réveil ? | Le petit-déjeuner est-il inclus ? | Est-ce qu’on laisse un pourboire ici ?
+Can I pay by card? | Puis-je payer par carte ? | J’ai besoin d’un médecin | Où est le commissariat ? | Non
+Is breakfast included? | Le petit-déjeuner est-il inclus ? | Y a-t-il du Wi-Fi ? | Puis-je prolonger mon séjour ? | Où est le distributeur le plus proche ?
+
+Level 4
+Where is the train station? | Où est la gare ? | À quelle heure ferme le musée ? | Je suis allergique à ... | Où puis-je acheter des souvenirs ?
+Can I get a refund? | Puis-je être remboursé ? | Désolé | Où puis-je louer une voiture ? | Puis-je payer par carte ?
+What time does the train leave? | À quelle heure part le train ? | Où est la gare ? | Où sont les toilettes ? | Excusez-moi
+Is there a direct bus? | Y a-t-il un bus direct ? | Merci | Y a-t-il une pharmacie près d’ici ? | Où sont les toilettes ?
+Do you have a map? | Avez-vous une carte ? | Pouvez-vous recommander des attractions locales ? | Puis-je payer par carte ? | Non
+Can I have a receipt? | Puis-je avoir un reçu ? | Je suis perdu/perdue | Y a-t-il une réduction ? | Est-ce sûr ici ?
+I lost my passport | J’ai perdu mon passeport | À l’aide ! | Où est ... ? | Où puis-je acheter un billet ?
+Can you help me find my hotel? | Pouvez-vous m’aider à trouver mon hôtel ? | Où est l’arrêt de bus ? | Comment aller à l’aéroport ? | Y a-t-il un bus pour le centre-ville ?
+Where can I buy souvenirs? | Où puis-je acheter des souvenirs ? | À quelle heure ça ouvre ? | Y a-t-il un cabinet médical près d’ici ? | Pouvez-vous appeler un taxi ?
+Is this the right platform? | Est-ce le bon quai ? | Où puis-je louer une voiture ? | Où est ... ? | Pouvez-vous me montrer sur la carte ?
+How do I get to the airport? | Comment aller à l’aéroport ? | Où est la gare ? | Est-ce le bon quai ? | Est-ce qu’on peut fumer ici ?
+Where is the nearest ATM? | Où est le distributeur le plus proche ? | Où sont les toilettes ? | Comment aller à l’aéroport ? | Avez-vous une chambre de libre ?
+Can you write it down? | Pouvez-vous l’écrire ? | À quelle heure part le train ? | Où est le commissariat ? | Oui
+Is tipping common here? | Est-ce qu’on laisse un pourboire ici ? | Pouvez-vous recommander des attractions locales ? | Y a-t-il un cabinet médical près d’ici ? | Pouvez-vous m’aider à trouver mon hôtel ?
+Is smoking allowed? | Est-ce qu’on peut fumer ici ? | S’il vous plaît | Où puis-je garer ma voiture ? | Pouvez-vous recommander des attractions locales ?
+
+Level 5
+Can you recommend local attractions? | Pouvez-vous recommander des attractions locales ? | Cette place est-elle prise ? | Où puis-je trouver des souvenirs ? | Où est l’arrêt de bus ?
+Is there a medical clinic nearby? | Y a-t-il un cabinet médical près d’ici ? | Je suis végétarien/végétarienne | Puis-je avoir un reçu ? | Pouvez-vous me montrer sur la carte ?
+I need emergency assistance | J’ai besoin d’aide en urgence | Pouvez-vous recommander un plat local ? | Ça prend combien de temps ? | Je suis allergique à ...
+Can I extend my stay? | Puis-je prolonger mon séjour ? | Combien ça coûte ? | Pouvez-vous m’aider à réserver un taxi ? | Y a-t-il une pharmacie ouverte 24h/24 ?
+Is there a laundry service? | Y a-t-il un service de blanchisserie ? | Au revoir | Excusez-moi | Y a-t-il une pharmacie près d’ici ?
+Where can I buy tickets for the museum? | Où puis-je acheter des billets pour le musée ? | Est-ce qu’on laisse un pourboire ici ? | Où est le distributeur le plus proche ? | Où est la gare ?
+What time does the museum close? | À quelle heure ferme le musée ? | À quelle heure ça ouvre ? | Puis-je changer de l’argent ici ? | Pouvez-vous m’aider à trouver mon hôtel ?
+Can I have a wake-up call? | Puis-je avoir un appel de réveil ? | Comment aller à l’aéroport ? | J’ai besoin d’un médecin | Oui
+Where can I park my car? | Où puis-je garer ma voiture ? | Est-ce le bon quai ? | Y a-t-il une réduction ? | Excusez-moi
+Do you offer guided tours? | Proposez-vous des visites guidées ? | Quelle est la meilleure façon d’aller à ... ? | Puis-je payer par carte ? | Pouvez-vous recommander un restaurant ?
+Is there a bus to the city center? | Y a-t-il un bus pour le centre-ville ? | Où puis-je acheter des billets pour le musée ? | Je suis perdu/perdue | Pouvez-vous m’aider à trouver mon hôtel ?
+Can I exchange money here? | Puis-je changer de l’argent ici ? | Bonjour | J’ai besoin d’un médecin | Où puis-je garer ma voiture ?
+Is there a pharmacy open 24 hours? | Y a-t-il une pharmacie ouverte 24h/24 ? | Où puis-je acheter un billet ? | Pouvez-vous m’aider ? | Où puis-je louer une voiture ?
+Can you recommend a local dish? | Pouvez-vous recommander un plat local ? | Pouvez-vous recommander des attractions locales ? | Où est le commissariat ? | Je suis allergique à ...
+Can you help me book a taxi? | Pouvez-vous m’aider à réserver un taxi ? | Où puis-je changer de l’argent ? | Est-ce qu’on laisse un pourboire ici ? | Puis-je payer par carte ?

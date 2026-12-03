@@ -1,101 +1,84 @@
 Level 1
-
-Rice | Mifan | Gohan | Riso | Brot
-Water | Shui | Panqueque | Gyoza | Wurst
-Milk | Niunai | Pain | Suppe | Panino
-Bread | Mianbao | Supu | Ris | Zuppa
-Apple | Pingguo | Suppe | Brötchen | Painappuru
-Egg | Jidan | Supu | Manju | Pilz
-Tea | Cha | Supu | Panqueque | Pan
-Soup | Tang | Suppe | Gyoza | Brötchen
-Fish | Yu | Suppe | Pain | Panqueque
-Meat | Rou | Supu | Suppe | Brot
-Chicken | Jirou | Pain | Supu | Raviolo
-Noodles | Miantiao | Suppe | Pain | Knödel
-Sugar | Tang | Suppe | Gyoza | Panino
-Salt | Yan | Supu | Pain | Ris
-Cake | Dangao | Suppe | Pain | Tofu
-
-
----
+Rice | Mifan | Huasheng | Guojiang | Suan
+Water | Shui | Mifan | Putaojiu | Huluobo
+Milk | Niunai | Hujiao | Huanggua | Kaoya
+Bread | Mianbao | Kaorou | Chaofan | Tang
+Apple | Pingguo | Guozhi | Baozi | Doufu
+Egg | Jidan | Zhou | Suannai | Jianbing
+Tea | Cha | Lizi | Huangyou | Tang
+Soup | Tang | Jirou | Caomei | Yarou
+Fish | Yu | Chaomian | Bocai | Mangguo
+Meat | Rou | Yan | Jiaozi | Suan
+Chicken | Jirou | Li | Huoguo | Caomei
+Noodles | Miantiao | Chaofan | Xiangchang | Niunai
+Sugar | Tang | Shui | Mifan | Jianbing
+Salt | Yan | Ningmeng | Zhou | Xia
+Cake | Dangao | Pingguo | Shui | Huasheng
 
 Level 2
-
-Beef | Niurou | Supu | Pain | Suppe
-Pork | Zhurou | Suppe | Gyoza | Brot
-Duck | Yazi | Suppe | Panqueque | Raviolo
-Shrimp | Xia | Supu | Pain | Suppe
-Tofu | Doufu | Suppe | Panino | Brot
-Cheese | Naiyou | Supu | Pain | Suppe
-Butter | Huangyou | Suppe | Pain | Brot
-Honey | Fengmi | Suppe | Pain | Panino
-Juice | Guozhi | Suppe | Gyoza | Suppe
-Coffee | Kafei | Supu | Pain | Brot
-Beer | Pijiu | Suppe | Pain | Raviolo
-Wine | Putaojiu | Supu | Panqueque | Suppe
-Mushroom | Moguo | Suppe | Pain | Brot
-Carrot | Huluobo | Suppe | Pain | Panino
-Potato | Tudou | Suppe | Gyoza | Brot
-
-
----
+Beef | Niurou | Pijiu | Jiang | Zhou
+Pork | Zhurou | Tang | Baicai | Bingqilin
+Duck | Yarou | Xingren | Chaomian | Chunjuan
+Shrimp | Xia | Chaofan | Lizi | Lajiao
+Tofu | Doufu | Bingqilin | Huasheng | Nailao
+Cheese | Nailao | Jiang | Pijiu | Boluo
+Butter | Huangyou | Yangcong | Dangao | Caomei
+Honey | Fengmi | Huoguo | Zhurou | Mapo Doufu
+Juice | Guozhi | Nailao | Yan | Mangguo
+Coffee | Kafei | Pijiu | Nailao | Huluobo
+Beer | Pijiu | Jiaozi | Chunjuan | Tudou
+Wine | Putaojiu | Mifan | Li | Jirou
+Mushroom | Mogu | Huanggua | Chaofan | Mifan
+Carrot | Huluobo | Jiaozi | Yezi | Mianbao
+Potato | Tudou | Taozi | Doufu | Pijiu
 
 Level 3
-
-Tomato | Xihongshi | Suppe | Brot | Pain
-Cucumber | Huanggua | Suppe | Panqueque | Suppe
-Lettuce | Shengcai | Suppe | Pain | Brot
-Cabbage | Juanxincai | Suppe | Panino | Raviolo
-Spinach | Bocai | Suppe | Pain | Suppe
-Pepper | Hujiao | Suppe | Pain | Brot
-Onion | Yangcong | Suppe | Pain | Suppe
-Garlic | Suan | Suppe | Brot | Pain
-Ginger | Jiang | Suppe | Pain | Panino
-Chili | Lajiao | Suppe | Brot | Pain
-Lemon | Ningmeng | Suppe | Brot | Raviolo
-Orange | Chengzi | Suppe | Brot | Suppe
-Banana | Xiangjiao | Suppe | Pain | Suppe
-Grape | Puta | Suppe | Brot | Panino
-Strawberry | Caomei | Suppe | Brot | Raviolo
-
-
----
+Tomato | Xihongshi | Li | Chengzi | Xingren
+Cucumber | Huanggua | Zhurou | Caomei | Mogu
+Lettuce | Shengcai | Cha | Zhurou | Ningmeng
+Cabbage | Baicai | Kafei | Lizi | Putaojiu
+Spinach | Bocai | Yangcong | Bingqilin | Yingtao
+Pepper | Hujiao | Niupai | Li | Pingguo
+Onion | Yangcong | Kafei | Tangcu Liji | Mogu
+Garlic | Suan | Bingqilin | Miantiao | Fengmi
+Ginger | Jiang | Rou | Baozi | Tudou
+Chili | Lajiao | Kaoya | Yarou | Niunai
+Lemon | Ningmeng | Huoguo | Cha | Huluobo
+Orange | Chengzi | Chaomian | Cha | Xiangchang
+Banana | Xiangjiao | Jiang | Pingguo | Mangguo
+Grape | Putao | Suannai | Bocai | Niupai
+Strawberry | Caomei | Pingguo | Xihongshi | Zhurou
 
 Level 4
-
-Pineapple | Boluo | Suppe | Pain | Suppe
-Watermelon | Xigua | Suppe | Brot | Raviolo
-Mango | Mangguo | Suppe | Brot | Suppe
-Peach | Taor | Suppe | Pain | Panino
-Pear | Lizi | Suppe | Pain | Suppe
-Plum | Lizi | Suppe | Brot | Raviolo
-Cherry | Yingtao | Suppe | Panqueque | Brot
-Coconut | Yenu | Suppe | Pain | Suppe
-Peanut | Huasheng | Suppe | Brot | Pain
-Almond | Xingren | Suppe | Brot | Panino
-Walnut | Hetaoren | Suppe | Brot | Suppe
-Raisin | Putaogan | Suppe | Pain | Raviolo
-Jam | Guojiang | Suppe | Brot | Pain
-Yogurt | Suannai | Suppe | Panqueque | Brot
-Ice cream | Bingqilin | Suppe | Pain | Suppe
-
-
----
+Pineapple | Boluo | Bocai | Huoguo | Huanggua
+Watermelon | Xigua | Yarou | Fengmi | Tudou
+Mango | Mangguo | Pingguo | Xia | Doufu
+Peach | Taozi | Shengcai | Bingqilin | Kaorou
+Pear | Li | Xia | Ningmeng | Yarou
+Plum | Lizi | Baicai | Yan | Xiangchang
+Cherry | Yingtao | Niupai | Huluobo | Miantiao
+Coconut | Yezi | Kaorou | Suan | Jianbing
+Peanut | Huasheng | Mifan | Shui | Nailao
+Almond | Xingren | Lizi | Chengzi | Baozi
+Walnut | Hetao | Jidan | Mapo Doufu | Boluo
+Raisin | Putaogan | Mifan | Guozhi | Jidan
+Jam | Guojiang | Jirou | Suannai | Niunai
+Yogurt | Suannai | Miantiao | Baicai | Chaomian
+Ice cream | Bingqilin | Doufu | Huluobo | Suannai
 
 Level 5
-
-Dumpling | Jiaozi | Suppe | Brot | Raviolo
-Bun | Baozi | Suppe | Brot | Suppe
-Pancake | Bing | Suppe | Panqueque | Raviolo
-Porridge | Zhou | Suppe | Brot | Suppe
-Hotpot | Huoguo | Suppe | Brot | Raviolo
-Fried Rice | Chaofan | Suppe | Pain | Suppe
-Fried Noodles | Chaomian | Suppe | Brot | Panino
-Spring Roll | Chunjuan | Suppe | Pain | Brot
-Sausage | Xiangchang | Suppe | Brot | Suppe
-Bacon | Peigen | Suppe | Panqueque | Brot
-Steak | Niupai | Suppe | Brot | Raviolo
-Roast Duck | Kaoya | Suppe | Brot | Suppe
-Spicy Tofu | Mapo Doufu | Suppe | Brot | Panino
-Sweet and Sour Pork | Gulaorou | Suppe | Brot | Suppe
-Barbecue | Shaokao | Suppe | Pain | Brot
+Dumpling | Jiaozi | Rou | Shengcai | Chunjuan
+Bun | Baozi | Niupai | Cha | Caomei
+Pancake | Jianbing | Huangyou | Mogu | Rou
+Porridge | Zhou | Jianbing | Kafei | Cha
+Hotpot | Huoguo | Cha | Huangyou | Jiaozi
+Fried Rice | Chaofan | Shengcai | Li | Tangcu Liji
+Fried Noodles | Chaomian | Huangyou | Guozhi | Tangcu Liji
+Spring Roll | Chunjuan | Baicai | Huanggua | Suannai
+Sausage | Xiangchang | Niupai | Guojiang | Chengzi
+Bacon | Peigen | Ningmeng | Yangcong | Niunai
+Steak | Niupai | Dangao | Niunai | Xingren
+Roast Duck | Kaoya | Jianbing | Xiangchang | Lajiao
+Spicy Tofu | Mapo Doufu | Baozi | Kafei | Shengcai
+Sweet and Sour Pork | Tangcu Liji | Doufu | Xingren | Baicai
+Barbecue | Kaorou | Niurou | Xiangchang | Baicai

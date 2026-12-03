@@ -1,101 +1,84 @@
 Level 1
-
-Rice | Gohan | Mizu | Arroz | Pan
-Water | Mizu | Gohan | Pain | Brot
-Milk | Gyunyu | Mizu | Butter | Tofu
-Bread | Pan | Tamago | Ringo | Supu
-Apple | Ringo | Keki | Satou | Men
-Egg | Tamago | Supu | Gyoza | Shio
-Tea | Ocha | Riso | Toriniku | Butter
-Soup | Supu | Huevo | Gohan | Riso
-Fish | Sakana | Mizu | Brot | Gyoza
-Meat | Niku | Mizu | Sopa | Supu
-Chicken | Toriniku | Ketchup | Hotcake | Mizu
-Noodles | Men | Supu | Cucumber | Tofu
-Sugar | Satou | Mizu | Carne | Manju
-Salt | Shio | Supu | Gyoza | Kake
-Cake | Keki | Ramen | Chahan | Tamago
-
-
----
+Rice | Gohan | Momo | Painappuru | Yakisoba
+Water | Mizu | Mabo Dofu | Banana | Biiru
+Milk | Gyunyu | Painappuru | Tofu | Nabe
+Bread | Pan | Ringo | Remon | Kokonattsu
+Apple | Ringo | Ninniku | Men | Budou
+Egg | Tamago | Ichigo | Shoga | Suika
+Tea | Ocha | Ringo | Sakana | Sooseeji
+Soup | Supu | Ichigo | Ringo | Juusu
+Fish | Sakana | Kosho | Banana | Chahan
+Meat | Niku | Gyuniku | Sakuranbo | Chiizu
+Chicken | Toriniku | Aamondo | Kokonattsu | Togarashi
+Noodles | Men | Sakana | Gyunyu | Aisukurimu
+Sugar | Satou | Wain | Painappuru | Tofu
+Salt | Shio | Kosho | Ocha | Shoga
+Cake | Keki | Gyunyu | Juusu | Butaniku
 
 Level 2
-
-Beef | Gyuniku | Ramen | Tofu | Pan
-Pork | Butaniku | Supu | Tofu | Aisukurimu
-Duck | Ahiru | Sopa | Supu | Harumaki
-Shrimp | Ebi | Butaniku | Yogurt | Chahan
-Tofu | Tofu | Aisukurimu | Aamondo | Pan
-Cheese | Chiizu | Tamago | Mizu | Ramen
-Butter | Bata | Hachimitsu | Nabe | Shio
-Honey | Hachimitsu | Gyoza | Riso | Men
-Juice | Juusu | Gohan | Kaki | Chahan
-Coffee | Koohii | Subuta | Orenji | Keki
-Beer | Biiru | Mizu | Hotcake | Subuta
-Wine | Wain | Hotpot | Tofu | Sopa
-Mushroom | Kinoko | Men | Ramen | Supu
-Carrot | Ninjin | Riso | Ramen | Chahan
-Potato | Jagaimo | Tofu | Butter | Hotpot
-
-
----
+Beef | Gyuniku | Men | Shio | Ringo
+Pork | Butaniku | Hachimitsu | Aamondo | Sakuranbo
+Duck | Ahiru | Suika | Shio | Mabo Dofu
+Shrimp | Ebi | Juusu | Ninniku | Kurumi
+Tofu | Tofu | Gyoza | Mizu | Ninniku
+Cheese | Chiizu | Tamago | Toriniku | Togarashi
+Butter | Bata | Mango | Ninjin | Tamago
+Honey | Hachimitsu | Rakkasei | Retasu | Remon
+Juice | Juusu | Budou | Chahan | Nashi
+Coffee | Koohii | Bata | Jagaimo | Ninjin
+Beer | Biiru | Nabe | Tamanegi | Nashi
+Wine | Wain | Yakisoba | Togarashi | Aisukurimu
+Mushroom | Kinoko | Nashi | Hotcake | Wain
+Carrot | Ninjin | Hachimitsu | Keki | Remon
+Potato | Jagaimo | Butaniku | Bēkon | Jam
 
 Level 3
-
-Tomato | Tomato | Ramen | Ketchup | Chahan
-Cucumber | Kyuri | Mango | Harumaki | Supu
-Lettuce | Retasu | Nabe | Gyoza | Shio
-Cabbage | Kyabetsu | Ramen | Gyoza | Sopa
-Spinach | Horenso | Subuta | Shio | Aisukurimu
-Pepper | Kosho | Ramen | Gyoza | Hotpot
-Onion | Tamanegi | Men | Supu | Hotcake
-Garlic | Ninniku | Tofu | Mizu | Harumaki
-Ginger | Shoga | Kake | Supu | Hotpot
-Chili | Togarashi | Subuta | Harumaki | Shio
-Lemon | Remon | Tamago | Subuta | Gyoza
-Orange | Orenji | Tofu | Chahan | Tamanegi
-Banana | Banana | Aisukurimu | Gyoza | Supu
-Grape | Budou | Mizu | Supu | Kaki
-Strawberry | Ichigo | Ramen | Supu | Harumaki
-
-
----
+Tomato | Tomato | Mizu | Nabe | Aisukurimu
+Cucumber | Kyuri | Nashi | Ocha | Hotcake
+Lettuce | Retasu | Tofu | Gyuniku | Horenso
+Cabbage | Kyabetsu | Gyuniku | Tamago | Kosho
+Spinach | Horenso | Aisukurimu | Kurumi | Momo
+Pepper | Kosho | Men | Mizu | Ebi
+Onion | Tamanegi | Horenso | Koohii | Kyabetsu
+Garlic | Ninniku | Supu | Men | Chahan
+Ginger | Shoga | Mabo Dofu | Jam | Jagaimo
+Chili | Togarashi | Yakisoba | Wain | Kinoko
+Lemon | Remon | Horenso | Banana | Harumaki
+Orange | Orenji | Ocha | Sakana | Kamo Roosuto
+Banana | Banana | Nashi | Sakana | Ume
+Grape | Budou | Supu | Harumaki | Jagaimo
+Strawberry | Ichigo | Ninniku | Niku | Kyabetsu
 
 Level 4
-
-Pineapple | Painappuru | Gyoza | Ramen | Tofu
-Watermelon | Suika | Tamago | Kake | Harumaki
-Mango | Mango | Shio | Tofu | Gyoza
-Peach | Momo | Men | Supu | Kaki
-Pear | Nashi | Subuta | Gyoza | Ramen
-Plum | Ume | Hotcake | Chahan | Sopa
-Cherry | Sakuranbo | Ramen | Gyoza | Supu
-Coconut | Kokonattsu | Supu | Men | Tofu
-Peanut | Rakkasei | Gyoza | Supu | Ramen
-Almond | Aamondo | Gyoza | Tamago | Hotcake
-Walnut | Kurumi | Men | Kaki | Ramen
-Raisin | Budougashi | Hotcake | Gyoza | Supu
-Jam | Jam | Ramen | Keki | Tofu
-Yogurt | Yoguruto | Supu | Ramen | Gyoza
-Ice cream | Aisukurimu | Gyoza | Ramen | Supu
-
-
----
+Pineapple | Painappuru | Shio | Kokonattsu | Mango
+Watermelon | Suika | Bēkon | Mabo Dofu | Ninniku
+Mango | Mango | Juusu | Horenso | Kyuri
+Peach | Momo | Gyoza | Satou | Supu
+Pear | Nashi | Gyuniku | Biiru | Butaniku
+Plum | Ume | Banana | Okayu | Supu
+Cherry | Sakuranbo | Mizu | Juusu | Tofu
+Coconut | Kokonattsu | Aamondo | Yoguruto | Sooseeji
+Peanut | Rakkasei | Jam | Hotcake | Kosho
+Almond | Aamondo | Gyunyu | Ocha | Kyabetsu
+Walnut | Kurumi | Tofu | Toriniku | Tomato
+Raisin | Budougashi | Ninjin | Baabekyuu | Painappuru
+Jam | Jam | Jagaimo | Butaniku | Orenji
+Yogurt | Yoguruto | Toriniku | Kamo Roosuto | Juusu
+Ice cream | Aisukurimu | Retasu | Manju | Keki
 
 Level 5
-
-Dumpling | Gyoza | Harumaki | Supu | Nabe
-Bun | Manju | Hotpot | Gyoza | Supu
-Pancake | Hotcake | Nabe | Gyoza | Ramen
-Porridge | Okayu | Supu | Gyoza | Manju
-Hotpot | Nabe | Gyoza | Ramen | Chahan
-Fried Rice | Chahan | Hotcake | Gyoza | Supu
-Fried Noodles | Yakisoba | Gyoza | Ramen | Hotcake
-Spring Roll | Harumaki | Ramen | Gyoza | Supu
-Sausage | Sooseeji | Ramen | Hotcake | Gyoza
-Bacon | Bēkon | Hotpot | Gyoza | Ramen
-Steak | Suteeki | Gyoza | Nabe | Supu
-Roast Duck | Kamo Roosuto | Gyoza | Hotcake | Nabe
-Spicy Tofu | Mabo Dofu | Gyoza | Harumaki | Supu
-Sweet and Sour Pork | Subuta | Gyoza | Harumaki | Ramen
-Barbecue | Baabekyuu | Gyoza | Hotpot | Manju
+Dumpling | Gyoza | Ahiru | Kurumi | Ringo
+Bun | Manju | Tamanegi | Gyunyu | Kokonattsu
+Pancake | Hotcake | Tamanegi | Kosho | Kokonattsu
+Porridge | Okayu | Kinoko | Ocha | Niku
+Hotpot | Nabe | Butaniku | Keki | Okayu
+Fried Rice | Chahan | Kamo Roosuto | Niku | Koohii
+Fried Noodles | Yakisoba | Aamondo | Budou | Gyuniku
+Spring Roll | Harumaki | Mabo Dofu | Retasu | Gyoza
+Sausage | Sooseeji | Banana | Horenso | Nabe
+Bacon | Bēkon | Wain | Satou | Yoguruto
+Steak | Suteeki | Rakkasei | Men | Mabo Dofu
+Roast Duck | Kamo Roosuto | Kyabetsu | Kurumi | Shio
+Spicy Tofu | Mabo Dofu | Tamanegi | Gyunyu | Remon
+Sweet and Sour Pork | Subuta | Gyuniku | Chahan | Budou
+Barbecue | Baabekyuu | Wain | Ocha | Toriniku

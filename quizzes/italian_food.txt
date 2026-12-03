@@ -1,101 +1,84 @@
 Level 1
-
-Rice | Riso | Gyoza | Brot | Pain
-Water | Acqua | Supu | Gyoza | Manju
-Milk | Latte | Supu | Panqueque | Gohan
-Bread | Pane | Supu | Gyoza | Pan
-Apple | Mela | Supu | Pain | Gyoza
-Egg | Uovo | Supu | Pain | Panqueque
-Tea | Tè | Pain | Supu | Manju
-Soup | Zuppa | Supu | Pan | Painappuru
-Fish | Pesce | Supu | Gyoza | Pan
-Meat | Carne | Supu | Panqueque | Pain
-Chicken | Pollo | Supu | Pain | Gyoza
-Noodles | Tagliatelle | Supu | Pain | Manju
-Sugar | Zucchero | Supu | Pain | Panqueque
-Salt | Sale | Supu | Gyoza | Pain
-Cake | Torta | Supu | Pain | Gyoza
-
-
----
+Rice | Riso | Zenzero | Burro | Miele
+Water | Acqua | Pepe | Cavolo | Ciliegia
+Milk | Latte | Panino | Yogurt | Spinaci
+Bread | Pane | Barbecue | Succo | Aglio
+Apple | Mela | Lattuga | Birra | Frittella
+Egg | Uovo | Cocco | Pera | Sale
+Tea | Tè | Uva | Pera | Marmellata
+Soup | Zuppa | Bistecca | Panino | Vino
+Fish | Pesce | Uvetta | Tè | Zenzero
+Meat | Carne | Latte | Fragola | Pancetta
+Chicken | Pollo | Ciliegia | Gelato | Carne
+Noodles | Noodle (or Pasta) | Marmellata | Cavolo | Pepe
+Sugar | Zucchero | Burro | Miele | Arancia
+Salt | Sale | Uovo | Uvetta | Riso fritto
+Cake | Torta | Pera | Aglio | Mandorla
 
 Level 2
-
-Beef | Manzo | Supu | Pain | Gyoza
-Pork | Maiale | Supu | Panqueque | Pain
-Duck | Anatra | Supu | Pain | Gyoza
-Shrimp | Gamberetto | Supu | Pain | Panqueque
-Tofu | Tofu | Supu | Pain | Manju
-Cheese | Formaggio | Supu | Pain | Panqueque
-Butter | Burro | Supu | Pain | Gyoza
-Honey | Miele | Supu | Pain | Manju
-Juice | Succo | Supu | Pain | Panqueque
-Coffee | Caffè | Supu | Pain | Gyoza
-Beer | Birra | Supu | Pain | Manju
-Wine | Vino | Supu | Pain | Panqueque
-Mushroom | Fungo | Supu | Pain | Gyoza
-Carrot | Carota | Supu | Pain | Manju
-Potato | Patata | Supu | Pain | Panqueque
-
-
----
+Beef | Manzo | Riso fritto | Latte | Ananas
+Pork | Maiale | Birra | Salsiccia | Ciliegia
+Duck | Anatra | Anguria | Cocco | Mela
+Shrimp | Gamberetto | Banana | Pane | Raviolo
+Tofu | Tofu | Yogurt | Tofu piccante | Pepe
+Cheese | Formaggio | Noodle (or Pasta) | Anguria | Burro
+Butter | Burro | Ciliegia | Anguria | Zucchero
+Honey | Miele | Noodle (or Pasta) | Ananas | Banana
+Juice | Succo | Gelato | Noodle (or Pasta) | Carota
+Coffee | Caffè | Formaggio | Tè | Panino
+Beer | Birra | Maiale in agrodolce | Miele | Gelato
+Wine | Vino | Maiale in agrodolce | Noce | Noodle (or Pasta)
+Mushroom | Fungo | Peperoncino | Zuppa | Pancetta
+Carrot | Carota | Salsiccia | Marmellata | Uvetta
+Potato | Patata | Manzo | Mango | Noce
 
 Level 3
-
-Tomato | Pomodoro | Supu | Pain | Gyoza
-Cucumber | Cetriolo | Supu | Pain | Panqueque
-Lettuce | Lattuga | Supu | Pain | Manju
-Cabbage | Cavolo | Supu | Pain | Gyoza
-Spinach | Spinaci | Supu | Pain | Panqueque
-Pepper | Pepe | Supu | Pain | Manju
-Onion | Cipolla | Supu | Pain | Gyoza
-Garlic | Aglio | Supu | Pain | Panqueque
-Ginger | Zenzero | Supu | Pain | Manju
-Chili | Peperoncino | Supu | Pain | Gyoza
-Lemon | Limone | Supu | Pain | Panqueque
-Orange | Arancia | Supu | Pain | Manju
-Banana | Banana | Supu | Pain | Gyoza
-Grape | Uva | Supu | Pain | Panqueque
-Strawberry | Fragola | Supu | Pain | Manju
-
-
----
+Tomato | Pomodoro | Pesce | Barbecue | Noodle fritti
+Cucumber | Cetriolo | Arancia | Vino | Noodle (or Pasta)
+Lettuce | Lattuga | Pancetta | Anguria | Anatra arrosto
+Cabbage | Cavolo | Maiale in agrodolce | Marmellata | Uovo
+Spinach | Spinaci | Gamberetto | Porridge (or Pappa d’avena) | Banana
+Pepper | Pepe | Cipolla | Acqua | Succo
+Onion | Cipolla | Marmellata | Prugna | Ciliegia
+Garlic | Aglio | Gamberetto | Cavolo | Gelato
+Ginger | Zenzero | Gamberetto | Pomodoro | Yogurt
+Chili | Peperoncino | Pomodoro | Sale | Fungo
+Lemon | Limone | Bistecca | Ciliegia | Arancia
+Orange | Arancia | Pollo | Caffè | Succo
+Banana | Banana | Fragola | Uvetta | Fungo
+Grape | Uva | Pepe | Miele | Prugna
+Strawberry | Fragola | Zenzero | Cetriolo | Peperoncino
 
 Level 4
-
-Pineapple | Ananas | Supu | Pain | Gyoza
-Watermelon | Anguria | Supu | Pain | Panqueque
-Mango | Mango | Supu | Pain | Manju
-Peach | Pesca | Supu | Pain | Gyoza
-Pear | Pera | Supu | Pain | Panqueque
-Plum | Prugna | Supu | Pain | Manju
-Cherry | Ciliegia | Supu | Pain | Gyoza
-Coconut | Cocco | Supu | Pain | Panqueque
-Peanut | Arachide | Supu | Pain | Manju
-Almond | Mandorla | Supu | Pain | Gyoza
-Walnut | Noce | Supu | Pain | Panqueque
-Raisin | Uvetta | Supu | Pain | Manju
-Jam | Marmellata | Supu | Pain | Gyoza
-Yogurt | Yogurt | Supu | Pain | Panqueque
-Ice cream | Gelato | Supu | Pain | Manju
-
-
----
+Pineapple | Ananas | Riso | Pepe | Noce
+Watermelon | Anguria | Uvetta | Fragola | Spinaci
+Mango | Mango | Panino | Torta | Tè
+Peach | Pesca | Zenzero | Panino | Aglio
+Pear | Pera | Cipolla | Miele | Caffè
+Plum | Prugna | Cavolo | Pepe | Latte
+Cherry | Ciliegia | Ananas | Anguria | Cavolo
+Coconut | Cocco | Pancetta | Pesca | Uvetta
+Peanut | Arachide | Caffè | Manzo | Pancetta
+Almond | Mandorla | Zucchero | Ciliegia | Carne
+Walnut | Noce | Porridge (or Pappa d’avena) | Sale | Arancia
+Raisin | Uvetta | Anatra | Carne | Noodle (or Pasta)
+Jam | Marmellata | Pancetta | Maiale | Anatra
+Yogurt | Yogurt | Noodle (or Pasta) | Noce | Pesca
+Ice cream | Gelato | Uovo | Acqua | Gamberetto
 
 Level 5
-
-Dumpling | Raviolo | Supu | Pain | Gyoza
-Bun | Panino | Supu | Pain | Panqueque
-Pancake | Pancake | Supu | Pain | Manju
-Porridge | Porridge | Supu | Pain | Gyoza
-Hotpot | Hotpot | Supu | Pain | Panqueque
-Fried Rice | Riso fritto | Supu | Pain | Manju
-Fried Noodles | Noodles fritti | Supu | Pain | Gyoza
-Spring Roll | Involtino primavera | Supu | Pain | Panqueque
-Sausage | Salsiccia | Supu | Pain | Manju
-Bacon | Pancetta | Supu | Pain | Gyoza
-Steak | Bistecca | Supu | Pain | Panqueque
-Roast Duck | Anatra arrosto | Supu | Pain | Manju
-Spicy Tofu | Tofu piccante | Supu | Pain | Gyoza
-Sweet and Sour Pork | Maiale agrodolce | Supu | Pain | Panqueque
-Barbecue | Barbecue | Supu | Pain | Man
+Dumpling | Raviolo | Cipolla | Noce | Frittella
+Bun | Panino | Pollo | Fragola | Sale
+Pancake | Frittella | Uva | Anguria | Pollo
+Porridge | Porridge (or Pappa d’avena) | Noodle fritti | Carne | Manzo
+Hotpot | Fonduta | Sale | Zenzero | Spinaci
+Fried Rice | Riso fritto | Lattuga | Torta | Limone
+Fried Noodles | Noodle fritti | Anatra arrosto | Zucchero | Burro
+Spring Roll | Involtino primavera | Limone | Birra | Caffè
+Sausage | Salsiccia | Cipolla | Lattuga | Sale
+Bacon | Pancetta | Marmellata | Gamberetto | Uovo
+Steak | Bistecca | Latte | Vino | Uovo
+Roast Duck | Anatra arrosto | Fonduta | Arachide | Mela
+Spicy Tofu | Tofu piccante | Mandorla | Salsiccia | Gamberetto
+Sweet and Sour Pork | Maiale in agrodolce | Pomodoro | Uvetta | Birra
+Barbecue | Barbecue | Noce | Anatra | Marmellata

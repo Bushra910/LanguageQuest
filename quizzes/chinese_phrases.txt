@@ -1,0 +1,84 @@
+Level 1
+Hello | Ni hao | Ni keyi tuijian difang cai ma? | Yao duo chang shijian? | Keyi tui kuan ma?
+Thank you | Xie xie | Gongjiaoche zhan zai nali? | Wo mi lu le | Ni neng tuijian yi jia canting ma?
+Yes | Shi | Nali keyi huan qian? | You qu shizhongxin de gongjiaoche ma? | Zai nali zu che?
+No | Bu | Wo mi lu le | You ditu ma? | Wo zai nali mai jinianpin?
+Please | Qing | Bang mang! | Bao zao can ma? | Qing gei wo fapiao
+Excuse me | Dui bu qi | You 24 xiaoshi de yaodian ma? | Cesuo zai nali? | Wo bu dong
+Sorry | Bao qian | Ji dian kai men? | Wo bu dong | Keyi tui kuan ma?
+Where is...? | ... zai nali? | Keyi bang wo ding chuzuche ma? | Ni keyi tuijian difang jingdian ma? | Bao zao can ma?
+How much? | Duo shao qian? | Bao zao can ma? | Wo keyi zai nali ting che? | Qu ... zui hao de fangfa shi shenme?
+Help! | Bang mang! | Wo keyi yanqi liuzhu ma? | Wo xu yao jinji bangzhu | Wo keyi shua ka ma?
+I don’t understand | Wo bu dong | Ni neng bang wo ma? | You daoyou tuan ma? | Wo zai nali mai jinianpin?
+Do you speak English? | Ni hui shuo Yingyu ma? | Wo zai nali mai piao? | Bao zao can ma? | Shua ka ma?
+Bathroom | Cesuo zai nali? | Wo zai nali mai piao? | Ni hao | Huoche ji dian zou?
+I’m lost | Wo mi lu le | Jingcha ju zai nali? | Zui jin de ATM zai nali? | Bu
+Goodbye | Zai jian | You ditu ma? | Huochezhan zai nali? | Shua ka ma?
+
+Level 2
+I need a doctor | Wo xu yao yi sheng | Keyi bang wo jiao xing ma? | Zui jin de ATM zai nali? | Zhege shitai dui ma?
+Is there Wi-Fi? | You Wi-Fi ma? | Wo keyi yanqi liuzhu ma? | Shua ka ma? | Wo xu yao jinji bangzhu
+Can you help me? | Ni neng bang wo ma? | Nali keyi huan qian? | Wo keyi yanqi liuzhu ma? | Zheli anquan ma?
+I’m allergic to... | Wo dui ... guo min | Ni neng bang wo ma? | Bao zao can ma? | Wo keyi zai nali ting che?
+Where can I buy a ticket? | Wo zai nali mai piao? | Fujin you yaodian ma? | Cesuo zai nali? | Zhege zuo wei you ren ma?
+What time does it open? | Ji dian kai men? | Wo keyi yanqi liuzhu ma? | Keyi bang wo ding chuzuche ma? | Wo zai nali mai jinianpin?
+Where is the bus stop? | Gongjiaoche zhan zai nali? | Zui jin de yiyuan zai nali? | Qing zai ditu shang zhi gei wo | Ni keyi tuijian difang jingdian ma?
+How do I get to...? | Qu ... zenme zou? | Wo diule huzhao | Qing gei wo fapiao | Yao duo chang shijian?
+Is this seat taken? | Zhege zuo wei you ren ma? | You daoyou tuan ma? | Qu ... zui hao de fangfa shi shenme? | Qing gei wo fapiao
+Can I have the menu? | Qing gei wo caidan | You ditu ma? | Zai nali zu che? | Keyi bang wo ding chuzuche ma?
+I’m vegetarian | Wo chi su | You kong fang ma? | Qing | Wo keyi yanqi liuzhu ma?
+Where is the nearest hospital? | Zui jin de yiyuan zai nali? | Ni hao | Bowuguan ji dian guanmen? | Qu ... zui hao de fangfa shi shenme?
+Do you accept credit cards? | Shua ka ma? | Bowuguan ji dian guanmen? | Zheli xuyao gei xiaofei ma? | Keyi tui kuan ma?
+Can you speak slowly? | Qing man man shuo | Zai nali mai jinianpin? | Qing xie xia lai | Zhege zuo wei you ren ma?
+Where can I exchange money? | Nali keyi huan qian? | You xiyifu fuwu ma? | Zheli xuyao gei xiaofei ma? | You daoyou tuan ma?
+
+Level 3
+Is there a discount? | You zhe kou ma? | Bao qian | Zheli xuyao gei xiaofei ma? | Zhege shitai dui ma?
+How long does it take? | Yao duo chang shijian? | Ni hao | Nali keyi huan qian? | Gongjiaoche zhan zai nali?
+Where can I rent a car? | Zai nali zu che? | Wo mi lu le | Qu ... zenme zou? | Jingcha ju zai nali?
+Can you call a taxi? | Ni keyi bang wo jiao chuzuche ma? | Huochezhan zai nali? | Zheli xuyao gei xiaofei ma? | Duo shao qian?
+What’s the best way to...? | Qu ... zui hao de fangfa shi shenme? | Yao duo chang shijian? | Fujin you yaodian ma? | Wo keyi yanqi liuzhu ma?
+Where can I find souvenirs? | Zai nali mai jinianpin? | Shua ka ma? | Bao qian | Zai jian
+Can you recommend a restaurant? | Ni neng tuijian yi jia canting ma? | Ni keyi bang wo zhao wo de jiudian ma? | Bang mang! | Dui bu qi
+Is it safe here? | Zheli anquan ma? | Wo mi lu le | Wo diule huzhao | Bu
+Where is the police station? | Jingcha ju zai nali? | Qu ... zui hao de fangfa shi shenme? | Wo mi lu le | Keyi tui kuan ma?
+Can you show me on the map? | Qing zai ditu shang zhi gei wo | Keyi bang wo ding chuzuche ma? | Qu ... zenme zou? | Shua ka ma?
+Is there a pharmacy nearby? | Fujin you yaodian ma? | Zheli keyi huan qian ma? | Wo bu dong | Ji dian kai men?
+Do you have a room available? | You kong fang ma? | Ni hui shuo Yingyu ma? | You Wi-Fi ma? | You daoyou tuan ma?
+I have a reservation | Wo you yuding | Wo keyi shua ka ma? | Ji dian kai men? | You zhe kou ma?
+Can I pay by card? | Wo keyi shua ka ma? | Wo diule huzhao | Huoche ji dian zou? | Wo xu yao yi sheng
+Is breakfast included? | Bao zao can ma? | Huoche ji dian zou? | Ni hao | Wo you yuding
+
+Level 4
+Where is the train station? | Huochezhan zai nali? | Wo keyi zai nali ting che? | Wo keyi shua ka ma? | Zheli anquan ma?
+Can I get a refund? | Keyi tui kuan ma? | Zheli xuyao gei xiaofei ma? | Ni keyi bang wo jiao chuzuche ma? | Wo zai nali mai piao?
+What time does the train leave? | Huoche ji dian zou? | Keyi tui kuan ma? | Nali keyi huan qian? | Cesuo zai nali?
+Is there a direct bus? | You zhixian gongjiaoche ma? | Qing man man shuo | Ni keyi tuijian difang jingdian ma? | Nali keyi huan qian?
+Do you have a map? | You ditu ma? | Wo zai nali mai piao? | Shi | Zhege zuo wei you ren ma?
+Can I have a receipt? | Qing gei wo fapiao | Fujin you yiliaosuo ma? | Huochezhan zai nali? | Wo dui ... guo min
+I lost my passport | Wo diule huzhao | Wo keyi yanqi liuzhu ma? | Ni hao | Qing zai ditu shang zhi gei wo
+Can you help me find my hotel? | Ni keyi bang wo zhao wo de jiudian ma? | Huoche ji dian zou? | You ditu ma? | Zui jin de yiyuan zai nali?
+Where can I buy souvenirs? | Wo zai nali mai jinianpin? | Ni keyi tuijian difang jingdian ma? | Wo xu yao jinji bangzhu | Ni keyi bang wo jiao chuzuche ma?
+Is this the right platform? | Zhege shitai dui ma? | Yao duo chang shijian? | Qu ... zenme zou? | Zai nali mai bowuguan piao?
+How do I get to the airport? | Qu jichang zenme zou? | Qing man man shuo | Wo xu yao jinji bangzhu | You kong fang ma?
+Where is the nearest ATM? | Zui jin de ATM zai nali? | Bowuguan ji dian guanmen? | Xie xie | Duo shao qian?
+Can you write it down? | Qing xie xia lai | Duo shao qian? | You Wi-Fi ma? | Ni keyi bang wo zhao wo de jiudian ma?
+Is tipping common here? | Zheli xuyao gei xiaofei ma? | Zai nali zu che? | Wo keyi yanqi liuzhu ma? | ... zai nali?
+Is smoking allowed? | Keyi chouyan ma? | Wo diule huzhao | You zhixian gongjiaoche ma? | Wo bu dong
+
+Level 5
+Can you recommend local attractions? | Ni keyi tuijian difang jingdian ma? | Bowuguan ji dian guanmen? | Huochezhan zai nali? | Keyi tui kuan ma?
+Is there a medical clinic nearby? | Fujin you yiliaosuo ma? | You zhixian gongjiaoche ma? | Qing xie xia lai | Qing zai ditu shang zhi gei wo
+I need emergency assistance | Wo xu yao jinji bangzhu | Wo keyi yanqi liuzhu ma? | Wo zai nali mai piao? | Ni keyi bang wo jiao chuzuche ma?
+Can I extend my stay? | Wo keyi yanqi liuzhu ma? | Wo you yuding | ... zai nali? | Qing zai ditu shang zhi gei wo
+Is there a laundry service? | You xiyifu fuwu ma? | Qing | Wo zai nali mai piao? | Fujin you yaodian ma?
+Where can I buy tickets for the museum? | Zai nali mai bowuguan piao? | Duo shao qian? | Zhege zuo wei you ren ma? | Huochezhan zai nali?
+What time does the museum close? | Bowuguan ji dian guanmen? | Zhege shitai dui ma? | Wo keyi shua ka ma? | Zai nali zu che?
+Can I have a wake-up call? | Keyi bang wo jiao xing ma? | Zhege shitai dui ma? | Cesuo zai nali? | Zui jin de yiyuan zai nali?
+Where can I park my car? | Wo keyi zai nali ting che? | Zai jian | Keyi bang wo ding chuzuche ma? | Wo zai nali mai jinianpin?
+Do you offer guided tours? | You daoyou tuan ma? | Keyi chouyan ma? | Wo bu dong | Shua ka ma?
+Is there a bus to the city center? | You qu shizhongxin de gongjiaoche ma? | Bowuguan ji dian guanmen? | Zai nali mai jinianpin? | Qing gei wo fapiao
+Can I exchange money here? | Zheli keyi huan qian ma? | Yao duo chang shijian? | Bowuguan ji dian guanmen? | Huochezhan zai nali?
+Is there a pharmacy open 24 hours? | You 24 xiaoshi de yaodian ma? | Cesuo zai nali? | Keyi bang wo ding chuzuche ma? | Ni keyi tuijian difang cai ma?
+Can you recommend a local dish? | Ni keyi tuijian difang cai ma? | Wo xu yao yi sheng | You ditu ma? | Bao qian
+Can you help me book a taxi? | Keyi bang wo ding chuzuche ma? | Keyi tui kuan ma? | Wo xu yao yi sheng | Keyi bang wo jiao xing ma?

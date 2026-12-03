@@ -1,101 +1,84 @@
 Level 1
-
-Ticket | piào | pasaje | biglietto | Fahrkarte
-Passport | hùzhào | pasaporte | passaporto | Reisepass
-Bag | bāo | bolso | borsa | Tasche
-Map | dìtú | mapa | mappa | Karte
-Hotel | jiǔdiàn | hotel | albergo | Hotel
-Train | huǒchē | tren | treno | Zug
-Bus | gōngchē | autobús | autobus | Bus
-Taxi | chūzūchē | taxi | taxi | Taxi
-Airport | jīchǎng | aeropuerto | aeroporto | Flughafen
-Plane | fēijī | avión | aereo | Flugzeug
-Car | chē | coche | macchina | Auto
-Station | zhàn | estación | stazione | Bahnhof
-Travel | lǚxíng | viaje | viaggio | Reise
-Tourist | lǚkè | turista | turista | Tourist
-Guide | dǎoyóu | guía | guida | Reiseführer
-
-
----
+Ticket | Piao | Huoche | Dashiguan | Tongxing ren
+Passport | Huzhao | Daoyou | Beibao | Lvxingshe
+Bag | Bao | Qiao | Xingli | Xingcheng anpai
+Map | Ditu | Feiji | Louti | Rukou
+Hotel | Jiudian | Huzhao | Jichang | Zhuanji
+Train | Huoche | Haiguan | Louceng | Chezhan
+Bus | Gongjiaoche | Suidao | Luxing | Shanj
+Taxi | Chuzuche | Pa bu | Zhuanji | Chuan
+Airport | Jichang | Qianzheng | Suidao | Louti
+Plane | Feiji | Piao | Yuding haoma | Qiantai
+Car | Qiche | Dingpiao | Binguan | Dengjikou
+Station | Chezhan | Qiche | Luxing | Daoda
+Travel | Luxing | Qianzheng | Zhaopian | Lüguan
+Tourist | Luyoukezhe | Qiantai | Daoyou | Youting
+Guide | Daoyou | Dengji | Feiji | Fangjian
 
 Level 2
-
-Reservation | yùdìng | reserva | prenotazione | Reservierung
-Suitcase | xiāngzi | maleta | valigia | Koffer
-Luggage | xínglǐ | equipaje | bagaglio | Gepäck
-Visa | qiānzhèng | visa | visto | Visum
-Customs | hǎiguān | aduana | dogana | Zoll
-Gate | ménkǒu | puerta | cancello | Tor
-Boarding pass | dēngjīpái | tarjeta | carta d’imbarco | Bordkarte
-Check-in | dēngjī | facturación | registrazione | Check-in
-Departure | líkāi | salida | partenza | Abfahrt
-Arrival | dàodá | llegada | arrivo | Ankunft
-Platform | pítái | andén | binario | Bahnsteig
-Schedule | ànpái | horario | orario | Fahrplan
-Currency | huòbì | moneda | valuta | Währung
-Foreign exchange | wàihuì | cambio | cambio valuta | Devisenwechsel
-Embassy | dàshǐguǎn | embajada | ambasciata | Botschaft
-
-
----
+Reservation | Yuding | Chezhan | Feiji | Fangjian
+Suitcase | Xiangzi | Dengjikou | Luyou | Louti
+Luggage | Xingli | Huobi | Qiantai | Chuan
+Visa | Qianzheng | Qiantai | Xiaolu | Bianjie
+Customs | Haiguan | Huobi | Ditie | Dashiguan
+Gate | Dengjikou | Jiudian | Luyou | Jinianpin
+Boarding pass | Dengjipai | Dingpiao | Gongjiaoche | Pa bu
+Check-in | Dengji | Daoyou | Bao | Luxing
+Departure | Chufa | Qiche | Hangban | Dashiguan
+Arrival | Daoda | Piao | Shoupiaochu | Daoyoushu
+Platform | Zhantai | Xiangzi | Dashiguan | Qiao
+Schedule | Shijianbiao | Lunbo | Chezhan | Chufa
+Currency | Huobi | Jinianpin | Lvxingshe | Jiudian
+Foreign exchange | Huilv duihuan | Luyou | Dengji | Lüguan
+Embassy | Dashiguan | Piao | Lunbo | Rukou
 
 Level 3
-
-Ferry | duòchuán | ferry | traghetto | Fähre
-Ship | chuán | barco | nave | Schiff
-Cruise | yóulún | crucero | crociera | Kreuzfahrt
-Bus stop | gōngchē zhàn | parada | fermata | Bushaltestelle
-Subway | dìtiě | metro | metropolitana | U-Bahn
-Exit | chūkǒu | salida | uscita | Ausgang
-Entrance | rùkǒu | entrada | ingresso | Eingang
-Road | lù | carretera | strada | Straße
-Bridge | qiáo | puente | ponte | Brücke
-Tunnel | suìdào | túnel | tunnel | Tunnel
-Border | biānjiè | frontera | confine | Grenze
-Island | dǎo | isla | isola | Insel
-Mountain | shān | montaña | montagna | Berg
-Beach | hǎitān | playa | spiaggia | Strand
-Lake | hú | lago | lago | See
-
-
----
+Ferry | Lunbo | Hu | Luyou | Qiche
+Ship | Chuan | Suidao | Dingpiao | Zhantai
+Cruise | Youlun | Yuding haoma | Chuzuche | Shanj
+Bus stop | Chezhan | Luxing yusuan | Dengjipai | Tongxing ren
+Subway | Ditie | Luyoukezhe | Tongxing ren | Qiche
+Exit | Chukou | Bianjie | Piao | Huoche
+Entrance | Rukou | Tongxing ren | Dingpiao | Youlun
+Road | Malu | Chezhan | Ditie | Daoyou
+Bridge | Qiao | Chuan | Daoyou | Zhantai
+Tunnel | Suidao | Dengjikou | Shangxiapu | Luxing baoxian
+Border | Bianjie | Lunbo | Binguan | Luxing
+Island | Dao | Luyoukezhe | Haiguan | Zhangpeng
+Mountain | Shanj | Bao | Luyoukezhe | Dengjipai
+Beach | Shatan | Dashiguan | Yuding | Xiangzi
+Lake | Hu | Luxing yusuan | Jinianpin | Dengji
 
 Level 4
-
-Travel insurance | lǚxíng bǎoxiǎn | seguro | assicurazione | Versicherung
-Backpack | bēibāo | mochila | zaino | Rucksack
-Ticket office | mài piào chù | taquilla | biglietteria | Fahrkartenschalter
-Travel agency | lǚxíng shè | agencia | agenzia | Reisebüro
-Souvenir | jìniànpǐn | recuerdo | souvenir | Andenken
-Camera | zhàoxiàngjī | cámara | macchina fotografica | Kamera
-Photo | zhàopiàn | foto | foto | Foto
-Hotel room | fángjiān | habitación | camera | Hotelzimmer
-Reception | jiēdài | recepción | reception | Rezeption
-Key | yàoshi | llave | chiave | Schlüssel
-Elevator | diàntī | ascensor | ascensore | Aufzug
-Stairs | lóutī | escaleras | scale | Treppe
-Floor | lóucéng | piso | piano | Etage
-Tour | yóulǎn | tour | tour | Führung
-Excursion | yóuchuán | excursión | escursione | Ausflug
-
-
----
+Travel insurance | Luxing baoxian | Luying | Zhaopian | Ditu
+Backpack | Beibao | Shanj | Luyou | Xiaolu
+Ticket office | Shoupiaochu | Huzhao | Zhuanji | Zhantai
+Travel agency | Lvxingshe | Dengjipai | Ditie | Shanj
+Souvenir | Jinianpin | Beibao | Fangjian | Bianjie
+Camera | Xiangji | Luying | Xiangzi | Jiudian
+Photo | Zhaopian | Xingcheng anpai | Suidao | Xiangzi
+Hotel room | Fangjian | Luying | Youting | Ditu
+Reception | Qiantai | Dengji | Yuding haoma | Youting
+Key | Yaoshi | Pa bu | Zhangpeng | Dengjipai
+Elevator | Dianti | Luyoukezhe | Louceng | Daoyou
+Stairs | Louti | Feiji | Hangban | Dengji
+Floor | Louceng | Xingli | Xiaolu | Luxing baoxian
+Tour | Luyou | Louti | Xiaolu | Chezhan
+Excursion | Youting | Louti | Qiche | Luxing baoxian
 
 Level 5
-
-Guidebook | dǎoyóucè | guía | guida | Reiseführer
-Hostel | qǐngzhùsù | hostal | ostello | Hostel
-Guesthouse | kèfáng | casa | pensione | Gasthaus
-Bunk bed | lièchuáng | litera | letto a castello | Etagenbett
-Camping | yínglǚ | camping | campeggio | Camping
-Tent | pīngpāo | tienda | tenda | Zelt
-Hiking | páshān | senderismo | escursionismo | Wandern
-Path | lùjìng | camino | sentiero | Weg
-Travel budget | lǚxíng yùsuàn | presupuesto | budget | Reisebudget
-Itinerary | xíngchéng | itinerario | itinerario | Reiseplan
-Reservation number | yùdìng hào | número | numero | Reservierungsnummer
-Booking | yùdìng | reserva | prenotazione | Buchung
-Travel companion | lǚyóu huǒbàn | compañero | compagno | Reisebegleiter
-Flight | fēijī | vuelo | volo | Flug
-Transit | zhuǎnyùn | tránsito | transito | Transit
+Guidebook | Daoyoushu | Dianti | Chezhan | Zhangpeng
+Hostel | Lüguan | Dianti | Daoyoushu | Xiaolu
+Guesthouse | Binguan | Lüguan | Xiangji | Zhaopian
+Bunk bed | Shangxiapu | Fangjian | Xingcheng anpai | Dingpiao
+Camping | Luying | Jiudian | Dianti | Zhantai
+Tent | Zhangpeng | Ditie | Yuding | Louti
+Hiking | Pa bu | Xingcheng anpai | Hu | Daoyou
+Path | Xiaolu | Huoche | Luxing yusuan | Daoyou
+Travel budget | Luxing yusuan | Suidao | Shatan | Hangban
+Itinerary | Xingcheng anpai | Zhangpeng | Zhaopian | Chufa
+Reservation number | Yuding haoma | Ditie | Qiche | Chuzuche
+Booking | Dingpiao | Yuding haoma | Jinianpin | Jichang
+Travel companion | Tongxing ren | Xingli | Huoche | Huilv duihuan
+Flight | Hangban | Ditie | Chezhan | Shatan
+Transit | Zhuanji | Daoyou | Shatan | Qiantai

@@ -1,101 +1,84 @@
 Level 1
-
-Rice | Arroz | Pain | Brot | Pan
-Water | Agua | Milch | Tofu | Jam
-Milk | Leche | Supu | Ramen | Painappuru
-Bread | Pan | Supu | Tamanegi | Chahan
-Apple | Manzana | Kamo Roosuto | Gyoza | Subuta
-Egg | Huevo | Tofu | Rakkasei | Remon
-Tea | Té | Painappuru | Biiru | Mabo Dofu
-Soup | Sopa | Supu | Mango | Yoguruto
-Fish | Pescado | Pain | Pan | Okayu
-Meat | Carne | Pan | Remon | Yoguruto
-Chicken | Pollo | Gyoza | Ramen | Men
-Noodles | Fideos | Satou | Gohan | Painappuru
-Sugar | Azúcar | Mizu | Gohan | Manju
-Salt | Sal | Pain | Supu | Supuun
-Cake | Pastel | Gyoza | Gohan | Chahan
-
-
----
+Rice | Arroz | Fideos fritos | Barbacoa | Sopa
+Water | Agua | Fideos | Mantequilla | Hongo
+Milk | Leche | Plátano | Barbacoa | Arroz frito
+Bread | Pan | Jengibre | Jugo | Naranja
+Apple | Manzana | Fideos fritos | Panqueque | Empanadilla
+Egg | Huevo | Pepino | Uva | Sal
+Tea | Té | Carne | Pepino | Hongo
+Soup | Sopa | Chile | Bollo | Sal
+Fish | Pescado | Coco | Sal | Arroz
+Meat | Carne | Cerdo | Yogur | Cerdo agridulce
+Chicken | Pollo | Durazno | Miel | Hongo
+Noodles | Fideos | Tofu picante | Huevo | Arroz
+Sugar | Azúcar | Ajo | Gachas | Pasa
+Salt | Sal | Durazno | Almendra | Papa
+Cake | Pastel | Jugo | Ajo | Pepino
 
 Level 2
-
-Beef | Carne de res | Chahan | Painappuru | Riso
-Pork | Cerdo | Supu | Gyoza | Yoguruto
-Duck | Pato | Hotcake | Ramen | Pan
-Shrimp | Camarón | Supuun | Supu | Gohan
-Tofu | Tofu | Supu | Ramen | Gohan
-Cheese | Queso | Remon | Ramen | Manju
-Butter | Mantequilla | Supu | Sopa | Pain
-Honey | Miel | Pain | Gohan | Pan
-Juice | Jugo | Rakkasei | Gyoza | Kamo Roosuto
-Coffee | Café | Ramen | Supu | Okayu
-Beer | Cerveza | Pain | Pan | Manju
-Wine | Vino | Tofu | Gyoza | Hotcake
-Mushroom | Hongo | Subuta | Supu | Pan
-Carrot | Zanahoria | Ramen | Pan | Gohan
-Potato | Patata | Supu | Pan | Painappuru
-
-
----
+Beef | Carne de res | Fresa | Coco | Durazno
+Pork | Cerdo | Tomate | Pato asado | Huevo
+Duck | Pato | Carne de res | Pan | Barbacoa
+Shrimp | Camarón | Queso | Sal | Pato
+Tofu | Tofu | Lechuga | Jengibre | Tofu picante
+Cheese | Queso | Mango | Salchicha | Ciruela
+Butter | Mantequilla | Pepino | Carne | Piña
+Honey | Miel | Tocino | Cereza | Naranja
+Juice | Jugo | Vino | Lechuga | Hongo
+Coffee | Café | Té | Hongo | Huevo
+Beer | Cerveza | Bollo | Leche | Olla caliente
+Wine | Vino | Empanadilla | Té | Carne de res
+Mushroom | Hongo | Ciruela | Naranja | Uva
+Carrot | Zanahoria | Arroz frito | Fideos fritos | Uva
+Potato | Papa | Sal | Cereza | Arroz
 
 Level 3
-
-Tomato | Tomate | Hotcake | Pan | Gyoza
-Cucumber | Pepino | Riso | Pain | Supu
-Lettuce | Lechuga | Ramen | Gohan | Painappuru
-Cabbage | Repollo | Mizu | Supu | Subuta
-Spinach | Espinaca | Riso | Gyoza | Tofu
-Pepper | Pimiento | Gohan | Tofu | Supu
-Onion | Cebolla | Pain | Gyoza | Men
-Garlic | Ajo | Supu | Pain | Chahan
-Ginger | Jengibre | Remon | Manju | Supu
-Chili | Chile | Pan | Pan | Supu
-Lemon | Limón | Men | Pain | Supu
-Orange | Naranja | Gyoza | Supu | Pain
-Banana | Plátano | Tofu | Supu | Pan
-Grape | Uva | Ramen | Supu | Chahan
-Strawberry | Fresa | Gohan | Pan | Gyoza
-
-
----
+Tomato | Tomate | Tofu | Papa | Pera
+Cucumber | Pepino | Fresa | Carne | Jengibre
+Lettuce | Lechuga | Pescado | Jugo | Ajo
+Cabbage | Col | Gachas | Fresa | Arroz frito
+Spinach | Espinaca | Jengibre | Pera | Tomate
+Pepper | Pimienta | Barbacoa | Azúcar | Cerdo
+Onion | Cebolla | Uva | Tomate | Pimienta
+Garlic | Ajo | Pan | Pera | Vino
+Ginger | Jengibre | Pato asado | Fideos fritos | Salchicha
+Chili | Chile | Pato | Durazno | Pan
+Lemon | Limón | Cerdo agridulce | Café | Pan
+Orange | Naranja | Plátano | Arroz | Queso
+Banana | Plátano | Pimienta | Mermelada | Leche
+Grape | Uva | Gachas | Pimienta | Pato asado
+Strawberry | Fresa | Coco | Cereza | Hongo
 
 Level 4
-
-Pineapple | Piña | Men | Supu | Gyoza
-Watermelon | Sandía | Pan | Pain | Painappuru
-Mango | Mango | Supu | Pan | Pain
-Peach | Melocotón | Manju | Supu | Gyoza
-Pear | Pera | Supu | Pan | Pain
-Plum | Ciruela | Gohan | Supu | Tofu
-Cherry | Cereza | Supu | Men | Hotcake
-Coconut | Coco | Gohan | Supu | Gyoza
-Peanut | Cacahuete | Supu | Pan | Supu
-Almond | Almendra | Pain | Supu | Men
-Walnut | Nuez | Ramen | Pan | Supu
-Raisin | Pasa | Riso | Supu | Gyoza
-Jam | Mermelada | Pan | Supu | Pain
-Yogurt | Yogur | Supu | Manju | Hotcake
-Ice cream | Helado | Supu | Pain | Chahan
-
-
----
+Pineapple | Piña | Fideos | Jugo | Papa
+Watermelon | Sandía | Vino | Sal | Durazno
+Mango | Mango | Gachas | Lechuga | Yogur
+Peach | Durazno | Pera | Maní | Zanahoria
+Pear | Pera | Cerdo | Camarón | Mantequilla
+Plum | Ciruela | Cerdo agridulce | Pescado | Manzana
+Cherry | Cereza | Limón | Leche | Pastel
+Coconut | Coco | Col | Cerdo agridulce | Queso
+Peanut | Maní | Limón | Hongo | Mantequilla
+Almond | Almendra | Fideos fritos | Plátano | Cerdo agridulce
+Walnut | Nuez | Olla caliente | Pato asado | Vino
+Raisin | Pasa | Café | Manzana | Arroz frito
+Jam | Mermelada | Leche | Bollo | Gachas
+Yogurt | Yogur | Sal | Mermelada | Olla caliente
+Ice cream | Helado | Carne de res | Pollo | Tofu
 
 Level 5
-
-Dumpling | Empanadilla | Gyoza | Pain | Manju
-Bun | Bollo | Supu | Pain | Pan
-Pancake | Panqueque | Supu | Pain | Men
-Porridge | Gachas | Supu | Gyoza | Pain
-Hotpot | Estofado | Supu | Pan | Gyoza
-Fried Rice | Arroz frito | Gohan | Pan | Gyoza
-Fried Noodles | Fideos fritos | Ramen | Gyoza | Supu
-Spring Roll | Rollito | Harumaki | Supu | Pan
-Sausage | Salchicha | Pan | Gyoza | Supu
-Bacon | Tocino | Supu | Pan | Chahan
-Steak | Bistec | Gyoza | Pain | Supu
-Roast Duck | Pato asado | Supu | Pan | Pain
-Spicy Tofu | Tofu picante | Supu | Manju | Gyoza
-Sweet and Sour Pork | Cerdo agridulce | Supu | Pain | Gohan
-Barbecue | Barbacoa | Supu | Pan | Gyoza
+Dumpling | Empanadilla | Jengibre | Plátano | Arroz
+Bun | Bollo | Plátano | Helado | Lechuga
+Pancake | Panqueque | Lechuga | Pastel | Almendra
+Porridge | Gachas | Carne de res | Huevo | Chile
+Hotpot | Olla caliente | Helado | Cerdo | Leche
+Fried Rice | Arroz frito | Arroz | Almendra | Panqueque
+Fried Noodles | Fideos fritos | Pimienta | Panqueque | Pera
+Spring Roll | Rollo de primavera | Pastel | Huevo | Tomate
+Sausage | Salchicha | Queso | Tocino | Arroz frito
+Bacon | Tocino | Lechuga | Miel | Leche
+Steak | Bistec | Zanahoria | Helado | Pan
+Roast Duck | Pato asado | Jengibre | Vino | Jugo
+Spicy Tofu | Tofu picante | Arroz frito | Pimienta | Fideos
+Sweet and Sour Pork | Cerdo agridulce | Jugo | Limón | Tomate
+Barbecue | Barbacoa | Fresa | Agua | Cebolla

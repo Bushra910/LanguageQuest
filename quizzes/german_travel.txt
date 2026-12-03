@@ -1,84 +1,84 @@
 Level 1
-Ticket | Fahrkarte | Kippu | Pasaporte | Kuukou
-Passport | Reisepass | Pasupooto | Visa | Avion
-Bag | Tasche | Kaban | Bolso | Nimotsu
-Map | Karte | Chizu | Mappa | Ryukku
-Hotel | Hotel | Hoteru | Albergo | Omiyage
-Train | Zug | Densha | Tren | Tonneru
-Bus | Bus | Basu | Taxi | Kai
-Taxi | Taxi | Takushi | Auto | Gyoza
-Airport | Flughafen | Hikouki | Gare | Kuruzu
-Plane | Flugzeug | Furaito | Vuelo | Erebeta
-Car | Auto | Kuruma | Voiture | Shuppatsu
-Station | Bahnhof | Eki | Estación | Ryougae
-Travel | Reise | Ryokou | Viaje | Tsuka
-Tourist | Tourist | Kankoukyaku | Turista | Kamera
-Guide | Reiseführer | Gaido | Guía | Tente
+Ticket | Ticket | Flughafen | Kreuzfahrt | Grenze
+Passport | Reisepass | See | Fähre | Karte
+Bag | Tasche | Zoll | Reisebüro | Rucksack
+Map | Karte | Hotel | Gate | Reservierung
+Hotel | Hotel | Souvenir | Fahrkartenschalter | Weg
+Train | Zug | Tourist | Gepäck | Zimmer
+Bus | Bus | Bahnsteig | Flugzeug | Reiseführerbuch
+Taxi | Taxi | Schlüssel | Botschaft | Zoll
+Airport | Flughafen | Bus | Rucksack | Aufzug
+Plane | Flugzeug | Reisebegleiter | Fahrplan | Fahrkartenschalter
+Car | Auto | Straße | Schlüssel | Reiseplan
+Station | Bahnhof | U-Bahn | Buchung | Kamera
+Travel | Reise | Reiseversicherung | Schiff | Umsteigen
+Tourist | Tourist | Straße | Ankunft | U-Bahn
+Guide | Reiseführer | Etagenbett | Brücke | Tunnel
 
 Level 2
-Reservation | Reservierung | Yoyaku | Bukkingu | Clé
-Suitcase | Koffer | Sutsukeesu | Maleta | Karte
-Luggage | Gepäck | Nimotsu | Equipaje | Souvenir
-Visa | Visum | Biza | Passaporto | Deguchi
-Customs | Zoll | Zeikan | Aduana | Sentier
-Gate | Tor | Geeto | Quai | Michi
-Boarding pass | Bordkarte | Tojouken | Carte | Pfad
-Check-in | Check-in | Chekkuin | Enregistrement | Hashi
-Departure | Abfahrt | Shuppatsu | Salida | Bateau
-Arrival | Ankunft | Touchaku | Arrivée | Jam
-Platform | Bahnsteig | Ho-mu | Andén | Shima
-Schedule | Fahrplan | Sukejuru | Horaire | Kurumi
-Currency | Währung | Tsuka | Devise | Tsuaa
-Foreign exchange | Wechselstube | Ryougae | Cambio | Bunk bed
-Embassy | Botschaft | Taishikan | Ambassade | Guide de voyage
+Reservation | Reservierung | Wandern | Reiseführerbuch | Grenze
+Suitcase | Koffer | Reiseversicherung | Reisebegleiter | Camping
+Luggage | Gepäck | Koffer | Eingang | Zoll
+Visa | Visum | Botschaft | Rucksack | Ticket
+Customs | Zoll | Buchung | Ankunft | Zimmer
+Gate | Gate | Auto | Bushaltestelle | Kreuzfahrt
+Boarding pass | Bordkarte | Etage | Flughafen | Auto
+Check-in | Check-in | Taxi | Bahnsteig | Etagenbett
+Departure | Abfahrt | Bahnhof | Tour | Währung
+Arrival | Ankunft | Rezeption | Reisebegleiter | Reiseführer
+Platform | Bahnsteig | Reisebegleiter | Etage | Fahrkartenschalter
+Schedule | Fahrplan | Bushaltestelle | Foto | Tasche
+Currency | Währung | Reiseversicherung | Reisebegleiter | Weg
+Foreign exchange | Geldwechsel | Bordkarte | Zoll | Zimmer
+Embassy | Botschaft | Reservierungsnummer | Auto | Abfahrt
 
 Level 3
-Ferry | Fähre | Ferii | Isla | Zelt
-Ship | Schiff | Fune | Barco | Ho-mu
-Cruise | Kreuzfahrt | Kuruzu | Crucero | Gaido
-Bus stop | Bushaltestelle | Basutei | Parada | Tent
-Subway | U-Bahn | Chikatetsu | Metro | Yama
-Exit | Ausgang | Deguchi | Salida | Raisin
-Entrance | Eingang | Iriguchi | Entrada | Mabo Dofu
-Road | Straße | Michi | Route | Aisukurimu
-Bridge | Brücke | Hashi | Puente | Suika
-Tunnel | Tunnel | Tonneru | Túnel | Tamanegi
-Border | Grenze | Kokkyou | Frontera | Gyoza
-Island | Insel | Shima | Île | Tofu
-Mountain | Berg | Yama | Montaña | Hachimitsu
-Beach | Strand | Hama | Playa | Orenji
-Lake | See | Mizuumi | Lago | Kinoko
+Ferry | Fähre | Geldwechsel | Tourist | Ankunft
+Ship | Schiff | Bus | Tour | Gate
+Cruise | Kreuzfahrt | Umsteigen | Foto | Straße
+Bus stop | Bushaltestelle | Grenze | Souvenir | Eingang
+Subway | U-Bahn | Kreuzfahrt | Karte | Fahrkartenschalter
+Exit | Ausgang | U-Bahn | Visum | Reisebudget
+Entrance | Eingang | Reiseplan | Buchung | Kreuzfahrt
+Road | Straße | Hotel | Tourist | Reiseversicherung
+Bridge | Brücke | Reisebüro | Reise | Pension
+Tunnel | Tunnel | Aufzug | Reisebudget | Ticket
+Border | Grenze | Zoll | Taxi | Ankunft
+Island | Insel | Umsteigen | Weg | Flugzeug
+Mountain | Berg | Ankunft | Flugzeug | Hotel
+Beach | Strand | Weg | Gepäck | Flugzeug
+Lake | See | Rucksack | Abfahrt | Reisebudget
 
 Level 4
-Travel insurance | Reiseversicherung | Ryokou hoken | Seguro | Ninjin
-Backpack | Rucksack | Ryukku | Mochila | Retasu
-Ticket office | Fahrkartenschalter | Kippu uriba | Taquilla | Mango
-Travel agency | Reisebüro | Ryokou gaisha | Agencia | Remon
-Souvenir | Souvenir | Omiyage | Recuerdo | Pineapple
-Camera | Kamera | Kamera | Cámara | Ensoku
-Photo | Foto | Shashin | Foto | Gyunyu
-Hotel room | Zimmer | Heya | Habitación | Bata
-Reception | Rezeption | Uketsuke | Recepción | Biiru
-Key | Schlüssel | Kagi | Llave | Subuta
-Elevator | Aufzug | Erebeta | Ascensor | Jam
-Stairs | Treppe | Kaidan | Escalera | Nabe
-Floor | Etage | Kai | Piso | Manju
-Tour | Besichtigung | Tsuaa | Tour | Suteeki
-Excursion | Ausflug | Ensoku | Excursión | Painappuru
+Travel insurance | Reiseversicherung | Berg | Flughafen | Ausgang
+Backpack | Rucksack | Zug | Ausflug | Bus
+Ticket office | Fahrkartenschalter | Ankunft | Währung | Reiseführerbuch
+Travel agency | Reisebüro | Check-in | Koffer | Camping
+Souvenir | Souvenir | Hostel | Tasche | Flughafen
+Camera | Kamera | Flughafen | Souvenir | Gate
+Photo | Foto | Bahnsteig | Brücke | Camping
+Hotel room | Zimmer | Berg | Bus | Reisebudget
+Reception | Rezeption | Ticket | U-Bahn | Fahrplan
+Key | Schlüssel | Camping | Etage | Insel
+Elevator | Aufzug | Weg | Eingang | Flug
+Stairs | Treppe | Geldwechsel | Zimmer | Karte
+Floor | Etage | Reisebudget | Reisebüro | Treppe
+Tour | Tour | Ausflug | Tasche | Pension
+Excursion | Ausflug | Gepäck | Fähre | Rezeption
 
 Level 5
-Guidebook | Reiseführer | Gaidobukku | Guía | Harumaki
-Hostel | Jugendherberge | Hosuteru | Hostal | Wain
-Guesthouse | Pension | Gesutohausu | Casa | Sutsukeesu
-Bunk bed | Etagenbett | Danka beddo | Litera | Chahan
-Camping | Camping | Kyanpu | Camping | Yakisoba
-Tent | Zelt | Tento | Tienda | Toriniku
-Hiking | Wandern | Haikingu | Senderismo | Satou
-Path | Pfad | Komichi | Camino | Supu
-Travel budget | Reisebudget | Ryokou yosan | Presupuesto | Tomato
-Itinerary | Reiseplan | Keikaku | Itinerario | Kinoko
-Reservation number | Buchungsnummer | Yoyaku bango | Número | Okayu
-Booking | Buchung | Bukkingu | Reserva | Kurumi
-Travel companion | Reisebegleiter | Douryokousha | Compañero | Ichigo
-Flight | Flug | Furaito | Vuelo | Kuruma
-Transit | Transit | Toranzitto | Tránsito | Shoga
+Guidebook | Reiseführerbuch | Reisebegleiter | Zug | Visum
+Hostel | Hostel | Reise | Bordkarte | Rezeption
+Guesthouse | Pension | Rezeption | Reisebegleiter | Hostel
+Bunk bed | Etagenbett | Zoll | Reiseversicherung | Zelt
+Camping | Camping | Rezeption | Bushaltestelle | Geldwechsel
+Tent | Zelt | Rezeption | Straße | Treppe
+Hiking | Wandern | Fahrkartenschalter | Tunnel | Straße
+Path | Weg | Tasche | Bordkarte | Bahnsteig
+Travel budget | Reisebudget | Kamera | Botschaft | Treppe
+Itinerary | Reiseplan | Schlüssel | Treppe | Ausgang
+Reservation number | Reservierungsnummer | Kamera | Treppe | Straße
+Booking | Buchung | Koffer | Reiseführer | Tourist
+Travel companion | Reisebegleiter | Tourist | Reise | U-Bahn
+Flight | Flug | Zimmer | Reiseplan | Brücke
+Transit | Umsteigen | Insel | Schiff | Etagenbett

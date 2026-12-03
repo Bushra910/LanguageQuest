@@ -1,0 +1,84 @@
+Level 1
+Hello | Privet | Net | Gde blizhayshaya bolnitsa? | Kak popast v ...?
+Thank you | Spasibo | Ya poteryal pasport | Pomogite nayti moy otel | Skolko vremeni eto zaymet?
+Yes | Da | Mne nuzhna ekstrennaya pomoshch | Privet | Zdes bezopasno?
+No | Net | Mozhno zayavit zvonok-budilnik? | Gde blizhayshaya bolnitsa? | Vo skolko zakryvayetsya muzey?
+Please | Pozhaluysta | Vo skolko zakryvayetsya muzey? | Eto pravilnaya platforma? | Mozhno zayavit zvonok-budilnik?
+Excuse me | Izvinite | Mozhno oplatit kartoy? | Yest avtobus v tsentr? | Pomogite!
+Sorry | Prostite | Privet | Yest avtobus v tsentr? | U vas yest svobodnyy nomer?
+Where is...? | Gde ...? | Spasibo | Gde avtobusnaya ostanovka? | Ya poteryalsya / poteryalas
+How much? | Skolko stoit? | Spasibo | Ya poteryalsya / poteryalas | Apteka rabotaet kruglosutochno?
+Help! | Pomogite! | Zdes mozhno obmenyat dengi? | U menya allergiya na ... | Mozhete zapisat?
+I don’t understand | Ya ne ponimayu | Eto mesto zanyato? | Posovetuyte mestnye dostoprimechatelnosti | Zdes bezopasno?
+Do you speak English? | Vy govorite po-angliyski? | Da | Prostite | Mozhno vernut dengi?
+Bathroom | Gde tualet? | Prostite | Yest skidka? | Gde vokzal?
+I’m lost | Ya poteryalsya / poteryalas | Gde ...? | Ya vegetarianets / vegetarianets | Posovetuyte restoran
+Goodbye | Do svidaniya | Ya poteryal pasport | Mozhete vyzvat taksi? | Zdes dayut chayevye?
+
+Level 2
+I need a doctor | Mne nuzhen vrach | U vas yest svobodnyy nomer? | Do svidaniya | Vy govorite po-angliyski?
+Is there Wi-Fi? | Yest Wi-Fi? | Vy mozhete mne pomoch? | Mne nuzhen vrach | Mozhno zayavit zvonok-budilnik?
+Can you help me? | Vy mozhete mne pomoch? | Yest avtobus v tsentr? | Ya poteryal pasport | Privet
+I’m allergic to... | U menya allergiya na ... | Privet | Mozhno chek? | Pomogite nayti moy otel
+Where can I buy a ticket? | Gde kupit bilet? | Gde kupit bilety v muzey? | Gde vokzal? | Yest Wi-Fi?
+What time does it open? | Vo skolko otkryvaetsya? | Zdes dayut chayevye? | Spasibo | Vy prinimaete karty?
+Where is the bus stop? | Gde avtobusnaya ostanovka? | U vas yest svobodnyy nomer? | Zdes mozhno obmenyat dengi? | Zdes bezopasno?
+How do I get to...? | Kak popast v ...? | Posovetuyte restoran | Mozhete vyzvat taksi? | Ya poteryal pasport
+Is this seat taken? | Eto mesto zanyato? | Spasibo | Yest karta? | Yest prachechnaya?
+Can I have the menu? | Mozhno menyu? | Do svidaniya | Zdes bezopasno? | Gde blizhayshiy bankomat?
+I’m vegetarian | Ya vegetarianets / vegetarianets | Mozhno kurit? | Apteka rabotaet kruglosutochno? | Gde vokzal?
+Where is the nearest hospital? | Gde blizhayshaya bolnitsa? | Vo skolko zakryvayetsya muzey? | Govorite pomedlennee, pozhaluysta | Yest skidka?
+Do you accept credit cards? | Vy prinimaete karty? | Posovetuyte mestnoe blyudo | Mne nuzhen vrach | Skolko stoit?
+Can you speak slowly? | Govorite pomedlennee, pozhaluysta | Pomogite zakazat taksi | Yest skidka? | Da
+Where can I exchange money? | Gde obmenyat dengi? | Mozhno menyu? | Eto pravilnaya platforma? | Kak luchshe vsego popast v ...?
+
+Level 3
+Is there a discount? | Yest skidka? | Apteka rabotaet kruglosutochno? | Gde arendovat mashinu? | Mozhno zayavit zvonok-budilnik?
+How long does it take? | Skolko vremeni eto zaymet? | Pozhaluysta | Pomogite nayti moy otel | Vy mozhete mne pomoch?
+Where can I rent a car? | Gde arendovat mashinu? | Posovetuyte mestnye dostoprimechatelnosti | Kak doehat do aeroporta? | Posovetuyte mestnoe blyudo
+Can you call a taxi? | Mozhete vyzvat taksi? | Mozhno chek? | Zavtrak vklyuchen? | Vo skolko zakryvayetsya muzey?
+What’s the best way to...? | Kak luchshe vsego popast v ...? | Vo skolko otpravlyaetsya poezd? | Gde blizhayshiy bankomat? | Mozhno oplatit kartoy?
+Where can I find souvenirs? | Gde kupit suveniry? | Zdes dayut chayevye? | Yest prachechnaya? | Gde avtobusnaya ostanovka?
+Can you recommend a restaurant? | Posovetuyte restoran | Mozhno chek? | Ya poteryalsya / poteryalas | Mozhno kurit?
+Is it safe here? | Zdes bezopasno? | Gde arendovat mashinu? | Ya poteryal pasport | Kak luchshe vsego popast v ...?
+Where is the police station? | Gde politseyskiy uchastok? | Izvinite | Posovetuyte mestnye dostoprimechatelnosti | Gde kupit suveniry?
+Can you show me on the map? | Pokazhite na karte, pozhaluysta | Vy govorite po-angliyski? | Yest avtobus v tsentr? | Eto mesto zanyato?
+Is there a pharmacy nearby? | Yest apteka ryadom? | Vy govorite po-angliyski? | Yest prachechnaya? | Mne nuzhna ekstrennaya pomoshch
+Do you have a room available? | U vas yest svobodnyy nomer? | Pomogite! | Mozhno chek? | Gde kupit bilet?
+I have a reservation | U menya bron | Vo skolko otkryvaetsya? | Gde blizhayshaya bolnitsa? | Pokazhite na karte, pozhaluysta
+Can I pay by card? | Mozhno oplatit kartoy? | Gde avtobusnaya ostanovka? | Da | Vo skolko otpravlyaetsya poezd?
+Is breakfast included? | Zavtrak vklyuchen? | Gde avtobusnaya ostanovka? | Mozhete vyzvat taksi? | Kak luchshe vsego popast v ...?
+
+Level 4
+Where is the train station? | Gde vokzal? | Posovetuyte mestnoe blyudo | Skolko vremeni eto zaymet? | Ya ne ponimayu
+Can I get a refund? | Mozhno vernut dengi? | Gde postavit mashinu? | Skolko stoit? | U menya allergiya na ...
+What time does the train leave? | Vo skolko otpravlyaetsya poezd? | Govorite pomedlennee, pozhaluysta | Kak popast v ...? | Posovetuyte restoran
+Is there a direct bus? | Yest pryamoy avtobus? | Vy mozhete mne pomoch? | Zdes bezopasno? | Ya vegetarianets / vegetarianets
+Do you have a map? | Yest karta? | Govorite pomedlennee, pozhaluysta | Apteka rabotaet kruglosutochno? | Gde blizhayshaya bolnitsa?
+Can I have a receipt? | Mozhno chek? | Ya ne ponimayu | Kak doehat do aeroporta? | Ya poteryal pasport
+I lost my passport | Ya poteryal pasport | Skolko stoit? | Vy prinimaete karty? | Yest prachechnaya?
+Can you help me find my hotel? | Pomogite nayti moy otel | Vo skolko zakryvayetsya muzey? | Pozhaluysta | Kak doehat do aeroporta?
+Where can I buy souvenirs? | Gde kupit suveniry? | Ya vegetarianets / vegetarianets | Da | Mne nuzhen vrach
+Is this the right platform? | Eto pravilnaya platforma? | Gde avtobusnaya ostanovka? | Spasibo | Zavtrak vklyuchen?
+How do I get to the airport? | Kak doehat do aeroporta? | Eto mesto zanyato? | U menya bron | Mozhno prodlit prozhivanie?
+Where is the nearest ATM? | Gde blizhayshiy bankomat? | Privet | Yest prachechnaya? | Mne nuzhna ekstrennaya pomoshch
+Can you write it down? | Mozhete zapisat? | Pokazhite na karte, pozhaluysta | U menya bron | Yest pryamoy avtobus?
+Is tipping common here? | Zdes dayut chayevye? | Yest ekskursii s gidom? | Vo skolko otkryvaetsya? | Yest skidka?
+Is smoking allowed? | Mozhno kurit? | Gde politseyskiy uchastok? | Vo skolko otkryvaetsya? | Spasibo
+
+Level 5
+Can you recommend local attractions? | Posovetuyte mestnye dostoprimechatelnosti | Gde politseyskiy uchastok? | Do svidaniya | Mozhete vyzvat taksi?
+Is there a medical clinic nearby? | Yest medpunkt ryadom? | Gde kupit bilety v muzey? | Posovetuyte mestnye dostoprimechatelnosti | Pozhaluysta
+I need emergency assistance | Mne nuzhna ekstrennaya pomoshch | Ya poteryal pasport | Mozhno oplatit kartoy? | U menya bron
+Can I extend my stay? | Mozhno prodlit prozhivanie? | Yest prachechnaya? | Skolko stoit? | Mne nuzhen vrach
+Is there a laundry service? | Yest prachechnaya? | Mozhno kurit? | Zdes mozhno obmenyat dengi? | Gde blizhayshiy bankomat?
+Where can I buy tickets for the museum? | Gde kupit bilety v muzey? | Gde ...? | Kak popast v ...? | Yest ekskursii s gidom?
+What time does the museum close? | Vo skolko zakryvayetsya muzey? | Vy mozhete mne pomoch? | Eto mesto zanyato? | Yest prachechnaya?
+Can I have a wake-up call? | Mozhno zayavit zvonok-budilnik? | Eto pravilnaya platforma? | Pokazhite na karte, pozhaluysta | Vo skolko otkryvaetsya?
+Where can I park my car? | Gde postavit mashinu? | Gde arendovat mashinu? | Mozhno kurit? | Kak popast v ...?
+Do you offer guided tours? | Yest ekskursii s gidom? | Mozhete vyzvat taksi? | Do svidaniya | Posovetuyte mestnoe blyudo
+Is there a bus to the city center? | Yest avtobus v tsentr? | Mozhete vyzvat taksi? | Do svidaniya | Posovetuyte mestnoe blyudo
+Can I exchange money here? | Zdes mozhno obmenyat dengi? | Net | Kak luchshe vsego popast v ...? | Mne nuzhna ekstrennaya pomoshch
+Is there a pharmacy open 24 hours? | Apteka rabotaet kruglosutochno? | Eto mesto zanyato? | Kak doehat do aeroporta? | Posovetuyte restoran
+Can you recommend a local dish? | Posovetuyte mestnoe blyudo | Mozhete vyzvat taksi? | Vo skolko zakryvayetsya muzey? | Skolko stoit?
+Can you help me book a taxi? | Pomogite zakazat taksi | Vy prinimaete karty? | Yest Wi-Fi? | Gde politseyskiy uchastok?

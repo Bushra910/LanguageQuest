@@ -1,84 +1,84 @@
 Level 1
-Guidebook | Putevoditel' | Gaidobukku | Reiseführer | Guida turistica
-Hostel | Hostel | Hosuteru | Jugendherberge | Ostello
-Guesthouse | Gostevoy dom | Gesutohausu | Pension | Pensione
-Bunk bed | Dvukhyarusnaya krovat' | Danka beddo | Etagenbett | Letto a castello
-Camping | Kemping | Kyanpu | Camping | Campeggio
-Tent | Palatka | Tento | Zelt | Tenda
-Hiking | Peshiy pokhod | Haikingu | Wandern | Escursionismo
-Path | Tropinka | Komichi | Pfad | Sentiero
-Travel budget | Byudzhet puteshestviya | Ryokou yosan | Reisebudget | Budget di viaggio
-Itinerary | Marshrut | Keikaku | Reiseplan | Itinerario
-Reservation number | Nomer bronirovaniya | Yoyaku bango | Buchungsnummer | Numero di prenotazione
-Booking | Bronirovanie | Bukkingu | Buchung | Prenotazione
-Travel companion | Poputchik | Douryokousha | Reisebegleiter | Compagno di viaggio
-Flight | Reys | Furaito | Flug | Volo
-Transit | Tranzit | Toranzitto | Transit | Transito
+Ticket | Boleto | Puente | Compañero de viaje | Bolsa
+Passport | Pasaporte | Tren | Piso | Mapa
+Bag | Bolsa | Escaleras | Andén | Hostal
+Map | Mapa | Autobús | Bolsa | Hostal
+Hotel | Hotel | Cambio de divisas | Habitación | Puente
+Train | Tren | Llegada | Recepción | Vuelo
+Bus | Autobús | Recuerdo | Horario | Reserva
+Taxi | Taxi | Coche | Foto | Avión
+Airport | Aeropuerto | Seguro de viaje | Equipaje | Tránsito
+Plane | Avión | Guía | Sendero | Seguro de viaje
+Car | Coche | Número de reserva | Llave | Aeropuerto
+Station | Estación | Recuerdo | Llegada | Andén
+Travel | Viaje | Maleta | Isla | Escaleras
+Tourist | Turista | Parada de autobús | Agencia de viajes | Viaje
+Guide | Guía | Camino | Crucero | Llave
 
 Level 2
-Reservation | Reserva | Yoyaku | Reservierung | Bron'
-Suitcase | Maleta | Sutsukeesu | Koffer | Chemodan
-Luggage | Equipaje | Nimotsu | Gepäck | Bagazh
-Visa | Visado | Biza | Visum | Viza
-Customs | Aduana | Zeikan | Zoll | Tamozhnya
-Gate | Puerta | Geeto | Tor | Vyhod
-Boarding pass | Tarjeta de embarque | Tojouken | Bordkarte | Posadochny talon
-Check-in | Facturación | Chekkuin | Check-in | Registratsiya
-Departure | Salida | Shuppatsu | Abfahrt | Otpravlenie
-Arrival | Llegada | Touchaku | Ankunft | Pribytie
-Platform | Andén | Ho-mu | Bahnsteig | Platforma
-Schedule | Horario | Sukejuru | Fahrplan | Raspisanie
-Currency | Moneda | Tsuka | Währung | Valyuta
-Foreign exchange | Cambio | Ryougae | Wechselstube | Obmen valyuty
-Embassy | Embajada | Taishikan | Botschaft | Posol'stvo
+Reservation | Reserva | Metro | Cambio de divisas | Taxi
+Suitcase | Maleta | Mochila | Cambio de divisas | Taquilla
+Luggage | Equipaje | Agencia de viajes | Lago | Puente
+Visa | Visa | Estación | Taquilla | Recuerdo
+Customs | Aduana | Agencia de viajes | Cámara | Tienda de campaña
+Gate | Puerta | Isla | Recuerdo | Taxi
+Boarding pass | Tarjeta de embarque | Autobús | Boleto | Litera
+Check-in | Registro | Guía | Cambio de divisas | Ascensor
+Departure | Salida | Compañero de viaje | Presupuesto de viaje | Puente
+Arrival | Llegada | Camino | Ascensor | Tour
+Platform | Andén | Maleta | Registro | Metro
+Schedule | Horario | Hotel | Entrada | Piso
+Currency | Moneda | Cambio de divisas | Túnel | Guía de viaje
+Foreign exchange | Cambio de divisas | Excursión | Montaña | Túnel
+Embassy | Embajada | Crucero | Montaña | Tránsito
 
 Level 3
-Ferry | Ferry | Ferii | Fähre | Parom
-Ship | Barco | Fune | Schiff | Korabl'
-Cruise | Crucero | Kuruzu | Kreuzfahrt | Kruiz
-Bus stop | Parada | Basutei | Bushaltestelle | Ostanovka
-Subway | Metro | Chikatetsu | U-Bahn | Metro
-Exit | Salida | Deguchi | Ausgang | Vykhod
-Entrance | Entrada | Iriguchi | Eingang | Vkhod
-Road | Carretera | Michi | Straße | Doroga
-Bridge | Puente | Hashi | Brücke | Most
-Tunnel | Túnel | Tonneru | Tunnel | Tunel'
-Border | Frontera | Kokkyou | Grenze | Granitsa
-Island | Isla | Shima | Insel | Ostrov
-Mountain | Montaña | Yama | Berg | Gora
-Beach | Playa | Hama | Strand | Plyazh
-Lake | Lago | Mizuumi | See | Ozero
+Ferry | Ferry | Boleto | Horario | Mochila
+Ship | Barco | Bolsa | Cámara | Mochila
+Cruise | Crucero | Puerta | Foto | Hostal
+Bus stop | Parada de autobús | Vuelo | Boleto | Seguro de viaje
+Subway | Metro | Crucero | Tren | Piso
+Exit | Salida | Guía de viaje | Reserva | Autobús
+Entrance | Entrada | Llave | Itinerario | Lago
+Road | Camino | Guía | Tienda de campaña | Isla
+Bridge | Puente | Lago | Salida | Visa
+Tunnel | Túnel | Ascensor | Embajada | Litera
+Border | Frontera | Camino | Camping | Sendero
+Island | Isla | Casa de huéspedes | Aeropuerto | Tienda de campaña
+Mountain | Montaña | Guía | Mapa | Senderismo
+Beach | Playa | Túnel | Ascensor | Presupuesto de viaje
+Lake | Lago | Barco | Equipaje | Cambio de divisas
 
 Level 4
-Travel insurance | Seguro de viaje | Ryokou hoken | Reiseversicherung | Strakhovka dlya puteshestviy
-Backpack | Mochila | Ryukku | Rucksack | Ryukzak
-Ticket office | Taquilla | Kippu uriba | Fahrkartenschalter | Kassa
-Travel agency | Agencia de viaje | Ryokou gaisha | Reisebüro | Turagentstvo
-Souvenir | Recuerdo | Omiyage | Souvenir | Suvenir
-Camera | Cámara | Kamera | Kamera | Kamera
-Photo | Foto | Shashin | Foto | Foto
-Hotel room | Habitación | Heya | Zimmer | Nomer
-Reception | Recepción | Uketsuke | Rezeption | Rezeption
-Key | Llave | Kagi | Schlüssel | Klyuch
-Elevator | Ascensor | Erebeta | Aufzug | Lift
-Stairs | Escalera | Kaidan | Treppe | Lestnitsa
-Floor | Piso | Kai | Etage | Etazh
-Tour | Tour | Tsuaa | Besichtigung | Ekskursiya
-Excursion | Excursión | Ensoku | Ausflug | Poyezdka
+Travel insurance | Seguro de viaje | Habitación | Boleto | Viaje
+Backpack | Mochila | Montaña | Foto | Tarjeta de embarque
+Ticket office | Taquilla | Itinerario | Agencia de viajes | Registro
+Travel agency | Agencia de viajes | Autobús | Tránsito | Senderismo
+Souvenir | Recuerdo | Playa | Aeropuerto | Casa de huéspedes
+Camera | Cámara | Embajada | Bolsa | Seguro de viaje
+Photo | Foto | Reserva | Boleto | Frontera
+Hotel room | Habitación | Isla | Tienda de campaña | Excursión
+Reception | Recepción | Crucero | Vuelo | Pasaporte
+Key | Llave | Horario | Barco | Foto
+Elevator | Ascensor | Piso | Excursión | Puente
+Stairs | Escaleras | Recuerdo | Embajada | Taxi
+Floor | Piso | Mochila | Registro | Reserva
+Tour | Tour | Hostal | Seguro de viaje | Coche
+Excursion | Excursión | Tránsito | Camino | Entrada
 
 Level 5
-Guidebook | Guía de viaje | Gaidobukku | Reiseführer | Putevoditel'
-Hostel | Hostal | Hosuteru | Jugendherberge | Hostel
-Guesthouse | Casa de huéspedes | Gesutohausu | Pension | Gostevoy dom
-Bunk bed | Litera | Danka beddo | Etagenbett | Dvukhyarusnaya krovat'
-Camping | Camping | Kyanpu | Camping | Kemping
-Tent | Tienda | Tento | Zelt | Palatka
-Hiking | Senderismo | Haikingu | Wandern | Peshiy pokhod
-Path | Camino | Komichi | Pfad | Tropinka
-Travel budget | Presupuesto de viaje | Ryokou yosan | Reisebudget | Byudzhet puteshestviya
-Itinerary | Itinerario | Keikaku | Reiseplan | Marshrut
-Reservation number | Número de reserva | Yoyaku bango | Buchungsnummer | Nomer bronirovaniya
-Booking | Reserva | Bukkingu | Buchung | Bronirovanie
-Travel companion | Compañero de viaje | Douryokousha | Reisebegleiter | Poputchik
-Flight | Vuelo | Furaito | Flug | Reys
-Transit | Tránsito | Toranzitto | Transit | Tranzit
+Guidebook | Guía de viaje | Registro | Salida | Aeropuerto
+Hostel | Hostal | Itinerario | Entrada | Camping
+Guesthouse | Casa de huéspedes | Avión | Horario | Viaje
+Bunk bed | Litera | Hostal | Andén | Aduana
+Camping | Camping | Llave | Hotel | Moneda
+Tent | Tienda de campaña | Compañero de viaje | Escaleras | Camino
+Hiking | Senderismo | Bolsa | Lago | Frontera
+Path | Sendero | Playa | Aduana | Guía
+Travel budget | Presupuesto de viaje | Montaña | Viaje | Turista
+Itinerary | Itinerario | Camino | Embajada | Llegada
+Reservation number | Número de reserva | Coche | Montaña | Viaje
+Booking | Reserva | Excursión | Taxi | Mochila
+Travel companion | Compañero de viaje | Número de reserva | Metro | Cambio de divisas
+Flight | Vuelo | Ascensor | Barco | Hotel
+Transit | Tránsito | Equipaje | Playa | Metro

@@ -329,7 +329,10 @@ public class LanguageLearningApp {
         chooseCategoryButton.setEnabled(hasSelectedLanguage);
         beginStudyingButton.setEnabled(hasSelectedLanguage && hasSelectedCategory && hasSelectedLevel);
         startQuizButton.setEnabled(hasSelectedLanguage && hasSelectedCategory && hasSelectedLevel);
-        playGameButton.setEnabled(hasSelectedLanguage && hasSelectedCategory && hasSelectedLevel);
+        // The matching game needs pictures, so it is only available for Food and Travel
+        boolean gameSupported = !currentlySelectedCategory.equals("Phrases");
+        playGameButton.setEnabled(hasSelectedLanguage && hasSelectedCategory && hasSelectedLevel && gameSupported);
+        playGameButton.setToolTipText(gameSupported ? null : "The matching game is not available for Phrases");
         userCoinsDisplayLabel.setText("Coins: " + userTotalCoins);
     }
 

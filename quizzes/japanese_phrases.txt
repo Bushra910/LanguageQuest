@@ -1,0 +1,84 @@
+Level 1
+Hello | Konnichiwa | Onegaishimasu | Waribiki wa arimasu ka? | Iie
+Thank you | Arigatou | Wi-Fi wa arimasu ka? | Okoshi no denwa o onegaishimasu | Keisatsusho wa doko desu ka?
+Yes | Hai | Yukkuri hanashite kudasai | Kono seki wa aite imasu ka? | Michi ni mayoimashita
+No | Iie | Koko wa anzen desu ka? | Kono home wa tadashii desu ka? | Wi-Fi wa arimasu ka?
+Please | Onegaishimasu | Eki wa doko desu ka? | Ikura desu ka? | Ichiban chikai ATM wa doko desu ka?
+Excuse me | Sumimasen | ... no ichiban ii houhou wa nan desu ka? | ... wa doko desu ka? | Kuruma o tomeru basho wa doko desu ka?
+Sorry | Gomen nasai | Koko no meibutsu ryouri o osusume shimasu | Chikai iryou shisetsu wa arimasu ka? | Chizu de misete moraemasu ka?
+Where is...? | ... wa doko desu ka? | Kinkyu tasuke ga hitsuyou desu | Toire wa doko desu ka? | Sayounara
+How much? | Ikura desu ka? | Chizu de misete moraemasu ka? | Basu no tei wa doko desu ka? | Onegaishimasu
+Help! | Tasukete! | Sumimasen | Kādo de haratte mo ii desu ka? | Kono home wa tadashii desu ka?
+I don’t understand | Wakarimasen | Okoshi no denwa o onegaishimasu | Kuruma wo kariru basho wa doko desu ka? | Heya wa aite imasu ka?
+Do you speak English? | Eigo o hanasemasu ka? | Kaite kudasai | Kūkō e wa dou ikeba ii desu ka? | Keisatsusho wa doko desu ka?
+Bathroom | Toire wa doko desu ka? | Sumimasen | Sentakuki sābisu wa arimasu ka? | Taizai o enchou dekimasu ka?
+I’m lost | Michi ni mayoimashita | Kurejitto kaado wa tsukaemasu ka? | Konnichiwa | Osusume no resutoran wa arimasu ka?
+Goodbye | Sayounara | ... e wa dou ikeba ii desu ka? | Ichiban chikai byouin wa doko desu ka? | Hai
+
+Level 2
+I need a doctor | Isha ga hitsuyou desu | Ryoushuusho o kudasai | Waribiki wa arimasu ka? | Koko no meibutsu ryouri o osusume shimasu
+Is there Wi-Fi? | Wi-Fi wa arimasu ka? | Henkin wa dekimasu ka? | Donokurai kakarimasu ka? | Isha ga hitsuyou desu
+Can you help me? | Tetsudatte kuremasu ka? | Chikai kusuriya wa arimasu ka? | Takushi o yonde moraemasu ka? | Choushoku wa fukumaれte imasu ka?
+I’m allergic to... | ... ni arerugii ga arimasu | Kuruma wo kariru basho wa doko desu ka? | Konnichiwa | Basu no tei wa doko desu ka?
+Where can I buy a ticket? | Kippu wa doko de kaemasu ka? | Wi-Fi wa arimasu ka? | Isha ga hitsuyou desu | Koko no omoshiroi basho o osusume shite kudasai
+What time does it open? | Nanji ni aimasu ka? | Watashi wa bejitarian desu | Kādo de haratte mo ii desu ka? | Choushoku wa fukumaれte imasu ka?
+Where is the bus stop? | Basu no tei wa doko desu ka? | Chikai kusuriya wa arimasu ka? | Koko de ryogae wa dekimasu ka? | Chizu de misete moraemasu ka?
+How do I get to...? | ... e wa dou ikeba ii desu ka? | Sentakuki sābisu wa arimasu ka? | Chokusetsu basu wa arimasu ka? | Kono seki wa aite imasu ka?
+Is this seat taken? | Kono seki wa aite imasu ka? | ... ni arerugii ga arimasu | Konnichiwa | Hoteru o sagasu no o tetsudatte kudasai
+Can I have the menu? | Menyuu o kudasai | Chizu de misete moraemasu ka? | Shichūshin e no basu wa arimasu ka? | Keisatsusho wa doko desu ka?
+I’m vegetarian | Watashi wa bejitarian desu | Chokusetsu basu wa arimasu ka? | Arigatou | Tetsudatte kuremasu ka?
+Where is the nearest hospital? | Ichiban chikai byouin wa doko desu ka? | Konnichiwa | Hoteru o sagasu no o tetsudatte kudasai | ... no ichiban ii houhou wa nan desu ka?
+Do you accept credit cards? | Kurejitto kaado wa tsukaemasu ka? | Koko wa anzen desu ka? | ... ni arerugii ga arimasu | ... no ichiban ii houhou wa nan desu ka?
+Can you speak slowly? | Yukkuri hanashite kudasai | Choushoku wa fukumaれte imasu ka? | Konnichiwa | Sumimasen
+Where can I exchange money? | Ryogae wa doko de dekimasu ka? | Osusume no resutoran wa arimasu ka? | Iie | Ichiban chikai byouin wa doko desu ka?
+
+Level 3
+Is there a discount? | Waribiki wa arimasu ka? | Omiyage wa doko de kaemasu ka? | Pasupooto o nakushimashita | Nanji ni aimasu ka?
+How long does it take? | Donokurai kakarimasu ka? | Michi ni mayoimashita | Wi-Fi wa arimasu ka? | Okoshi no denwa o onegaishimasu
+Where can I rent a car? | Kuruma wo kariru basho wa doko desu ka? | ... e wa dou ikeba ii desu ka? | Osusume no resutoran wa arimasu ka? | Onegaishimasu
+Can you call a taxi? | Takushi o yonde moraemasu ka? | Kono seki wa aite imasu ka? | Gomen nasai | Ichiban chikai byouin wa doko desu ka?
+What’s the best way to...? | ... no ichiban ii houhou wa nan desu ka? | Gaidotsua wa arimasu ka? | Nanji ni aimasu ka? | Ryoushuusho o kudasai
+Where can I find souvenirs? | Omiyage wa doko de kaemasu ka? | Menyuu o kudasai | Kippu wa doko de kaemasu ka? | Sayounara
+Can you recommend a restaurant? | Osusume no resutoran wa arimasu ka? | Sumimasen | Pasupooto o nakushimashita | Kinkyu tasuke ga hitsuyou desu
+Is it safe here? | Koko wa anzen desu ka? | Kūkō e wa dou ikeba ii desu ka? | Tetsudatte kuremasu ka? | Sentakuki sābisu wa arimasu ka?
+Where is the police station? | Keisatsusho wa doko desu ka? | Sumimasen | ... no ichiban ii houhou wa nan desu ka? | Kādo de haratte mo ii desu ka?
+Can you show me on the map? | Chizu de misete moraemasu ka? | ... e wa dou ikeba ii desu ka? | Ichiban chikai byouin wa doko desu ka? | Eigo o hanasemasu ka?
+Is there a pharmacy nearby? | Chikai kusuriya wa arimasu ka? | Wakarimasen | Osusume no resutoran wa arimasu ka? | Omiyage wa doko de kaemasu ka?
+Do you have a room available? | Heya wa aite imasu ka? | Eigo o hanasemasu ka? | Kippu wa doko de kaemasu ka? | Koko no meibutsu ryouri o osusume shimasu
+I have a reservation | Yoyaku shite imasu | ... ni arerugii ga arimasu | Kaite kudasai | Kitsuen wa arimasu ka?
+Can I pay by card? | Kādo de haratte mo ii desu ka? | Densha wa nanji ni shuppatsu shimasu ka? | Shichūshin e no basu wa arimasu ka? | Bijutsukan wa nanji ni shimarimasu ka?
+Is breakfast included? | Choushoku wa fukumaれte imasu ka? | ... no ichiban ii houhou wa nan desu ka? | Tetsudatte kuremasu ka? | Toire wa doko desu ka?
+
+Level 4
+Where is the train station? | Eki wa doko desu ka? | Kitsuen wa arimasu ka? | ... wa doko desu ka? | Kochira de wa chippu wa fūzoku desu ka?
+Can I get a refund? | Henkin wa dekimasu ka? | Ryoushuusho o kudasai | Koko no meibutsu ryouri o osusume shimasu | Kinkyu tasuke ga hitsuyou desu
+What time does the train leave? | Densha wa nanji ni shuppatsu shimasu ka? | Okoshi no denwa o onegaishimasu | Wi-Fi wa arimasu ka? | ... no ichiban ii houhou wa nan desu ka?
+Is there a direct bus? | Chokusetsu basu wa arimasu ka? | Chizu de misete moraemasu ka? | Kuruma o tomeru basho wa doko desu ka? | Keisatsusho wa doko desu ka?
+Do you have a map? | Chizu wa arimasu ka? | Pasupooto o nakushimashita | ... wa doko desu ka? | Onegaishimasu
+Can I have a receipt? | Ryoushuusho o kudasai | Waribiki wa arimasu ka? | Koko wa anzen desu ka? | Kuruma wo kariru basho wa doko desu ka?
+I lost my passport | Pasupooto o nakushimashita | Gomen nasai | Nanji ni aimasu ka? | Heya wa aite imasu ka?
+Can you help me find my hotel? | Hoteru o sagasu no o tetsudatte kudasai | ... ni arerugii ga arimasu | Chokusetsu basu wa arimasu ka? | Chikai iryou shisetsu wa arimasu ka?
+Where can I buy souvenirs? | Omiyage wa doko de kaemasu ka? | Menyuu o kudasai | 24-jikan open no kusuriya wa arimasu ka? | Basu no tei wa doko desu ka?
+Is this the right platform? | Kono home wa tadashii desu ka? | Shichūshin e no basu wa arimasu ka? | Omiyage wa doko de kaemasu ka? | Chizu wa arimasu ka?
+How do I get to the airport? | Kūkō e wa dou ikeba ii desu ka? | Densha wa nanji ni shuppatsu shimasu ka? | Toire wa doko desu ka? | Isha ga hitsuyou desu
+Where is the nearest ATM? | Ichiban chikai ATM wa doko desu ka? | Tetsudatte kuremasu ka? | Gaidotsua wa arimasu ka? | Onegaishimasu
+Can you write it down? | Kaite kudasai | Henkin wa dekimasu ka? | Ichiban chikai byouin wa doko desu ka? | Sumimasen
+Is tipping common here? | Kochira de wa chippu wa fūzoku desu ka? | Wakarimasen | Koko no omoshiroi basho o osusume shite kudasai | Menyuu o kudasai
+Is smoking allowed? | Kitsuen wa arimasu ka? | Sayounara | Kochira de wa chippu wa fūzoku desu ka? | Hoteru o sagasu no o tetsudatte kudasai
+
+Level 5
+Can you recommend local attractions? | Koko no omoshiroi basho o osusume shite kudasai | Menyuu o kudasai | ... ni arerugii ga arimasu | Hai
+Is there a medical clinic nearby? | Chikai iryou shisetsu wa arimasu ka? | Ikura desu ka? | Yoyaku shite imasu | Heya wa aite imasu ka?
+I need emergency assistance | Kinkyu tasuke ga hitsuyou desu | Bijutsukan wa nanji ni shimarimasu ka? | Isha ga hitsuyou desu | Arigatou
+Can I extend my stay? | Taizai o enchou dekimasu ka? | Kādo de haratte mo ii desu ka? | Koko de ryogae wa dekimasu ka? | Ichiban chikai byouin wa doko desu ka?
+Is there a laundry service? | Sentakuki sābisu wa arimasu ka? | Wakarimasen | Michi ni mayoimashita | Kuruma o tomeru basho wa doko desu ka?
+Where can I buy tickets for the museum? | Bijutsukan no kippu wa doko de kaemasu ka? | Koko no omoshiroi basho o osusume shite kudasai | Chizu de misete moraemasu ka? | Hoteru o sagasu no o tetsudatte kudasai
+What time does the museum close? | Bijutsukan wa nanji ni shimarimasu ka? | Kuruma o tomeru basho wa doko desu ka? | Wakarimasen | Gomen nasai
+Can I have a wake-up call? | Okoshi no denwa o onegaishimasu | Ikura desu ka? | Tasukete! | Shichūshin e no basu wa arimasu ka?
+Where can I park my car? | Kuruma o tomeru basho wa doko desu ka? | Ryoushuusho o kudasai | Taizai o enchou dekimasu ka? | Donokurai kakarimasu ka?
+Do you offer guided tours? | Gaidotsua wa arimasu ka? | Kochira de wa chippu wa fūzoku desu ka? | Tetsudatte kuremasu ka? | Donokurai kakarimasu ka?
+Is there a bus to the city center? | Shichūshin e no basu wa arimasu ka? | Ryoushuusho o kudasai | Isha ga hitsuyou desu | Takushi o yonde moraemasu ka?
+Can I exchange money here? | Koko de ryogae wa dekimasu ka? | Yoyaku shite imasu | Kuruma wo kariru basho wa doko desu ka? | Wi-Fi wa arimasu ka?
+Is there a pharmacy open 24 hours? | 24-jikan open no kusuriya wa arimasu ka? | Isha ga hitsuyou desu | Arigatou | Watashi wa bejitarian desu
+Can you recommend a local dish? | Koko no meibutsu ryouri o osusume shimasu | Kādo de haratte mo ii desu ka? | Kitsuen wa arimasu ka? | Yoyaku shite imasu
+Can you help me book a taxi? | Takushi no yoyaku o tetsudatte kudasai | Ichiban chikai byouin wa doko desu ka? | Nanji ni aimasu ka? | Kono seki wa aite imasu ka?
